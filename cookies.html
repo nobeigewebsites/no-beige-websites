@@ -5,45 +5,90 @@
 
   <meta charset="UTF-8">
 
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-  <meta
-    name="description"
-    content="Cookie Policy for No Beige Websites, including information about Google Analytics, consent and how visitors can manage their choices."
-  >
+  <meta name="description"
+        content="Cookie Policy for No Beige Websites, explaining cookies, analytics, consent, third-party services and how visitors can manage their preferences.">
 
-  <title>
-    Cookie Policy | No Beige Websites
-  </title>
-
+  <title>Cookie Policy | No Beige Websites</title>
 
   <!-- GOOGLE FONTS -->
 
-  <link
-    rel="preconnect"
-    href="https://fonts.googleapis.com"
-  >
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
 
-  <link
-    rel="preconnect"
-    href="https://fonts.gstatic.com"
-    crossorigin
-  >
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
+        rel="stylesheet">
 
+  <link rel="stylesheet" href="style.css?v=11">
 
-  <link
-    rel="stylesheet"
-    href="style.css?v=11"
-  >
+  <style>
 
+    .nb-legal-navigation {
+      margin: 0 0 35px;
+      padding: 25px;
+      background: #fff0c8;
+      color: #242124;
+      border: 2px solid #242124;
+      box-shadow: 4px 4px 0 #242124;
+    }
+
+    .nb-legal-navigation strong {
+      display: block;
+      margin-bottom: 18px;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    .nb-legal-navigation a {
+      display: block;
+      margin: 12px 0;
+      color: #842044;
+      font-size: 14px;
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .nb-legal-navigation a:focus-visible {
+      outline: 3px solid currentColor;
+      outline-offset: 4px;
+    }
+
+    .legal-block[id] {
+      scroll-margin-top: 120px;
+    }
+
+    .nb-legal-important {
+      margin: 20px 0;
+      padding: 20px;
+      background: #fff8ed;
+      color: #242124;
+      border-left: 5px solid #9e2353;
+    }
+
+    .nb-legal-important p:last-child {
+      margin-bottom: 0;
+    }
+
+    .legal-copy li {
+      margin-bottom: 10px;
+      line-height: 1.7;
+    }
+
+    .legal-copy a:not(.btn) {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
+    }
+
+  </style>
 
   <!-- COOKIE CONSENT + GOOGLE ANALYTICS -->
 
@@ -51,97 +96,66 @@
 
 </head>
 
-
-
 <body>
 
-
-  <!-- ======================================================
-       HEADER
-       ====================================================== -->
+  <!-- HEADER -->
 
   <header class="site-header">
 
+    <a href="index.html"
+       class="header-logo"
+       aria-label="No Beige Websites home">
 
-    <!-- LOGO -->
-
-    <a
-      href="index.html"
-      class="header-logo"
-      aria-label="No Beige Websites home"
-    >
-
-      <img
-        src="images/logono.png"
-        alt="No Beige Websites"
-      >
+      <img src="images/logono.png"
+           alt="No Beige Websites">
 
     </a>
 
-
-
     <!-- DESKTOP NAVIGATION -->
 
-    <nav class="main-nav">
-
-      <a href="index.html">
-        HOME
-      </a>
-
-      <a href="services.html">
-        WHAT I DO
-      </a>
-
-      <a href="work.html">
-        THE WORK
-      </a>
-
-      <a href="pricing.html">
-        PRICING
-      </a>
-
-      <a href="about.html">
-        WHO THE HELL AM I?
-      </a>
-
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
-      </a>
-
-      <a href="contact.html">
-        CONTACT
-      </a>
-
-    </nav>
-
-
-
-    <!-- MOBILE MENU BUTTON -->
-
-    <button
-      class="mobile-menu-toggle"
-      type="button"
-      aria-label="Open navigation menu"
-      aria-expanded="false"
-      aria-controls="mobile-menu"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-
-
-    <!-- MOBILE NAVIGATION -->
-
-    <nav
-      class="mobile-menu"
-      id="mobile-menu"
-      aria-label="Mobile navigation"
-    >
+    <nav class="main-nav"
+         aria-label="Main navigation">
 
       <a href="index.html">HOME</a>
       <a href="services.html">WHAT I DO</a>
+      <a href="services.html#website-types">WHO IT'S FOR</a>
+      <a href="work.html">THE WORK</a>
+      <a href="pricing.html">PRICING</a>
+      <a href="about.html">ABOUT</a>
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
+      <a href="contact.html">CONTACT</a>
+
+    </nav>
+
+    <!-- MOBILE MENU BUTTON -->
+
+    <button class="mobile-menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu">
+
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </button>
+
+    <!-- MOBILE NAVIGATION -->
+
+    <nav class="mobile-menu"
+         id="mobile-menu"
+         aria-label="Mobile navigation">
+
+      <a href="index.html">HOME</a>
+      <a href="services.html">WHAT I DO</a>
+      <a href="services.html#website-types">WHO IT'S FOR</a>
+      <a href="services.html#weddings">WEDDING WEBSITES</a>
+      <a href="services.html#occasions">SPECIAL OCCASIONS</a>
+      <a href="services.html#personal">PERSONAL WEBSITES</a>
+      <a href="services.html#community">CHARITIES & COMMUNITIES</a>
+      <a href="services.html#memorial">MEMORIAL WEBSITES</a>
+      <a href="services.html#website-audit">WEBSITE AUDITS</a>
       <a href="work.html">THE WORK</a>
       <a href="pricing.html">PRICING</a>
       <a href="about.html">WHO THE HELL AM I?</a>
@@ -150,609 +164,1367 @@
 
     </nav>
 
+    <a href="contact.html"
+       class="header-cta">
 
-
-    <!-- CTA -->
-
-    <a
-      href="contact.html"
-      class="header-cta"
-    >
       LET'S TALK
       <span>→</span>
-    </a>
 
+    </a>
 
   </header>
 
-
-
-
   <main>
 
-
-    <!-- ======================================================
-         COOKIE HERO
-         ====================================================== -->
+    <!-- COOKIE HERO -->
 
     <section class="legal-page-hero">
-
 
       <div class="legal-hero-copy">
 
         <p class="legal-eyebrow">
-          COOKIES ◆ PRIVACY ◆ NO SNEAKY NONSENSE
-        </p>
 
+          COOKIES ◆ PRIVACY ◆ NO SNEAKY NONSENSE
+
+        </p>
 
         <h1>
 
           COOKIE
 
-          <span>
-            POLICY.
-          </span>
+          <span>POLICY.</span>
 
         </h1>
-
 
         <p class="legal-intro">
 
           This Cookie Policy explains what cookies are,
           how No Beige Websites uses them,
-          and how you can control them.
+          why certain technologies may be needed
+          and how you can control your choices.
 
           Nothing dramatic.
           Just the usual internet biscuit situation.
 
         </p>
 
-
         <p class="legal-hand-note">
+
           Sadly, none of them are chocolate chip.
+
         </p>
 
       </div>
 
-
-
       <div class="legal-hero-card">
 
-        <strong>
-          SMALL FILES.
-        </strong>
+        <strong>SMALL FILES.</strong>
 
-        <span>
-          BIG INTERNET NAME.
-        </span>
+        <span>BIG INTERNET NAME.</span>
 
-        <em>
-          That's basically cookies.
-        </em>
+        <em>That's basically cookies.</em>
 
       </div>
 
-
     </section>
 
-
-
-
-    <!-- ======================================================
-         COOKIE CONTENT
-         ====================================================== -->
+    <!-- COOKIE CONTENT -->
 
     <section class="legal-content-section">
 
-
       <div class="legal-content-wrap">
-
-
-        <!-- SIDEBAR -->
 
         <aside class="legal-side-note">
 
-          <span>
-            LAST UPDATED
-          </span>
+          <span>LAST UPDATED</span>
 
-          <strong>
-            16 SEPTEMBER 2026
-          </strong>
+          <strong>1 DECEMBER 2026</strong>
 
           <p>
 
             This Cookie Policy applies to
-            No Beige Websites and visitors using our Website.
+            the No Beige Websites public website
+            and applicable services operated by us.
 
           </p>
 
         </aside>
 
-
-
-
-        <!-- MAIN -->
-
         <div class="legal-copy">
 
+          <!-- QUICK NAVIGATION -->
 
-          <!-- INTRO -->
+          <nav class="nb-legal-navigation"
+               aria-label="Cookie policy sections">
 
-          <article class="legal-block">
+            <strong>FIND THE BIT YOU NEED</strong>
 
-            <span class="legal-number">
-              INTRO
-            </span>
+            <a href="#introduction">What This Policy Covers</a>
+            <a href="#what-are-cookies">What Are Cookies?</a>
+            <a href="#cookie-types">Types of Cookies</a>
+            <a href="#analytics">Google Analytics</a>
+            <a href="#formspree">Contact Forms & Formspree</a>
+            <a href="#fonts">Google Fonts</a>
+            <a href="#consent">Cookie Consent</a>
+            <a href="#preferences">Managing Your Preferences</a>
+            <a href="#event-websites">Weddings & Occasion Websites</a>
+            <a href="#private-access">Private Areas & Accounts</a>
+            <a href="#audit-tools">Website Audit Tools</a>
+            <a href="#embedded-services">Embedded Services</a>
+            <a href="#third-parties">Third-Party Providers</a>
+            <a href="#duration">Cookie Duration</a>
+            <a href="#client-websites">Client Websites</a>
+            <a href="#changes">Policy Changes</a>
+            <a href="#questions">Contact Us</a>
 
-            <h2>
-              WHAT THIS POLICY COVERS
-            </h2>
+          </nav>
+
+          <!-- INTRODUCTION -->
+
+          <article class="legal-block"
+                   id="introduction">
+
+            <span class="legal-number">INTRO</span>
+
+            <h2>WHAT THIS POLICY COVERS</h2>
 
             <p>
 
               This Cookie Policy explains how
               <strong>No Beige Websites</strong>
               uses cookies and similar technologies
-              when you visit our Website.
+              when you visit our public website
+              or use applicable online services
+              operated by us.
 
             </p>
 
             <p>
 
               It should be read alongside our
-              <a href="privacy.html">
-                Privacy Policy
-              </a>,
-              which explains how we handle personal data more generally.
 
-            </p>
+              <a href="privacy.html">Privacy Policy</a>,
 
-          </article>
-
-
-
-
-          <!-- 1 -->
-
-          <article class="legal-block">
-
-            <span class="legal-number">
-              01
-            </span>
-
-            <h2>
-              WHAT ARE COOKIES?
-            </h2>
-
-            <p>
-
-              Cookies are small text files that can be stored
-              on your device when you visit a website.
+              which explains how we handle
+              personal information more generally.
 
             </p>
 
             <p>
 
-              They can be used for things like remembering preferences,
-              keeping a website functioning properly,
-              understanding how visitors use a site,
-              or supporting third-party services.
+              As our services expand,
+              additional functionality may be introduced,
+              including wedding websites,
+              special occasion websites,
+              private guest areas,
+              memorial websites
+              and website assessment tools.
+
+            </p>
+
+            <p>
+
+              References to future or optional functionality
+              apply only where that functionality
+              has been introduced and is being used.
+
+            </p>
+
+            <p>
+
+              We aim to operate in accordance with
+              applicable UK privacy and electronic
+              communications legislation,
+              including the Privacy and Electronic
+              Communications Regulations,
+              the UK General Data Protection Regulation
+              and the Data Protection Act 2018,
+              as amended.
 
             </p>
 
           </article>
 
+          <!-- 01 -->
 
+          <article class="legal-block"
+                   id="what-are-cookies">
 
+            <span class="legal-number">01</span>
 
-          <!-- 2 -->
+            <h2>WHAT ARE COOKIES?</h2>
 
-          <article class="legal-block">
+            <p>
 
-            <span class="legal-number">
-              02
-            </span>
+              Cookies are small text files
+              that can be stored on your device
+              when you visit a website.
 
-            <h2>
-              TYPES OF COOKIES WE USE
-            </h2>
+            </p>
 
+            <p>
+
+              They can be used for purposes such as:
+
+            </p>
+
+            <ul>
+
+              <li>Remembering your preferences.</li>
+
+              <li>Keeping website features functioning.</li>
+
+              <li>Maintaining secure login sessions.</li>
+
+              <li>Protecting websites against misuse.</li>
+
+              <li>Understanding website performance.</li>
+
+              <li>Supporting third-party services.</li>
+
+            </ul>
+
+            <p>
+
+              Websites may also use technologies
+              that perform similar functions,
+              including local storage,
+              session storage,
+              tracking pixels
+              and other browser-based storage mechanisms.
+
+            </p>
+
+            <p>
+
+              References to cookies in this Policy
+              include similar technologies
+              where applicable.
+
+            </p>
+
+          </article>
+
+          <!-- 02 -->
+
+          <article class="legal-block"
+                   id="cookie-types">
+
+            <span class="legal-number">02</span>
+
+            <h2>TYPES OF COOKIES & TECHNOLOGIES</h2>
 
             <div class="cookie-type-grid">
 
-
               <div>
 
-                <strong>
-                  ESSENTIAL TECHNOLOGIES
-                </strong>
+                <strong>ESSENTIAL TECHNOLOGIES</strong>
 
                 <p>
 
-                  Some technologies may be necessary
-                  for the Website to function properly,
-                  provide security or remember
-                  essential Website behaviour.
+                  Technologies necessary to provide
+                  website functionality,
+                  maintain security
+                  or deliver a service
+                  specifically requested by a visitor.
 
                 </p>
 
               </div>
 
-
-
               <div>
 
-                <strong>
-                  PREFERENCE STORAGE
-                </strong>
+                <strong>PREFERENCE STORAGE</strong>
 
                 <p>
 
-                  The Website stores your analytics consent choice
-                  in your browser so that you do not have to answer
-                  the cookie banner every time you visit a new page.
+                  Our website stores your analytics
+                  consent preference in your browser
+                  so that you do not have to answer
+                  the cookie banner on every page.
 
                 </p>
 
               </div>
 
-
-
               <div>
 
-                <strong>
-                  ANALYTICS COOKIES
-                </strong>
+                <strong>ANALYTICS COOKIES</strong>
 
                 <p>
 
-                  No Beige Websites uses
-                  <strong>Google Analytics</strong>
-                  to understand how visitors use the Website.
+                  Google Analytics helps us understand
+                  how visitors use our public website.
 
-                </p>
-
-                <p>
-
-                  Analytics is only enabled after
-                  you choose to accept analytics
-                  through the cookie banner.
+                  Optional analytics storage
+                  is subject to your consent.
 
                 </p>
 
               </div>
 
-
-
               <div>
 
-                <strong>
-                  THIRD-PARTY SERVICES
-                </strong>
+                <strong>FUNCTIONAL TECHNOLOGIES</strong>
 
                 <p>
 
-                  The Website also uses third-party services,
-                  including Google Analytics and Formspree.
-
-                </p>
-
-                <p>
-
-                  These providers operate under
-                  their own privacy and data protection practices.
+                  Where introduced,
+                  additional website functionality
+                  may use browser storage
+                  to remember settings,
+                  maintain progress
+                  or support interactive features.
 
                 </p>
 
               </div>
 
+              <div>
+
+                <strong>AUTHENTICATION TECHNOLOGIES</strong>
+
+                <p>
+
+                  Future private guest areas
+                  or account-based services
+                  may use secure session technologies
+                  to maintain authorised access.
+
+                </p>
+
+              </div>
+
+              <div>
+
+                <strong>THIRD-PARTY TECHNOLOGIES</strong>
+
+                <p>
+
+                  External services may use
+                  cookies or similar technologies
+                  in connection with their functionality.
+
+                </p>
+
+              </div>
 
             </div>
 
+            <p>
+
+              Not every category applies
+              to every website or service.
+
+              Optional technologies will be subject
+              to appropriate consent requirements
+              where applicable.
+
+            </p>
+
           </article>
 
+          <!-- 03 -->
 
+          <article class="legal-block"
+                   id="analytics">
 
+            <span class="legal-number">03</span>
 
-          <!-- 3 -->
-
-          <article class="legal-block">
-
-            <span class="legal-number">
-              03
-            </span>
-
-            <h2>
-              GOOGLE ANALYTICS
-            </h2>
+            <h2>GOOGLE ANALYTICS</h2>
 
             <p>
 
               No Beige Websites uses
               <strong>Google Analytics</strong>
-              to understand how people use the Website.
+              to understand how people
+              use our public website.
 
             </p>
 
             <p>
 
-              This can provide information such as
-              which pages are visited,
-              how visitors found the Website,
-              general device or browser information,
-              and how visitors move around the Website.
+              Analytics may provide information about:
+
+            </p>
+
+            <ul>
+
+              <li>Which pages visitors view.</li>
+
+              <li>How visitors discover the website.</li>
+
+              <li>General device and browser information.</li>
+
+              <li>Interactions with website features.</li>
+
+              <li>General website usage patterns.</li>
+
+            </ul>
+
+            <p>
+
+              We use this information
+              to understand which parts
+              of the website are useful,
+              how visitors discover our services
+              and where improvements may be needed.
 
             </p>
 
             <p>
 
-              We use this information to understand
-              what parts of the Website are useful,
-              how people discover No Beige Websites
-              and where the Website may be improved.
+              Analytics storage is configured
+              to be denied by default.
 
             </p>
 
             <p>
 
-              Analytics storage is denied by default.
-
-              Google Analytics is enabled for analytics purposes
-              only after you select
+              Selecting
               <strong>ACCEPT ANALYTICS</strong>
-              on the cookie banner.
+              allows optional analytics storage
+              in accordance with the website's
+              consent configuration.
 
             </p>
 
             <p>
 
-              No Beige Websites does not intentionally use
-              advertising or behavioural advertising cookies
-              through this Website.
+              Selecting
+              <strong>NO THANKS</strong>
+              leaves optional analytics storage denied.
+
+            </p>
+
+            <p>
+
+              No Beige Websites does not intentionally
+              use advertising or behavioural
+              advertising cookies through
+              its public website.
+
+            </p>
+
+            <p>
+
+              Further information about
+              Google's processing practices
+              is available in the
+
+              <a href="https://policies.google.com/privacy"
+                 target="_blank"
+                 rel="noopener noreferrer">
+
+                Google Privacy Policy.
+
+              </a>
 
             </p>
 
           </article>
 
+          <!-- 04 -->
 
+          <article class="legal-block"
+                   id="formspree">
 
+            <span class="legal-number">04</span>
 
-          <!-- 4 -->
-
-          <article class="legal-block">
-
-            <span class="legal-number">
-              04
-            </span>
-
-            <h2>
-              CONTACT FORM & FORMSPREE
-            </h2>
+            <h2>CONTACT FORMS & FORMSPREE</h2>
 
             <p>
 
-              The contact form on this Website
-              is provided using
-              <strong>Formspree</strong>,
+              The contact form on our public website
+              uses <strong>Formspree</strong>,
               a third-party form submission service.
 
             </p>
 
             <p>
 
-              Formspree processes the information
-              you enter into the form
-              in order to deliver your enquiry
+              Formspree processes information
+              entered into the contact form
+              to deliver enquiries
               to No Beige Websites.
 
             </p>
 
             <p>
 
-              This may include your name,
-              email address,
-              business or project name,
-              current website,
-              project type,
-              message
-              and technical information associated
-              with the submission.
+              This may include:
 
             </p>
 
+            <ul>
+
+              <li>Your name and email address.</li>
+
+              <li>Your business or project name.</li>
+
+              <li>Your existing website address.</li>
+
+              <li>Your chosen service or project type.</li>
+
+              <li>Your message and project requirements.</li>
+
+              <li>Technical submission information.</li>
+
+            </ul>
+
             <p>
 
-              Formspree may use technical information
-              or similar technologies where necessary
+              Formspree may process technical information
+              or use similar technologies
               to provide its service,
               prevent abuse
-              or protect the security of submissions.
+              and protect the security of submissions.
 
             </p>
 
             <p>
 
-              More information about how
-              personal data from contact forms is handled
-              is available in our
-              <a href="privacy.html">
-                Privacy Policy
-              </a>.
+              Form submissions are separate
+              from optional website analytics.
+
+              Rejecting analytics does not itself
+              prevent you from submitting
+              a website enquiry.
+
+            </p>
+
+            <p>
+
+              Further information is available in our
+
+              <a href="privacy.html">Privacy Policy</a>
+
+              and the
+
+              <a href="https://formspree.io/legal/privacy-policy/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+
+                Formspree Privacy Policy.
+
+              </a>
 
             </p>
 
           </article>
 
+          <!-- 05 -->
 
+          <article class="legal-block"
+                   id="fonts">
 
+            <span class="legal-number">05</span>
 
-          <!-- 5 -->
-
-          <article class="legal-block">
-
-            <span class="legal-number">
-              05
-            </span>
-
-            <h2>
-              COOKIE CONSENT
-            </h2>
+            <h2>GOOGLE FONTS</h2>
 
             <p>
 
-              When you first visit the Website,
-              you are given a choice about
-              whether to allow analytics.
+              Our public website uses Google Fonts
+              to display certain typefaces
+              used throughout our design.
 
             </p>
+
+            <p>
+
+              When your browser requests
+              externally hosted fonts,
+              technical connection information,
+              including your IP address,
+              may be transmitted to Google.
+
+            </p>
+
+            <p>
+
+              External font requests are separate
+              from optional Google Analytics storage.
+
+            </p>
+
+            <p>
+
+              Further information about
+              Google's processing of personal information
+              is available through its
+
+              <a href="https://policies.google.com/privacy"
+                 target="_blank"
+                 rel="noopener noreferrer">
+
+                Privacy Policy.
+
+              </a>
+
+            </p>
+
+          </article>
+
+          <!-- 06 -->
+
+          <article class="legal-block"
+                   id="consent">
+
+            <span class="legal-number">06</span>
+
+            <h2>COOKIE CONSENT</h2>
+
+            <p>
+
+              When you first visit our public website,
+              you are presented with a choice
+              about whether to allow optional analytics.
+
+            </p>
+
+            <div class="nb-legal-important">
+
+              <strong>YOUR CHOICE. NOT OURS.</strong>
+
+              <p>
+
+                You do not have to accept optional analytics
+                to browse our public website,
+                explore our services
+                or contact us about a project.
+
+              </p>
+
+            </div>
+
+            <h3>Accept Analytics</h3>
 
             <p>
 
               If you select
               <strong>ACCEPT ANALYTICS</strong>,
               your choice is stored in your browser
-              and analytics storage is enabled.
+              and optional analytics storage
+              is enabled in accordance
+              with the consent configuration.
 
             </p>
+
+            <h3>No Thanks</h3>
 
             <p>
 
               If you select
               <strong>NO THANKS</strong>,
-              analytics storage remains denied
-              and your choice is remembered.
+              optional analytics storage remains denied
+              and your preference is remembered.
 
             </p>
+
+            <h3>Essential technologies</h3>
 
             <p>
 
               Technologies that are strictly necessary
-              for the Website or for a service
-              specifically requested by you
-              may not require consent.
+              to provide a service specifically
+              requested by a visitor
+              may be used without consent
+              where a lawful exemption applies.
+
+            </p>
+
+            <p>
+
+              Additional optional technologies
+              will be subject to appropriate
+              consent requirements before use.
 
             </p>
 
           </article>
 
+          <!-- 07 -->
 
+          <article class="legal-block"
+                   id="preferences">
 
+            <span class="legal-number">07</span>
 
-          <!-- 6 -->
-
-          <article class="legal-block">
-
-            <span class="legal-number">
-              06
-            </span>
-
-            <h2>
-              HOW TO CONTROL COOKIES
-            </h2>
+            <h2>MANAGING YOUR COOKIE PREFERENCES</h2>
 
             <p>
 
-              You can accept or reject analytics
-              using the cookie banner
-              when you first visit the Website.
+              You can accept or reject optional analytics
+              through the cookie banner
+              when first visiting the website.
 
             </p>
 
             <p>
 
-              Most web browsers also allow you
-              to control or delete cookies
-              and stored Website data
-              through their settings.
+              You may withdraw your consent
+              at any time.
+
+              Withdrawal does not affect
+              the lawfulness of processing
+              carried out before consent was withdrawn.
 
             </p>
 
             <p>
 
-              You can usually choose to block cookies,
-              delete existing cookies
-              or control which websites
-              are allowed to store information.
+              You can manage your choice
+              through available website preference controls
+              or through your browser's
+              website data settings.
 
             </p>
 
+            <h3>Resetting your stored preference</h3>
+
             <p>
 
-              Blocking certain cookies
-              or similar technologies
-              may affect how parts
-              of a website or third-party service function.
+              To reset the choice stored
+              by your browser:
+
+            </p>
+
+            <ol>
+
+              <li>
+
+                Open your browser's privacy
+                or website data settings.
+
+              </li>
+
+              <li>
+
+                Locate the stored website data
+                for No Beige Websites.
+
+              </li>
+
+              <li>
+
+                Clear the relevant cookies
+                and local website storage.
+
+              </li>
+
+              <li>
+
+                Reload the website
+                and select your preferred option
+                when the cookie banner appears.
+
+              </li>
+
+            </ol>
+
+            <p>
+
+              Clearing website data may also remove
+              other stored preferences
+              or sign you out of account-based services
+              where applicable.
+
+            </p>
+
+            <h3>Browser controls</h3>
+
+            <p>
+
+              Most browsers allow you to:
+
+            </p>
+
+            <ul>
+
+              <li>Block certain cookies.</li>
+
+              <li>Delete existing cookies.</li>
+
+              <li>Restrict third-party storage.</li>
+
+              <li>Manage website-specific permissions.</li>
+
+              <li>Clear stored browsing information.</li>
+
+            </ul>
+
+            <p>
+
+              Blocking essential technologies
+              may affect certain website features
+              or prevent secure account functionality
+              from operating correctly.
 
             </p>
 
           </article>
 
+          <!-- 08 -->
 
+          <article class="legal-block"
+                   id="event-websites">
 
+            <span class="legal-number">08</span>
 
-          <!-- 7 -->
+            <h2>WEDDINGS & SPECIAL OCCASION WEBSITES</h2>
 
-          <article class="legal-block">
+            <p>
 
-            <span class="legal-number">
-              07
-            </span>
+              Wedding, celebration and personal
+              occasion websites may include
+              additional interactive functionality,
+              depending on the agreed service.
 
-            <h2>
-              THIRD-PARTY SERVICES
-            </h2>
+            </p>
+
+            <p>
+
+              Where introduced,
+              browser storage or similar technologies
+              may support features such as:
+
+            </p>
+
+            <ul>
+
+              <li>Online RSVP forms.</li>
+
+              <li>Invitation preferences.</li>
+
+              <li>Guest access arrangements.</li>
+
+              <li>Event information and schedules.</li>
+
+              <li>Photograph upload functionality.</li>
+
+              <li>Temporary form progress.</li>
+
+              <li>Security and abuse prevention.</li>
+
+            </ul>
+
+            <p>
+
+              Not all wedding or occasion websites
+              will require cookies
+              or additional browser storage.
+
+            </p>
+
+            <p>
+
+              Simple informational websites
+              may operate without optional
+              analytics or account-based technologies.
+
+            </p>
+
+            <p>
+
+              Where additional technologies are introduced,
+              relevant cookie and privacy information
+              will be provided before use.
+
+            </p>
+
+            <p>
+
+              Guest information will not automatically
+              be used for advertising,
+              unrelated marketing or visitor profiling.
+
+            </p>
+
+          </article>
+
+          <!-- 09 -->
+
+          <article class="legal-block"
+                   id="private-access">
+
+            <span class="legal-number">09</span>
+
+            <h2>PRIVATE GUEST AREAS & ACCOUNT ACCESS</h2>
+
+            <p>
+
+              Certain future services may include
+              private guest areas,
+              restricted galleries,
+              client dashboards
+              or account-based functionality.
+
+            </p>
+
+            <p>
+
+              Where these services are introduced,
+              authentication and session technologies
+              may be necessary to:
+
+            </p>
+
+            <ul>
+
+              <li>Maintain an authorised login session.</li>
+
+              <li>Verify access permissions.</li>
+
+              <li>Protect restricted website content.</li>
+
+              <li>Prevent unauthorised access.</li>
+
+              <li>Support secure logout functionality.</li>
+
+              <li>Protect services against misuse.</li>
+
+            </ul>
+
+            <p>
+
+              Technologies strictly necessary
+              to provide requested secure access
+              may be used without consent
+              where a lawful exemption applies.
+
+            </p>
+
+            <p>
+
+              Authentication technologies
+              are separate from optional analytics
+              and advertising technologies.
+
+            </p>
+
+            <p>
+
+              Relevant providers,
+              session arrangements,
+              storage durations and security measures
+              will be documented before
+              the applicable functionality is launched.
+
+            </p>
+
+          </article>
+
+          <!-- 10 -->
+
+          <article class="legal-block"
+                   id="audit-tools">
+
+            <span class="legal-number">10</span>
+
+            <h2>WEBSITE AUDIT & HEALTH CHECK TOOLS</h2>
+
+            <p>
+
+              No Beige Websites is developing
+              website assessment tools
+              intended to help website owners
+              understand technical performance,
+              accessibility indicators,
+              search visibility
+              and potential improvements.
+
+            </p>
+
+            <p>
+
+              Where introduced,
+              these tools may use technologies
+              necessary to support:
+
+            </p>
+
+            <ul>
+
+              <li>Website assessment requests.</li>
+
+              <li>Temporary assessment sessions.</li>
+
+              <li>Displaying assessment results.</li>
+
+              <li>Preventing automated misuse.</li>
+
+              <li>Managing report requests.</li>
+
+              <li>Protecting service availability.</li>
+
+            </ul>
+
+            <p>
+
+              External assessment providers
+              may process submitted website addresses
+              and relevant technical information.
+
+            </p>
+
+            <p>
+
+              The use of a website assessment tool
+              will not automatically constitute
+              consent to unrelated marketing
+              or optional analytics.
+
+            </p>
+
+            <p>
+
+              Applicable providers,
+              storage technologies
+              and retention arrangements
+              will be identified before
+              the tools become available.
+
+            </p>
+
+          </article>
+
+          <!-- 11 -->
+
+          <article class="legal-block"
+                   id="embedded-services">
+
+            <span class="legal-number">11</span>
+
+            <h2>EMBEDDED CONTENT & EXTERNAL SERVICES</h2>
+
+            <p>
+
+              Our websites or future services
+              may include external links
+              or embedded third-party content.
+
+            </p>
+
+            <p>
+
+              Depending on the website,
+              this may include:
+
+            </p>
+
+            <ul>
+
+              <li>Interactive maps.</li>
+
+              <li>Video content.</li>
+
+              <li>Social media content.</li>
+
+              <li>Gift registries.</li>
+
+              <li>Accommodation and booking services.</li>
+
+              <li>Payment services.</li>
+
+              <li>External galleries.</li>
+
+              <li>Third-party communication tools.</li>
+
+            </ul>
+
+            <p>
+
+              Embedded services may process
+              technical information
+              or use cookies and similar technologies
+              when loaded or interacted with.
+
+            </p>
+
+            <p>
+
+              Where consent is required
+              for an embedded service,
+              appropriate consent arrangements
+              must be established before
+              the relevant technologies are used.
+
+            </p>
+
+            <p>
+
+              Following an external link
+              may take you to a website
+              operated by another organisation.
+
+            </p>
+
+            <p>
+
+              Those websites may have
+              their own cookie policies,
+              privacy notices and consent arrangements.
+
+            </p>
+
+          </article>
+
+          <!-- 12 -->
+
+          <article class="legal-block"
+                   id="third-parties">
+
+            <span class="legal-number">12</span>
+
+            <h2>THIRD-PARTY SERVICE PROVIDERS</h2>
 
             <p>
 
               No Beige Websites uses
-              third-party services to provide
-              particular Website functions.
+              third-party services
+              to provide particular website functions.
+
+            </p>
+
+            <h3>Google Analytics</h3>
+
+            <p>
+
+              Used for optional website analytics
+              and understanding visitor interactions.
+
+            </p>
+
+            <h3>Google Fonts</h3>
+
+            <p>
+
+              Used to deliver typography
+              displayed on our public website.
+
+            </p>
+
+            <h3>Formspree</h3>
+
+            <p>
+
+              Used to process and deliver
+              contact form submissions.
+
+            </p>
+
+            <h3>Website infrastructure</h3>
+
+            <p>
+
+              Hosting and infrastructure providers
+              may process technical information
+              necessary to deliver website content,
+              maintain availability
+              and protect services against misuse.
+
+            </p>
+
+            <h3>Future service providers</h3>
+
+            <p>
+
+              Additional services may require
+              database providers,
+              authentication services,
+              storage providers,
+              payment services
+              or website assessment tools.
 
             </p>
 
             <p>
 
-              These currently include
-              <strong>Google Analytics</strong>
-              for Website analytics
-              and
-              <strong>Formspree</strong>
-              for contact form submissions.
+              Relevant providers and technologies
+              will be identified before
+              the applicable services are introduced.
 
             </p>
 
             <p>
 
-              Third-party providers process information
-              according to their own privacy,
-              security and cookie practices.
+              Third-party providers may process
+              information under their own
+              privacy, security and cookie practices,
+              subject to applicable contractual
+              and legal requirements.
 
             </p>
 
           </article>
 
+          <!-- 13 -->
 
+          <article class="legal-block"
+                   id="duration">
 
+            <span class="legal-number">13</span>
 
-          <!-- 8 -->
+            <h2>HOW LONG COOKIES REMAIN ON YOUR DEVICE</h2>
 
-          <article class="legal-block">
+            <p>
 
-            <span class="legal-number">
-              08
-            </span>
+              Different cookies and storage technologies
+              may remain on your device
+              for different periods.
 
-            <h2>
-              CHANGES TO THIS COOKIE POLICY
-            </h2>
+            </p>
+
+            <h3>Session technologies</h3>
+
+            <p>
+
+              Session cookies and session storage
+              are generally intended to operate
+              during a particular browsing session.
+
+              Their behaviour may depend
+              on the browser and service configuration.
+
+            </p>
+
+            <h3>Persistent technologies</h3>
+
+            <p>
+
+              Persistent cookies and local storage
+              may remain on your device
+              after you close your browser.
+
+            </p>
+
+            <p>
+
+              They may be removed when
+              their configured expiry period ends,
+              when the relevant service removes them
+              or when you clear stored website data.
+
+            </p>
+
+            <h3>Consent preferences</h3>
+
+            <p>
+
+              Your analytics consent preference
+              is stored locally in your browser
+              so that the website can remember
+              your previous choice.
+
+            </p>
+
+            <h3>Analytics storage</h3>
+
+            <p>
+
+              Analytics cookie durations depend
+              on the Google Analytics configuration
+              and applicable browser restrictions.
+
+            </p>
+
+            <h3>Additional functionality</h3>
+
+            <p>
+
+              Where new account-based services,
+              private guest areas or other
+              interactive functionality are introduced,
+              applicable storage durations
+              will be documented before launch.
+
+            </p>
+
+          </article>
+
+          <!-- 14 -->
+
+          <article class="legal-block"
+                   id="client-websites">
+
+            <span class="legal-number">14</span>
+
+            <h2>CLIENT WEBSITES</h2>
+
+            <p>
+
+              No Beige Websites designs
+              and develops websites
+              for businesses, individuals,
+              organisations, weddings,
+              celebrations and other projects.
+
+            </p>
+
+            <p>
+
+              Independently operated client websites
+              may use different technologies
+              and third-party services
+              from those used on
+              the No Beige Websites public website.
+
+            </p>
+
+            <p>
+
+              Those websites may require
+              their own cookie policies,
+              privacy notices and consent arrangements.
+
+            </p>
+
+            <p>
+
+              Responsibilities will depend
+              on who operates the website,
+              who determines the purposes
+              of the relevant processing
+              and the agreed service arrangements.
+
+            </p>
+
+            <p>
+
+              Where No Beige Websites operates
+              or manages functionality on behalf
+              of a client, appropriate responsibilities
+              and technical arrangements
+              will be established.
+
+            </p>
+
+            <p>
+
+              This Cookie Policy does not automatically
+              replace the cookie policy
+              of every website we design.
+
+            </p>
+
+          </article>
+
+          <!-- 15 -->
+
+          <article class="legal-block"
+                   id="changes">
+
+            <span class="legal-number">15</span>
+
+            <h2>CHANGES TO THIS COOKIE POLICY</h2>
 
             <p>
 
               We may update this Cookie Policy
-              when the Website changes,
-              new tools are introduced
-              or legal requirements change.
+              when our website changes,
+              new services are introduced,
+              technologies are replaced
+              or applicable legal requirements change.
 
             </p>
 
@@ -763,56 +1535,124 @@
 
             </p>
 
-          </article>
-
-
-
-
-          <!-- 9 -->
-
-          <article class="legal-block">
-
-            <span class="legal-number">
-              09
-            </span>
-
-            <h2>
-              QUESTIONS ABOUT COOKIES?
-            </h2>
-
             <p>
 
-              If you have any questions
-              about how cookies or similar technologies
-              are used on this Website,
-              you can contact No Beige Websites at:
+              Where new technologies require consent,
+              appropriate consent will be obtained
+              before those technologies are used.
 
             </p>
 
             <p>
 
-              <strong>
-                nobeigewebsites@gmail.com
-              </strong>
+              Updating this Cookie Policy
+              does not automatically constitute
+              consent to new optional technologies.
 
             </p>
 
           </article>
 
+          <!-- 16 -->
 
+          <article class="legal-block"
+                   id="questions">
 
+            <span class="legal-number">16</span>
+
+            <h2>QUESTIONS ABOUT COOKIES?</h2>
+
+            <p>
+
+              If you have questions
+              about cookies,
+              browser storage,
+              analytics preferences
+              or similar technologies,
+              you can contact No Beige Websites.
+
+            </p>
+
+            <div class="privacy-contact-card">
+
+              <p>
+
+                <strong>Business Name:</strong>
+
+                No Beige Websites
+
+              </p>
+
+              <p>
+
+                <strong>Email:</strong>
+
+                <a href="mailto:nobeigewebsites@gmail.com">
+
+                  nobeigewebsites@gmail.com
+
+                </a>
+
+              </p>
+
+              <p>
+
+                <strong>Telephone:</strong>
+
+                <a href="tel:+447946589940">
+
+                  07946 589940
+
+                </a>
+
+                |
+
+                <a href="tel:+447719442681">
+
+                  07719 442681
+
+                </a>
+
+              </p>
+
+            </div>
+
+            <p>
+
+              Further information about
+              your personal information
+              and applicable legal rights
+              is available in our
+
+              <a href="privacy.html">Privacy Policy.</a>
+
+            </p>
+
+            <p>
+
+              Information about UK cookie
+              and privacy requirements
+              is also available from the
+
+              <a href="https://ico.org.uk/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+
+                Information Commissioner's Office.
+
+              </a>
+
+            </p>
+
+          </article>
 
           <!-- CONTACT -->
 
           <article class="legal-block legal-block-final">
 
-            <span class="legal-number">
-              COOKIE?
-            </span>
+            <span class="legal-number">COOKIE?</span>
 
-            <h2>
-              NOT THAT KIND.
-            </h2>
+            <h2>NOT THAT KIND.</h2>
 
             <p>
 
@@ -820,178 +1660,197 @@
               a privacy or cookie question,
               send me a message.
 
+              No complicated nonsense.
+              No mysterious internet biscuit conspiracy.
+
             </p>
 
+            <a href="contact.html"
+               class="btn btn-pink">
 
-            <a
-              href="contact.html"
-              class="btn btn-pink"
-            >
               CONTACT NO BEIGE WEBSITES
+
             </a>
 
           </article>
 
-
         </div>
-
 
       </div>
 
-
     </section>
-
 
   </main>
 
-
-
-
-  <!-- ======================================================
-       FOOTER
-       ====================================================== -->
+  <!-- FOOTER -->
 
   <footer class="site-footer site-footer-expanded">
 
-
     <div class="footer-brand">
 
-      <strong>
-        NO BEIGE WEBSITES
-      </strong>
+      <strong>NO BEIGE WEBSITES</strong>
 
       <span>
-        BESPOKE WEBSITES WITH PERSONALITY
+
+        FOR BUSINESS. FOR LIFE. WITH PERSONALITY.
+
       </span>
 
       <span>
-        © 2026 No Beige Websites
+
+        © <span id="footer-year">2026</span>
+        No Beige Websites
+
       </span>
 
     </div>
 
+    <nav class="footer-nav"
+         aria-label="Footer navigation">
 
-    <nav
-      class="footer-nav"
-      aria-label="Footer navigation"
-    >
+      <a href="services.html#business">
 
-      <a href="services.html">
-        WHAT I DO
+        BUSINESS WEBSITES
+
       </a>
 
-      <a href="work.html">
-        THE WORK
+      <a href="services.html#weddings">
+
+        WEDDING WEBSITES
+
       </a>
 
-      <a href="pricing.html">
-        PRICING
+      <a href="services.html#occasions">
+
+        SPECIAL OCCASIONS
+
       </a>
 
-      <a href="about.html">
-        ABOUT
+      <a href="services.html#personal">
+
+        PERSONAL WEBSITES
+
       </a>
 
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
+      <a href="services.html#community">
+
+        CHARITIES & COMMUNITIES
+
       </a>
 
-      <a href="contact.html">
-        CONTACT
+      <a href="services.html#memorial">
+
+        MEMORIAL WEBSITES
+
       </a>
+
+      <a href="services.html#website-audit">
+
+        WEBSITE AUDITS
+
+      </a>
+
+      <a href="services.html">WHAT I DO</a>
+
+      <a href="work.html">THE WORK</a>
+
+      <a href="pricing.html">PRICING</a>
+
+      <a href="about.html">ABOUT</a>
+
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
+
+      <a href="contact.html">CONTACT</a>
 
     </nav>
 
-
-    <nav
-      class="footer-legal"
-      aria-label="Legal navigation"
-    >
+    <nav class="footer-legal"
+         aria-label="Legal navigation">
 
       <a href="terms.html">
+
         TERMS & CONDITIONS
+
       </a>
 
-      <a href="privacy.html">
-        PRIVACY
-      </a>
+      <a href="privacy.html">PRIVACY</a>
 
-      <a href="cookies.html">
+      <a href="cookies.html"
+         aria-current="page">
+
         COOKIES
+
       </a>
 
-      <a href="disclaimer.html">
-        DISCLAIMER
-      </a>
+      <a href="disclaimer.html">DISCLAIMER</a>
 
     </nav>
-
 
   </footer>
 
+  <!-- COOKIE CONSENT -->
 
-
-
-  <!-- ======================================================
-       COOKIE CONSENT
-       ====================================================== -->
-
-  <div
-    class="cookie-banner"
-    id="cookie-banner"
-    role="dialog"
-    aria-label="Cookie preferences"
-    aria-live="polite"
-    hidden
-  >
+  <div class="cookie-banner"
+       id="cookie-banner"
+       role="dialog"
+       aria-label="Cookie preferences"
+       aria-live="polite"
+       hidden>
 
     <div class="cookie-banner-copy">
 
       <strong>
+
         COOKIES. THE USEFUL KIND, NOT THE CHOCOLATE KIND. 🍪
+
       </strong>
 
       <p>
-        I use analytics to see how people use No Beige Websites —
-        things like which pages get visited and how people found the site.
-        It helps me work out what's working and what's being completely ignored.
+
+        I use optional analytics to see how people
+        use No Beige Websites — things like
+        which pages get visited
+        and how people found the site.
+
+        It helps me work out what's working
+        and what's being completely ignored.
+
+        You can accept or reject analytics
+        and still use the website.
+
       </p>
 
       <a href="cookies.html">
+
         READ THE COOKIE POLICY
+
       </a>
 
     </div>
 
-
     <div class="cookie-banner-actions">
 
-      <button
-        type="button"
-        id="cookie-accept"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-accept"
+              class="cookie-btn">
+
         ACCEPT ANALYTICS
+
       </button>
 
-      <button
-        type="button"
-        id="cookie-reject"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-reject"
+              class="cookie-btn">
+
         NO THANKS
+
       </button>
 
     </div>
 
   </div>
 
-
-
-
-  <!-- ======================================================
-       MOBILE MENU
-       ====================================================== -->
+  <!-- MOBILE MENU -->
 
   <script>
 
@@ -1001,13 +1860,14 @@
     const mobileMenu =
       document.querySelector('.mobile-menu');
 
-
     if (menuButton && mobileMenu) {
 
-      menuButton.addEventListener('click', () => {
+      function setMenuState(isOpen) {
 
-        const isOpen =
-          mobileMenu.classList.toggle('is-open');
+        mobileMenu.classList.toggle(
+          'is-open',
+          isOpen
+        );
 
         menuButton.classList.toggle(
           'is-open',
@@ -1016,15 +1876,66 @@
 
         menuButton.setAttribute(
           'aria-expanded',
-          isOpen ? 'true' : 'false'
+          String(isOpen)
         );
+
+        menuButton.setAttribute(
+          'aria-label',
+          isOpen
+            ? 'Close navigation menu'
+            : 'Open navigation menu'
+        );
+
+      }
+
+      menuButton.addEventListener('click', () => {
+
+        setMenuState(
+          !mobileMenu.classList.contains('is-open')
+        );
+
+      });
+
+      mobileMenu.querySelectorAll('a').forEach(link => {
+
+        link.addEventListener('click', () => {
+
+          setMenuState(false);
+
+        });
+
+      });
+
+      document.addEventListener('keydown', event => {
+
+        if (
+          event.key === 'Escape' &&
+          mobileMenu.classList.contains('is-open')
+        ) {
+
+          setMenuState(false);
+
+          menuButton.focus();
+
+        }
 
       });
 
     }
 
-  </script>
+    // AUTOMATIC FOOTER YEAR
 
+    const footerYear =
+      document.getElementById('footer-year');
+
+    if (footerYear) {
+
+      footerYear.textContent =
+        new Date().getFullYear();
+
+    }
+
+  </script>
 
 </body>
 
