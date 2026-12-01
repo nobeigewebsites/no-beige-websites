@@ -5,45 +5,366 @@
 
   <meta charset="UTF-8">
 
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-  <meta
-    name="description"
-    content="Website design case studies from No Beige Websites, including gaming, financial services, personal branding and veterans support projects."
-  >
+  <meta name="description"
+        content="Explore website design projects from No Beige Websites, including financial services, gaming, personal branding, community organisations and upcoming wedding and special occasion website designs.">
 
-  <title>
-    The Work | No Beige Websites
-  </title>
+  <title>Portfolio & Website Design Projects | No Beige Websites</title>
 
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
 
-  <!-- GOOGLE FONTS -->
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
 
-  <link
-    rel="preconnect"
-    href="https://fonts.googleapis.com"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
+        rel="stylesheet">
 
-  <link
-    rel="preconnect"
-    href="https://fonts.gstatic.com"
-    crossorigin
-  >
+  <link rel="stylesheet" href="style.css?v=11">
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
-    rel="stylesheet"
-  >
+  <style>
 
+    .nb-portfolio-nav {
+      padding: 35px 6%;
+      background: #fff8ed;
+      color: #242124;
+      border-bottom: 2px solid #242124;
+    }
 
-  <link
-    rel="stylesheet"
-    href="style.css?v=11"
-  >
+    .nb-portfolio-nav-inner {
+      max-width: 1300px;
+      margin: 0 auto;
+    }
 
+    .nb-portfolio-nav p {
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      margin: 0 0 18px;
+    }
+
+    .nb-portfolio-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .nb-portfolio-links a {
+      padding: 12px 16px;
+      border: 2px solid #242124;
+      background: #fffaf4;
+      color: #242124;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 900;
+      box-shadow: 3px 3px 0 #242124;
+      transition: transform .2s, background .2s;
+    }
+
+    .nb-portfolio-links a:hover {
+      background: #ffd3df;
+      transform: translateY(-3px);
+    }
+
+    .nb-portfolio-links a:focus-visible,
+    .nb-project-link:focus-visible,
+    .nb-demo-card a:focus-visible {
+      outline: 3px solid currentColor;
+      outline-offset: 5px;
+    }
+
+    .project-case,
+    #upcoming-designs {
+      scroll-margin-top: 120px;
+    }
+
+    .nb-project-link {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 14px 20px;
+      background: #ffd3df;
+      color: #242124;
+      border: 2px solid #242124;
+      font-size: 12px;
+      font-weight: 900;
+      text-decoration: none;
+      box-shadow: 4px 4px 0 #242124;
+    }
+
+    .nb-project-link:hover {
+      background: #fff0c8;
+    }
+
+    .nb-project-update {
+      margin: 25px 0;
+      padding: 22px;
+      background: #fff8ed;
+      color: #242124;
+      border-left: 5px solid #9e2353;
+    }
+
+    .nb-project-update strong {
+      display: block;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+
+    .nb-project-update p {
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    .nb-demo-section {
+      padding: clamp(60px, 8vw, 110px) 6%;
+      background: #fff0c8;
+      color: #242124;
+    }
+
+    .nb-demo-inner {
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+
+    .nb-demo-heading {
+      max-width: 850px;
+      margin: 0 auto 45px;
+      text-align: center;
+    }
+
+    .nb-demo-kicker {
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      margin-bottom: 18px;
+    }
+
+    .nb-demo-heading h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(36px, 5vw, 70px);
+      line-height: 1.1;
+      margin: 0 0 24px;
+    }
+
+    .nb-demo-heading h2 span {
+      display: block;
+      font-family: 'Caveat', cursive;
+      color: #9e2353;
+      font-size: 1.15em;
+    }
+
+    .nb-demo-heading > p:last-child {
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .nb-demo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .nb-demo-card {
+      display: flex;
+      flex-direction: column;
+      background: #fffaf4;
+      border: 2px solid #242124;
+      box-shadow: 5px 5px 0 #242124;
+      overflow: hidden;
+    }
+
+    .nb-demo-preview {
+      min-height: 190px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 25px;
+      border-bottom: 2px solid #242124;
+    }
+
+    .nb-demo-preview small {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 3px;
+      margin-bottom: 14px;
+    }
+
+    .nb-demo-preview strong {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(28px, 3vw, 42px);
+      line-height: 1.1;
+    }
+
+    .nb-demo-preview em {
+      font-family: 'Caveat', cursive;
+      font-size: 23px;
+      margin-top: 12px;
+    }
+
+    .nb-demo-botanical {
+      background: #dce6d7;
+      color: #344b36;
+    }
+
+    .nb-demo-luxe {
+      background: #292526;
+      color: #f0d7a4;
+    }
+
+    .nb-demo-bohemian {
+      background: #e8bca3;
+      color: #633b2b;
+    }
+
+    .nb-demo-modern {
+      background: #f1efeb;
+      color: #242124;
+    }
+
+    .nb-demo-romantic {
+      background: #f5d9e0;
+      color: #843c57;
+    }
+
+    .nb-demo-destination {
+      background: #dce8ee;
+      color: #285b75;
+    }
+
+    .nb-demo-content {
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .nb-demo-status {
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      color: #6b555d;
+      margin-bottom: 12px;
+    }
+
+    .nb-demo-content h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 25px;
+      margin: 0 0 12px;
+    }
+
+    .nb-demo-content p {
+      font-size: 14px;
+      line-height: 1.7;
+      margin: 0 0 20px;
+    }
+
+    .nb-demo-content a {
+      color: #9e2353;
+      font-size: 12px;
+      font-weight: 900;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      margin-top: auto;
+    }
+
+    .nb-demo-note {
+      max-width: 850px;
+      margin: 40px auto 0;
+      text-align: center;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    .nb-more-projects {
+      padding: clamp(60px, 8vw, 100px) 6%;
+      background: #f5d9e0;
+      color: #242124;
+    }
+
+    .nb-more-projects-inner {
+      max-width: 1250px;
+      margin: 0 auto;
+    }
+
+    .nb-more-projects-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 35px;
+    }
+
+    .nb-more-project-card {
+      padding: 25px;
+      border: 2px solid #242124;
+      background: #fffaf4;
+      box-shadow: 4px 4px 0 #242124;
+    }
+
+    .nb-more-project-card > span {
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    .nb-more-project-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 25px;
+      margin: 15px 0;
+    }
+
+    .nb-more-project-card p {
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .nb-more-project-card a {
+      color: #9e2353;
+      font-size: 12px;
+      font-weight: 900;
+      text-underline-offset: 4px;
+    }
+
+    @media (max-width: 1000px) {
+
+      .nb-demo-grid,
+      .nb-more-projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+    }
+
+    @media (max-width: 600px) {
+
+      .nb-demo-grid,
+      .nb-more-projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nb-demo-preview {
+        min-height: 170px;
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .nb-portfolio-links a {
+        transition: none;
+      }
+
+      .nb-portfolio-links a:hover {
+        transform: none;
+      }
+
+    }
+
+  </style>
 
   <!-- COOKIE CONSENT + GOOGLE ANALYTICS -->
 
@@ -51,99 +372,74 @@
 
 </head>
 
-
-
 <body>
 
-
-  <!-- ======================================================
-       HEADER
-       ====================================================== -->
+  <!-- HEADER -->
 
   <header class="site-header">
 
+    <a href="index.html"
+       class="header-logo"
+       aria-label="No Beige Websites home">
 
-    <a
-      href="index.html"
-      class="header-logo"
-      aria-label="No Beige Websites home"
-    >
-
-      <img
-        src="images/logono.png"
-        alt="No Beige Websites"
-      >
+      <img src="images/logono.png"
+           alt="No Beige Websites">
 
     </a>
 
+    <nav class="main-nav"
+         aria-label="Main navigation">
 
+      <a href="index.html">HOME</a>
 
-    <!-- DESKTOP NAVIGATION -->
+      <a href="services.html">WHAT I DO</a>
 
-    <nav class="main-nav">
+      <a href="services.html#website-types">WHO IT'S FOR</a>
 
-      <a href="index.html">
-        HOME
-      </a>
+      <a href="work.html"
+         class="active"
+         aria-current="page">THE WORK</a>
 
-      <a href="services.html">
-        WHAT I DO
-      </a>
+      <a href="pricing.html">PRICING</a>
 
-      <a
-        href="work.html"
-        class="active"
-      >
-        THE WORK
-      </a>
+      <a href="about.html">ABOUT</a>
 
-      <a href="pricing.html">
-        PRICING
-      </a>
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
 
-      <a href="about.html">
-        WHO THE HELL AM I?
-      </a>
-
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
-      </a>
-
-      <a href="contact.html">
-        CONTACT
-      </a>
+      <a href="contact.html">CONTACT</a>
 
     </nav>
 
+    <button class="mobile-menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu">
 
-
-    <!-- MOBILE MENU BUTTON -->
-
-    <button
-      class="mobile-menu-toggle"
-      type="button"
-      aria-label="Open navigation menu"
-      aria-expanded="false"
-      aria-controls="mobile-menu"
-    >
       <span></span>
       <span></span>
       <span></span>
+
     </button>
 
-
-
-    <!-- MOBILE NAVIGATION -->
-
-    <nav
-      class="mobile-menu"
-      id="mobile-menu"
-      aria-label="Mobile navigation"
-    >
+    <nav class="mobile-menu"
+         id="mobile-menu"
+         aria-label="Mobile navigation">
 
       <a href="index.html">HOME</a>
       <a href="services.html">WHAT I DO</a>
-      <a href="work.html">THE WORK</a>
+      <a href="services.html#website-types">WHO IT'S FOR</a>
+      <a href="services.html#weddings">WEDDING WEBSITES</a>
+      <a href="services.html#occasions">SPECIAL OCCASIONS</a>
+      <a href="services.html#personal">PERSONAL WEBSITES</a>
+      <a href="services.html#community">CHARITIES & COMMUNITIES</a>
+      <a href="services.html#memorial">MEMORIAL WEBSITES</a>
+      <a href="services.html#website-audit">WEBSITE AUDITS</a>
+
+      <a href="work.html"
+         class="active"
+         aria-current="page">THE WORK</a>
+
       <a href="pricing.html">PRICING</a>
       <a href="about.html">WHO THE HELL AM I?</a>
       <a href="make-good-loud.html">MAKE GOOD LOUD</a>
@@ -151,42 +447,31 @@
 
     </nav>
 
+    <a href="contact.html"
+       class="header-cta">
 
-
-    <a
-      href="contact.html"
-      class="header-cta"
-    >
       LET'S TALK
       <span>→</span>
-    </a>
 
+    </a>
 
   </header>
 
-
-
-
   <main>
 
-
-    <!-- ======================================================
-         WORK HERO
-         ====================================================== -->
+    <!-- WORK HERO -->
 
     <section class="work-page-hero">
 
-
       <div class="work-page-hero-copy">
-
 
         <p class="work-page-eyebrow">
 
-          DIFFERENT BUSINESSES
+          DIFFERENT PEOPLE
 
           <span>◆</span>
 
-          DIFFERENT PROBLEMS
+          DIFFERENT PURPOSES
 
           <span>◆</span>
 
@@ -194,116 +479,116 @@
 
         </p>
 
-
-
         <h1>
 
           THE WORK.
 
           <span>
+
             And the thinking behind it.
+
           </span>
 
         </h1>
 
-
-
         <p class="work-page-intro">
 
           A financial planner, a gaming guild,
-          a veterans support organisation and a personal brand
-          have absolutely no reason to look like they came
-          off the same template conveyor belt.
+          a veterans support organisation,
+          a personal brand and a couple getting married
+          have absolutely no reason to look like they
+          came off the same template conveyor belt.
 
-          So they don't.
+          So they shouldn't.
+
+          Every project has its own purpose,
+          personality, audience and story.
+
+          That's where the design starts.
 
         </p>
 
-
       </div>
-
-
 
       <div class="work-page-hero-art">
 
-
         <div class="work-scribble-card">
 
-          <strong>
-            THE RULE:
-          </strong>
+          <strong>THE RULE:</strong>
 
-          <span>
-            Business first.
-          </span>
+          <span>Purpose first.</span>
 
-          <em>
-            Website second.
-          </em>
+          <em>Website second.</em>
 
         </div>
 
-
       </div>
-
 
     </section>
 
+    <!-- PORTFOLIO NAVIGATION -->
 
+    <section class="nb-portfolio-nav">
 
+      <div class="nb-portfolio-nav-inner">
 
-    <!-- ======================================================
-         PROJECT 01 — ROTATING CHAOS
-         ====================================================== -->
+        <p>JUMP TO THE GOOD STUFF</p>
 
-    <section class="project-case project-case-dark">
+        <nav class="nb-portfolio-links"
+             aria-label="Portfolio projects">
 
+          <a href="#rotating-chaos">GAMING & COMMUNITY</a>
+
+          <a href="#holdaway">BUSINESS REDESIGN</a>
+
+          <a href="#flamingo-rise">PERSONAL BRANDING</a>
+
+          <a href="#veterans-backbone">SUPPORT ORGANISATIONS</a>
+
+          <a href="#upcoming-designs">WEDDING DESIGN CONCEPTS</a>
+
+          <a href="#more-projects">WHAT ELSE I CAN BUILD</a>
+
+        </nav>
+
+      </div>
+
+    </section>
+
+    <!-- PROJECT 01 — ROTATING CHAOS -->
+
+    <section class="project-case project-case-dark"
+             id="rotating-chaos">
 
       <div class="project-case-head">
 
-
-        <span class="project-number">
-          01
-        </span>
-
+        <span class="project-number">01</span>
 
         <div>
 
-
           <p class="project-kicker">
-            GAMING ◆ COMMUNITY ◆ CUSTOM BUILD
-          </p>
 
+            GAMING ◆ COMMUNITY ◆ CUSTOM BUILD
+
+          </p>
 
           <h2>
 
             ROTATING
 
-            <span>
-              CHAOS.
-            </span>
+            <span>CHAOS.</span>
 
           </h2>
 
-
         </div>
-
 
       </div>
 
-
-
-
       <div class="project-story-grid">
-
 
         <div class="project-story-copy">
 
-
-          <h3>
-            WHAT IS IT?
-          </h3>
-
+          <h3>WHAT IS IT?</h3>
 
           <p>
 
@@ -314,32 +599,22 @@
 
           </p>
 
-
-
-          <h3>
-            THE BRIEF
-          </h3>
-
+          <h3>THE BRIEF</h3>
 
           <p>
 
-            Build a guild website that feels like the people
-            actually using it.
+            Build a guild website that feels like
+            the people actually using it.
 
             It needed to house class builds,
-            dungeon mechanics,
-            guild information,
+            dungeon mechanics, guild information,
             events and community content
-            without becoming one enormous wall of gaming information.
+            without becoming one enormous wall
+            of gaming information.
 
           </p>
 
-
-
-          <h3>
-            THE CHALLENGE
-          </h3>
-
+          <h3>THE CHALLENGE</h3>
 
           <p>
 
@@ -355,12 +630,7 @@
 
           </p>
 
-
-
-          <h3>
-            THE APPROACH
-          </h3>
-
+          <h3>THE APPROACH</h3>
 
           <p>
 
@@ -371,16 +641,13 @@
             for builds and dungeon mechanics.
 
             The visual design creates atmosphere.
-            The structure stops the atmosphere becoming a bloody maze.
+
+            The structure stops the atmosphere
+            becoming a bloody maze.
 
           </p>
 
-
-
-          <h3>
-            WHAT IT NEEDED TO DO
-          </h3>
-
+          <h3>WHAT IT NEEDED TO DO</h3>
 
           <p>
 
@@ -391,121 +658,76 @@
 
           </p>
 
-
-
           <div class="project-tags">
 
-            <span>
-              GAMING
-            </span>
-
-            <span>
-              COMMUNITY
-            </span>
-
-            <span>
-              CONTENT HEAVY
-            </span>
-
-            <span>
-              CUSTOM DESIGN
-            </span>
+            <span>GAMING</span>
+            <span>COMMUNITY</span>
+            <span>CONTENT HEAVY</span>
+            <span>CUSTOM DESIGN</span>
 
           </div>
 
-
         </div>
-
-
-
 
         <div class="project-case-visual project-large-visual">
 
-
-          <img
-            src="images/rotating-chaos.png"
-            alt="Rotating Chaos Neverwinter guild website"
-          >
-
+          <img src="images/rotating-chaos.png"
+               alt="Rotating Chaos Neverwinter guild website"
+               loading="lazy"
+               decoding="async">
 
         </div>
 
-
       </div>
-
 
     </section>
 
+    <!-- PROJECT 02 — HOLDAWAY FINANCIAL SERVICES -->
 
-
-
-    <!-- ======================================================
-         PROJECT 02 — HOLDAWAY FINANCIAL SERVICES
-         ====================================================== -->
-
-    <section class="project-case project-case-light">
-
+    <section class="project-case project-case-light"
+             id="holdaway">
 
       <div class="project-case-head">
 
-
-        <span class="project-number">
-          02
-        </span>
-
+        <span class="project-number">02</span>
 
         <div>
 
-
           <p class="project-kicker">
-            FINANCIAL SERVICES ◆ WEBSITE RESCUE ◆ REDESIGN
-          </p>
 
+            FINANCIAL SERVICES ◆ WEBSITE RESCUE ◆ REDESIGN
+
+          </p>
 
           <h2>
 
             HOLDAWAY
 
-            <span>
-              FINANCIAL SERVICES.
-            </span>
+            <span>FINANCIAL SERVICES.</span>
 
           </h2>
 
-
         </div>
-
 
       </div>
 
-
-
-
       <div class="project-story-grid project-story-grid-reverse">
-
 
         <div class="project-story-copy">
 
-
-          <h3>
-            WHAT IS IT?
-          </h3>
-
+          <h3>WHAT IS IT?</h3>
 
           <p>
 
-            Holdaway Financial Services is a financial planning business
-            helping clients understand their options
-            and make informed decisions about their finances.
+            Holdaway Financial Services is a financial
+            planning business helping clients understand
+            their options and make informed decisions
+            about their finances, including financial
+            planning for expatriates.
 
           </p>
 
-
-
-          <h3>
-            THE BRIEF
-          </h3>
-
+          <h3>THE BRIEF</h3>
 
           <p>
 
@@ -517,21 +739,15 @@
 
           </p>
 
-
-
           <p class="project-translation">
 
             The less technical version:
+
             “Please sort this website out.” 😂
 
           </p>
 
-
-
-          <h3>
-            THE PROBLEM
-          </h3>
-
+          <h3>THE PROBLEM</h3>
 
           <p>
 
@@ -542,22 +758,19 @@
 
             The expertise was there.
 
-            The website simply wasn't representing it particularly well.
+            The website simply wasn't representing
+            it particularly well.
 
           </p>
 
-
-
-          <h3>
-            THE APPROACH
-          </h3>
-
+          <h3>THE APPROACH</h3>
 
           <p>
 
             Keep the credibility financial services needs,
             without making visitors feel like
-            they've accidentally wandered into a bank's annual report.
+            they've accidentally wandered into
+            a bank's annual report.
 
             The rebuild introduced clearer structure,
             stronger typography,
@@ -566,12 +779,26 @@
 
           </p>
 
+          <h3>MORE THAN A VISUAL REDESIGN</h3>
 
+          <p>
 
-          <h3>
-            WHAT IT NEEDED TO DO
-          </h3>
+            The project also involved reviewing
+            the website's technical setup,
+            search engine foundations,
+            domain arrangements and ongoing
+            website running costs.
 
+            Because making a website look better
+            is only part of the job.
+
+            It should also be practical to maintain,
+            straightforward to manage
+            and appropriate for the business.
+
+          </p>
+
+          <h3>WHAT IT NEEDED TO DO</h3>
 
           <p>
 
@@ -582,245 +809,201 @@
 
           </p>
 
+          <div class="nb-project-update">
 
+            <strong>PROJECT UPDATE — DECEMBER 2026</strong>
+
+            <p>
+
+              The redesigned website is live.
+
+              The website build, content updates,
+              search engine foundations and website
+              audit have been completed.
+
+              The remaining email hosting arrangements
+              are being handled separately.
+
+            </p>
+
+          </div>
 
           <div class="project-tags">
 
-            <span>
-              WEBSITE RESCUE
-            </span>
-
-            <span>
-              FINANCIAL SERVICES
-            </span>
-
-            <span>
-              REDESIGN
-            </span>
-
-            <span>
-              STRUCTURE
-            </span>
+            <span>WEBSITE RESCUE</span>
+            <span>FINANCIAL SERVICES</span>
+            <span>REDESIGN</span>
+            <span>STRUCTURE</span>
+            <span>SEO FOUNDATIONS</span>
+            <span>RUNNING-COST REVIEW</span>
+            <span>DOMAIN MANAGEMENT</span>
 
           </div>
 
+          <a href="https://expatfinancialplans.com/"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="nb-project-link">
+
+            VISIT THE LIVE WEBSITE ↗
+
+          </a>
 
         </div>
 
-
-
-
-        <!-- ==================================================
-             HOLDAWAY BEFORE / AFTER
-             ================================================== -->
+        <!-- BEFORE / AFTER COMPARISON -->
 
         <div class="holdaway-comparison">
 
-
           <div class="comparison-heading">
 
-            <span>
-              BEFORE
-            </span>
+            <span>BEFORE</span>
 
-            <strong>
-              →
-            </strong>
+            <strong>→</strong>
 
-            <span>
-              AFTER
-            </span>
+            <span>AFTER</span>
 
           </div>
-
-
-
 
           <div class="holdaway-before-after-grid">
 
-
-            <!-- BEFORE COLUMN -->
+            <!-- BEFORE -->
 
             <div class="comparison-side">
-
 
               <div class="comparison-side-title comparison-side-title-before">
+
                 BEFORE
+
               </div>
 
-
-
               <figure class="comparison-card comparison-before">
 
-
-                <img
-                  src="images/holdaway-before-1.png"
-                  alt="Holdaway Financial Services old homepage before redesign"
-                >
-
+                <img src="images/holdaway-before-1.png"
+                     alt="Holdaway Financial Services original homepage before redesign"
+                     loading="lazy"
+                     decoding="async">
 
                 <figcaption>
+
                   The original homepage.
+
                 </figcaption>
 
-
               </figure>
-
-
 
               <figure class="comparison-card comparison-before">
 
-
-                <img
-                  src="images/holdaway-before-2.png"
-                  alt="Holdaway Financial Services old Who I Can Help page before redesign"
-                >
-
+                <img src="images/holdaway-before-2.png"
+                     alt="Holdaway Financial Services original Who I Can Help page"
+                     loading="lazy"
+                     decoding="async">
 
                 <figcaption>
+
                   The original Who I Can Help page.
+
                 </figcaption>
 
-
               </figure>
-
 
             </div>
 
-
-
-
-            <!-- AFTER COLUMN -->
+            <!-- AFTER -->
 
             <div class="comparison-side">
 
-
               <div class="comparison-side-title comparison-side-title-after">
+
                 AFTER
+
               </div>
 
-
-
               <figure class="comparison-card comparison-after">
 
-
-                <img
-                  src="images/holdaway-financial-services.png"
-                  alt="Holdaway Financial Services redesigned homepage"
-                >
-
+                <img src="images/holdaway-financial-services.png"
+                     alt="Holdaway Financial Services redesigned homepage"
+                     loading="lazy"
+                     decoding="async">
 
                 <figcaption>
+
                   The redesigned homepage.
+
                 </figcaption>
 
-
               </figure>
-
-
 
               <figure class="comparison-card comparison-after">
 
-
-                <img
-                  src="images/holdaway-after-2.png"
-                  alt="Holdaway Financial Services redesigned internal page"
-                >
-
+                <img src="images/holdaway-after-2.png"
+                     alt="Holdaway Financial Services redesigned internal page"
+                     loading="lazy"
+                     decoding="async">
 
                 <figcaption>
-                  The new design carried through the rest of the site.
+
+                  The new design carried through
+                  the rest of the site.
+
                 </figcaption>
 
-
               </figure>
-
 
             </div>
-
 
           </div>
 
-
         </div>
-
 
       </div>
 
-
     </section>
 
+    <!-- PROJECT 03 — FLAMINGO RISE -->
 
-
-
-    <!-- ======================================================
-         PROJECT 03 — FLAMINGO RISE
-         ====================================================== -->
-
-    <section class="project-case project-case-pink">
-
+    <section class="project-case project-case-pink"
+             id="flamingo-rise">
 
       <div class="project-case-head">
 
-
-        <span class="project-number">
-          03
-        </span>
-
+        <span class="project-number">03</span>
 
         <div>
 
-
           <p class="project-kicker">
-            PERSONAL BRAND ◆ STORYTELLING ◆ COACHING
-          </p>
 
+            PERSONAL BRAND ◆ STORYTELLING ◆ COACHING
+
+          </p>
 
           <h2>
 
             FLAMINGO
 
-            <span>
-              RISE.
-            </span>
+            <span>RISE.</span>
 
           </h2>
 
-
         </div>
-
 
       </div>
 
-
-
-
       <div class="project-story-grid">
-
 
         <div class="project-story-copy">
 
-
-          <h3>
-            WHAT IS IT?
-          </h3>
-
+          <h3>WHAT IS IT?</h3>
 
           <p>
 
             Flamingo Rise is a personal,
             emotionally-led brand centred around growth,
-            lived experience,
-            encouragement and connection.
+            lived experience, encouragement and connection.
 
           </p>
 
-
-
-          <h3>
-            THE BRIEF
-          </h3>
-
+          <h3>THE BRIEF</h3>
 
           <p>
 
@@ -834,12 +1017,7 @@
 
           </p>
 
-
-
-          <h3>
-            THE CHALLENGE
-          </h3>
-
+          <h3>THE CHALLENGE</h3>
 
           <p>
 
@@ -853,12 +1031,7 @@
 
           </p>
 
-
-
-          <h3>
-            THE APPROACH
-          </h3>
-
+          <h3>THE APPROACH</h3>
 
           <p>
 
@@ -872,12 +1045,7 @@
 
           </p>
 
-
-
-          <h3>
-            WHAT IT NEEDED TO DO
-          </h3>
-
+          <h3>WHAT IT NEEDED TO DO</h3>
 
           <p>
 
@@ -888,106 +1056,64 @@
 
           </p>
 
-
-
           <div class="project-tags">
 
-            <span>
-              PERSONAL BRAND
-            </span>
-
-            <span>
-              STORYTELLING
-            </span>
-
-            <span>
-              COACHING
-            </span>
-
-            <span>
-              SOFTER DESIGN
-            </span>
+            <span>PERSONAL BRAND</span>
+            <span>STORYTELLING</span>
+            <span>COACHING</span>
+            <span>SOFTER DESIGN</span>
 
           </div>
 
-
         </div>
-
-
-
 
         <div class="project-case-visual project-large-visual">
 
-
-          <img
-            src="images/flamingo-rise.png"
-            alt="Flamingo Rise personal brand website"
-          >
-
+          <img src="images/flamingo-rise.png"
+               alt="Flamingo Rise personal brand website"
+               loading="lazy"
+               decoding="async">
 
         </div>
 
-
       </div>
-
 
     </section>
 
+    <!-- PROJECT 04 — VETERANS BACKBONE -->
 
-
-
-    <!-- ======================================================
-         PROJECT 04 — VETERANS BACKBONE
-         ====================================================== -->
-
-    <section class="project-case project-case-teal">
-
+    <section class="project-case project-case-teal"
+             id="veterans-backbone">
 
       <div class="project-case-head">
 
-
-        <span class="project-number">
-          04
-        </span>
-
+        <span class="project-number">04</span>
 
         <div>
 
-
           <p class="project-kicker">
-            VETERANS SUPPORT ◆ INFORMATION ◆ ORGANISATION
-          </p>
 
+            VETERANS SUPPORT ◆ INFORMATION ◆ ORGANISATION
+
+          </p>
 
           <h2>
 
             VETERANS
 
-            <span>
-              BACKBONE.
-            </span>
+            <span>BACKBONE.</span>
 
           </h2>
 
-
         </div>
-
 
       </div>
 
-
-
-
       <div class="project-story-grid project-story-grid-reverse">
-
 
         <div class="project-story-copy">
 
-
-          <h3>
-            WHAT IS IT?
-          </h3>
-
+          <h3>WHAT IS IT?</h3>
 
           <p>
 
@@ -999,12 +1125,7 @@
 
           </p>
 
-
-
-          <h3>
-            THE BRIEF
-          </h3>
-
+          <h3>THE BRIEF</h3>
 
           <p>
 
@@ -1015,31 +1136,21 @@
 
           </p>
 
-
-
-          <h3>
-            THE CHALLENGE
-          </h3>
-
+          <h3>THE CHALLENGE</h3>
 
           <p>
 
             Support websites can contain
             a huge amount of information.
 
-            The site needed to make that information accessible
-            without overwhelming someone
+            The site needed to make that information
+            accessible without overwhelming someone
             who may already be looking for help
             in difficult circumstances.
 
           </p>
 
-
-
-          <h3>
-            THE APPROACH
-          </h3>
-
+          <h3>THE APPROACH</h3>
 
           <p>
 
@@ -1049,302 +1160,736 @@
             and a distinctive visual identity.
 
             Serious where it needs to be.
+
             Human everywhere else.
 
           </p>
 
-
-
-          <h3>
-            WHAT IT NEEDED TO DO
-          </h3>
-
+          <h3>WHAT IT NEEDED TO DO</h3>
 
           <p>
 
             Help people find information quickly,
             explain what the organisation actually does
-            and create trust
-            without becoming cold,
+            and create trust without becoming cold,
             clinical or unnecessarily formal.
 
           </p>
 
-
-
           <div class="project-tags">
 
-            <span>
-              SUPPORT
-            </span>
-
-            <span>
-              ACCESSIBILITY
-            </span>
-
-            <span>
-              STRUCTURE
-            </span>
-
-            <span>
-              INFORMATION
-            </span>
+            <span>SUPPORT</span>
+            <span>ACCESSIBILITY</span>
+            <span>STRUCTURE</span>
+            <span>INFORMATION</span>
 
           </div>
 
-
         </div>
-
-
-
 
         <div class="project-case-visual project-large-visual">
 
-
-          <img
-            src="images/veterans-backbone.png"
-            alt="Veterans Backbone support organisation website"
-          >
-
+          <img src="images/veterans-backbone.png"
+               alt="Veterans Backbone support organisation website"
+               loading="lazy"
+               decoding="async">
 
         </div>
 
-
       </div>
-
 
     </section>
 
+    <!-- UPCOMING WEDDING DESIGN COLLECTION -->
 
+    <section class="nb-demo-section"
+             id="upcoming-designs">
 
+      <div class="nb-demo-inner">
 
-    <!-- ======================================================
-         PORTFOLIO POINT
-         ====================================================== -->
+        <div class="nb-demo-heading">
+
+          <p class="nb-demo-kicker">
+
+            SOMETHING NEW IS COMING
+
+          </p>
+
+          <h2>
+
+            THE WEDDING COLLECTION.
+
+            <span>Because love isn't one-size-fits-all.</span>
+
+          </h2>
+
+          <p>
+
+            Not every website needs to be about business.
+
+            I'm developing a collection of personalised
+            wedding website designs for couples who want
+            something beautiful, useful and affordable.
+
+            Here is a little preview of the design
+            directions currently planned.
+
+          </p>
+
+        </div>
+
+        <div class="nb-demo-grid">
+
+          <!-- BOTANICAL -->
+
+          <article class="nb-demo-card">
+
+            <div class="nb-demo-preview nb-demo-botanical">
+
+              <small>THE WEDDING COLLECTION</small>
+
+              <strong>The Botanical</strong>
+
+              <em>Naturally beautiful.</em>
+
+            </div>
+
+            <div class="nb-demo-content">
+
+              <span class="nb-demo-status">
+
+                DESIGN CONCEPT · COMING SOON
+
+              </span>
+
+              <h3>The Botanical</h3>
+
+              <p>
+
+                Soft sage greens, ivory tones,
+                botanical details and understated elegance.
+
+                Perfect for garden weddings,
+                countryside venues and nature lovers.
+
+              </p>
+
+              <a href="contact.html?category=Wedding%20website">
+
+                REGISTER YOUR INTEREST →
+
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- LUXE -->
+
+          <article class="nb-demo-card">
+
+            <div class="nb-demo-preview nb-demo-luxe">
+
+              <small>THE WEDDING COLLECTION</small>
+
+              <strong>The Luxe</strong>
+
+              <em>A little extra elegance.</em>
+
+            </div>
+
+            <div class="nb-demo-content">
+
+              <span class="nb-demo-status">
+
+                DESIGN CONCEPT · COMING SOON
+
+              </span>
+
+              <h3>The Luxe</h3>
+
+              <p>
+
+                Rich colours, champagne gold,
+                refined typography and timeless details.
+
+                Designed for couples who love
+                a little glamour without the fuss.
+
+              </p>
+
+              <a href="contact.html?category=Wedding%20website">
+
+                REGISTER YOUR INTEREST →
+
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- BOHEMIAN -->
+
+          <article class="nb-demo-card">
+
+            <div class="nb-demo-preview nb-demo-bohemian">
+
+              <small>THE WEDDING COLLECTION</small>
+
+              <strong>The Bohemian</strong>
+
+              <em>Beautifully unconventional.</em>
+
+            </div>
+
+            <div class="nb-demo-content">
+
+              <span class="nb-demo-status">
+
+                DESIGN CONCEPT · COMING SOON
+
+              </span>
+
+              <h3>The Bohemian</h3>
+
+              <p>
+
+                Terracotta, earthy colours,
+                natural textures and relaxed styling.
+
+                Ideal for rustic celebrations,
+                festival weddings and free spirits.
+
+              </p>
+
+              <a href="contact.html?category=Wedding%20website">
+
+                REGISTER YOUR INTEREST →
+
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- MODERN -->
+
+          <article class="nb-demo-card">
+
+            <div class="nb-demo-preview nb-demo-modern">
+
+              <small>THE WEDDING COLLECTION</small>
+
+              <strong>The Modern</strong>
+
+              <em>Less fuss. More style.</em>
+
+            </div>
+
+            <div class="nb-demo-content">
+
+              <span class="nb-demo-status">
+
+                DESIGN CONCEPT · COMING SOON
+
+              </span>
+
+              <h3>The Modern</h3>
+
+              <p>
+
+                Clean layouts, contemporary typography,
+                monochrome details and beautiful simplicity.
+
+                Proof that minimal doesn't
+                have to mean boring.
+
+              </p>
+
+              <a href="contact.html?category=Wedding%20website">
+
+                REGISTER YOUR INTEREST →
+
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- ROMANTIC -->
+
+          <article class="nb-demo-card">
+
+            <div class="nb-demo-preview nb-demo-romantic">
+
+              <small>THE WEDDING COLLECTION</small>
+
+              <strong>The Romantic</strong>
+
+              <em>Made for love stories.</em>
+
+            </div>
+
+            <div class="nb-demo-content">
+
+              <span class="nb-demo-status">
+
+                DESIGN CONCEPT · COMING SOON
+
+              </span>
+
+              <h3>The Romantic</h3>
+
+              <p>
+
+                Blush pinks, delicate florals,
+                soft typography and timeless romance.
+
+                A beautiful starting point for
+                traditional and contemporary celebrations.
+
+              </p>
+
+              <a href="contact.html?category=Wedding%20website">
+
+                REGISTER YOUR INTEREST →
+
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- DESTINATION -->
+
+          <article class="nb-demo-card">
+
+            <div class="nb-demo-preview nb-demo-destination">
+
+              <small>THE WEDDING COLLECTION</small>
+
+              <strong>The Destination</strong>
+
+              <em>Love without borders.</em>
+
+            </div>
+
+            <div class="nb-demo-content">
+
+              <span class="nb-demo-status">
+
+                DESIGN CONCEPT · COMING SOON
+
+              </span>
+
+              <h3>The Destination</h3>
+
+              <p>
+
+                Mediterranean inspiration,
+                sun-washed colours and relaxed elegance.
+
+                Designed around celebrations abroad,
+                travel information and unforgettable locations.
+
+              </p>
+
+              <a href="contact.html?category=Wedding%20website">
+
+                REGISTER YOUR INTEREST →
+
+              </a>
+
+            </div>
+
+          </article>
+
+        </div>
+
+        <p class="nb-demo-note">
+
+          These are upcoming design concepts,
+          not completed client wedding websites.
+
+          Full interactive demonstrations will be added
+          as the collection is developed.
+
+          Each design will be a starting point,
+          with personalisation options to make
+          the finished website your own.
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- OTHER WEBSITE POSSIBILITIES -->
+
+    <section class="nb-more-projects"
+             id="more-projects">
+
+      <div class="nb-more-projects-inner">
+
+        <div class="nb-demo-heading">
+
+          <p class="nb-demo-kicker">
+
+            THE PORTFOLIO IS GROWING
+
+          </p>
+
+          <h2>
+
+            NOT JUST BUSINESS.
+
+            <span>Life happens online too.</span>
+
+          </h2>
+
+          <p>
+
+            The existing portfolio shows how differently
+            websites can be designed.
+
+            That same approach applies to personal projects,
+            celebrations, remembrance and websites
+            that need a little help.
+
+          </p>
+
+        </div>
+
+        <div class="nb-more-projects-grid">
+
+          <article class="nb-more-project-card">
+
+            <span>CELEBRATE</span>
+
+            <h3>Special Occasions</h3>
+
+            <p>
+
+              Birthdays, anniversaries, baby showers,
+              christenings, engagements and family reunions.
+
+              Personalised websites for moments
+              worth celebrating.
+
+            </p>
+
+            <a href="services.html#occasions">
+
+              EXPLORE OCCASIONS →
+
+            </a>
+
+          </article>
+
+          <article class="nb-more-project-card">
+
+            <span>CREATE</span>
+
+            <h3>Personal Projects</h3>
+
+            <p>
+
+              Author websites, creative portfolios,
+              photography, personal stories,
+              hobbies and professional profiles.
+
+              Your own corner of the internet.
+
+            </p>
+
+            <a href="services.html#personal">
+
+              EXPLORE PERSONAL WEBSITES →
+
+            </a>
+
+          </article>
+
+          <article class="nb-more-project-card">
+
+            <span>REMEMBER</span>
+
+            <h3>Memorial Websites</h3>
+
+            <p>
+
+              Thoughtful online spaces
+              to celebrate a life,
+              preserve photographs and memories
+              and share meaningful stories.
+
+            </p>
+
+            <a href="services.html#memorial">
+
+              EXPLORE REMEMBRANCE →
+
+            </a>
+
+          </article>
+
+          <article class="nb-more-project-card">
+
+            <span>IMPROVE</span>
+
+            <h3>Website Health</h3>
+
+            <p>
+
+              Website audits, redesigns,
+              technical improvements,
+              running-cost reviews and practical
+              recommendations for existing websites.
+
+            </p>
+
+            <a href="services.html#website-audit">
+
+              EXPLORE WEBSITE AUDITS →
+
+            </a>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- PORTFOLIO POINT -->
 
     <section class="work-point-section">
 
-
-      <p>
-        THE WHOLE POINT
-      </p>
-
+      <p>THE WHOLE POINT</p>
 
       <h2>
 
         I DON'T HAVE
 
-        <span>
-          A HOUSE STYLE.
-        </span>
+        <span>A HOUSE STYLE.</span>
 
       </h2>
-
 
       <p class="work-point-copy">
 
         I have a way of working.
 
-        The business decides the look.
+        The purpose decides the look.
+
         The audience decides the structure.
+
         The content decides what needs space.
+
         The personality decides the feel.
 
         That's why these websites don't look
         like siblings wearing matching outfits.
 
-      </p>
+        A wedding website doesn't need to look
+        like a business website.
 
+        A memorial website doesn't need to look
+        like a personal brand.
+
+        And your website doesn't need
+        to look like everybody else's.
+
+      </p>
 
     </section>
 
-
-
-
-    <!-- ======================================================
-         FINAL CTA
-         ====================================================== -->
+    <!-- FINAL CTA -->
 
     <section class="work-bottom-cta">
 
-
       <p>
-        GOT YOUR OWN “SORT THIS SHIT OUT” PROJECT?
-      </p>
 
+        GOT SOMETHING YOU WANT TO CREATE,
+        CELEBRATE OR SORT OUT?
+
+      </p>
 
       <h2>
 
         EXCELLENT.
 
-        <span>
-          I LIKE THOSE.
-        </span>
+        <span>LET'S MAKE IT HAPPEN.</span>
 
       </h2>
 
+      <a href="contact.html"
+         class="btn btn-pink">
 
-      <a
-        href="contact.html"
-        class="btn btn-pink"
-      >
         TELL ME ABOUT YOUR PROJECT
-      </a>
 
+      </a>
 
     </section>
 
-
   </main>
 
-
-
-
-  <!-- ======================================================
-       FOOTER
-       ====================================================== -->
+  <!-- FOOTER -->
 
   <footer class="site-footer site-footer-expanded">
 
-
     <div class="footer-brand">
 
-      <strong>
-        NO BEIGE WEBSITES
-      </strong>
+      <strong>NO BEIGE WEBSITES</strong>
 
       <span>
-        BESPOKE WEBSITES WITH PERSONALITY
+
+        FOR BUSINESS. FOR LIFE. WITH PERSONALITY.
+
       </span>
 
       <span>
-        © 2026 No Beige Websites
+
+        © <span id="footer-year">2026</span>
+        No Beige Websites
+
       </span>
 
     </div>
 
+    <nav class="footer-nav"
+         aria-label="Footer navigation">
 
-    <nav
-      class="footer-nav"
-      aria-label="Footer navigation"
-    >
+      <a href="services.html#business">
 
-      <a href="services.html">
-        WHAT I DO
+        BUSINESS WEBSITES
+
       </a>
 
-      <a href="work.html">
-        THE WORK
+      <a href="services.html#weddings">
+
+        WEDDING WEBSITES
+
       </a>
 
-      <a href="pricing.html">
-        PRICING
+      <a href="services.html#occasions">
+
+        SPECIAL OCCASIONS
+
       </a>
 
-      <a href="about.html">
-        ABOUT
+      <a href="services.html#personal">
+
+        PERSONAL WEBSITES
+
       </a>
 
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
+      <a href="services.html#community">
+
+        CHARITIES & COMMUNITIES
+
       </a>
 
-      <a href="contact.html">
-        CONTACT
+      <a href="services.html#memorial">
+
+        MEMORIAL WEBSITES
+
       </a>
+
+      <a href="services.html#website-audit">
+
+        WEBSITE AUDITS
+
+      </a>
+
+      <a href="services.html">WHAT I DO</a>
+
+      <a href="work.html">THE WORK</a>
+
+      <a href="pricing.html">PRICING</a>
+
+      <a href="about.html">ABOUT</a>
+
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
+
+      <a href="contact.html">CONTACT</a>
 
     </nav>
 
+    <nav class="footer-legal"
+         aria-label="Legal navigation">
 
-    <nav
-      class="footer-legal"
-      aria-label="Legal navigation"
-    >
+      <a href="terms.html">TERMS & CONDITIONS</a>
 
-      <a href="terms.html">
-        TERMS & CONDITIONS
-      </a>
+      <a href="privacy.html">PRIVACY</a>
 
-      <a href="privacy.html">
-        PRIVACY
-      </a>
+      <a href="cookies.html">COOKIES</a>
 
-      <a href="cookies.html">
-        COOKIES
-      </a>
-
-      <a href="disclaimer.html">
-        DISCLAIMER
-      </a>
+      <a href="disclaimer.html">DISCLAIMER</a>
 
     </nav>
-
 
   </footer>
 
+  <!-- COOKIE CONSENT -->
 
-
-
-  <!-- ======================================================
-       COOKIE CONSENT
-       ====================================================== -->
-
-  <div
-    class="cookie-banner"
-    id="cookie-banner"
-    role="dialog"
-    aria-label="Cookie preferences"
-    aria-live="polite"
-    hidden
-  >
+  <div class="cookie-banner"
+       id="cookie-banner"
+       role="dialog"
+       aria-label="Cookie preferences"
+       aria-live="polite"
+       hidden>
 
     <div class="cookie-banner-copy">
 
       <strong>
+
         COOKIES. THE USEFUL KIND, NOT THE CHOCOLATE KIND. 🍪
+
       </strong>
 
       <p>
-        I use analytics to see how people use No Beige Websites —
-        things like which pages get visited and how people found the site.
-        It helps me work out what's working and what's being completely ignored.
+
+        I use analytics to see how people use
+        No Beige Websites — things like which pages
+        get visited and how people found the site.
+
+        It helps me work out what's working
+        and what's being completely ignored.
+
       </p>
 
       <a href="cookies.html">
+
         READ THE COOKIE POLICY
+
       </a>
 
     </div>
 
-
     <div class="cookie-banner-actions">
 
-      <button
-        type="button"
-        id="cookie-accept"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-accept"
+              class="cookie-btn">
+
         ACCEPT ANALYTICS
+
       </button>
 
-      <button
-        type="button"
-        id="cookie-reject"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-reject"
+              class="cookie-btn">
+
         NO THANKS
+
       </button>
 
     </div>
 
   </div>
 
-
-
-
-  <!-- ======================================================
-       MOBILE MENU
-       ====================================================== -->
+  <!-- MOBILE MENU -->
 
   <script>
 
@@ -1354,30 +1899,76 @@
     const mobileMenu =
       document.querySelector('.mobile-menu');
 
-
     if (menuButton && mobileMenu) {
 
-      menuButton.addEventListener('click', () => {
+      function setMenuState(isOpen) {
 
-        const isOpen =
-          mobileMenu.classList.toggle('is-open');
+        mobileMenu.classList.toggle('is-open', isOpen);
 
-        menuButton.classList.toggle(
-          'is-open',
-          isOpen
-        );
+        menuButton.classList.toggle('is-open', isOpen);
 
         menuButton.setAttribute(
           'aria-expanded',
-          isOpen ? 'true' : 'false'
+          String(isOpen)
         );
+
+        menuButton.setAttribute(
+          'aria-label',
+          isOpen
+            ? 'Close navigation menu'
+            : 'Open navigation menu'
+        );
+
+      }
+
+      menuButton.addEventListener('click', () => {
+
+        setMenuState(
+          !mobileMenu.classList.contains('is-open')
+        );
+
+      });
+
+      mobileMenu.querySelectorAll('a').forEach(link => {
+
+        link.addEventListener('click', () => {
+
+          setMenuState(false);
+
+        });
+
+      });
+
+      document.addEventListener('keydown', event => {
+
+        if (
+          event.key === 'Escape' &&
+          mobileMenu.classList.contains('is-open')
+        ) {
+
+          setMenuState(false);
+
+          menuButton.focus();
+
+        }
 
       });
 
     }
 
-  </script>
+    // AUTOMATIC FOOTER YEAR
 
+    const footerYear =
+      document.getElementById('footer-year');
+
+    if (footerYear) {
+
+      footerYear.textContent =
+        new Date().getFullYear();
+
+    }
+
+  </script>
 
 </body>
 
