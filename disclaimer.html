@@ -5,141 +5,153 @@
 
   <meta charset="UTF-8">
 
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-  <meta
-    name="description"
-    content="Disclaimer for No Beige Websites covering website information, third-party services, client responsibility and general limitations."
-  >
+  <meta name="description"
+        content="Disclaimer for No Beige Websites covering website design, business websites, weddings, special occasions, memorial websites, website audits, third-party services and general responsibilities.">
 
-  <title>
-    Disclaimer | No Beige Websites
-  </title>
-
+  <title>Disclaimer | No Beige Websites</title>
 
   <!-- GOOGLE FONTS -->
 
-  <link
-    rel="preconnect"
-    href="https://fonts.googleapis.com"
-  >
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
 
-  <link
-    rel="preconnect"
-    href="https://fonts.gstatic.com"
-    crossorigin
-  >
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
+        rel="stylesheet">
 
+  <link rel="stylesheet" href="style.css?v=11">
 
-  <link
-    rel="stylesheet"
-    href="style.css?v=11"
-  >
+  <style>
 
+    .nb-legal-navigation {
+      margin: 0 0 35px;
+      padding: 25px;
+      background: #fff0c8;
+      color: #242124;
+      border: 2px solid #242124;
+      box-shadow: 4px 4px 0 #242124;
+    }
 
-  <!-- COOKIE CONSENT + GOOGLE ANALYTICS -->
+    .nb-legal-navigation strong {
+      display: block;
+      margin-bottom: 18px;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    .nb-legal-navigation a {
+      display: block;
+      margin: 12px 0;
+      color: #842044;
+      font-size: 14px;
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .nb-legal-navigation a:focus-visible {
+      outline: 3px solid currentColor;
+      outline-offset: 4px;
+    }
+
+    .legal-block[id] {
+      scroll-margin-top: 120px;
+    }
+
+    .nb-legal-important {
+      margin: 20px 0;
+      padding: 20px;
+      background: #fff8ed;
+      color: #242124;
+      border-left: 5px solid #9e2353;
+    }
+
+    .nb-legal-important p:last-child {
+      margin-bottom: 0;
+    }
+
+    .legal-copy li {
+      margin-bottom: 10px;
+      line-height: 1.7;
+    }
+
+    .legal-copy a:not(.btn) {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
+    }
+
+  </style>
 
   <script src="cookies.js"></script>
 
 </head>
 
-
-
 <body>
 
-
-  <!-- ======================================================
-       HEADER
-       ====================================================== -->
+  <!-- HEADER -->
 
   <header class="site-header">
 
+    <a href="index.html"
+       class="header-logo"
+       aria-label="No Beige Websites home">
 
-    <a
-      href="index.html"
-      class="header-logo"
-      aria-label="No Beige Websites home"
-    >
-
-      <img
-        src="images/logono.png"
-        alt="No Beige Websites"
-      >
+      <img src="images/logono.png"
+           alt="No Beige Websites">
 
     </a>
 
-
-
     <!-- DESKTOP NAVIGATION -->
 
-    <nav class="main-nav">
-
-      <a href="index.html">
-        HOME
-      </a>
-
-      <a href="services.html">
-        WHAT I DO
-      </a>
-
-      <a href="work.html">
-        THE WORK
-      </a>
-
-      <a href="pricing.html">
-        PRICING
-      </a>
-
-      <a href="about.html">
-        WHO THE HELL AM I?
-      </a>
-
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
-      </a>
-
-      <a href="contact.html">
-        CONTACT
-      </a>
-
-    </nav>
-
-
-
-    <!-- MOBILE MENU BUTTON -->
-
-    <button
-      class="mobile-menu-toggle"
-      type="button"
-      aria-label="Open navigation menu"
-      aria-expanded="false"
-      aria-controls="mobile-menu"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-
-
-    <!-- MOBILE NAVIGATION -->
-
-    <nav
-      class="mobile-menu"
-      id="mobile-menu"
-      aria-label="Mobile navigation"
-    >
+    <nav class="main-nav"
+         aria-label="Main navigation">
 
       <a href="index.html">HOME</a>
       <a href="services.html">WHAT I DO</a>
+      <a href="services.html#website-types">WHO IT'S FOR</a>
+      <a href="work.html">THE WORK</a>
+      <a href="pricing.html">PRICING</a>
+      <a href="about.html">ABOUT</a>
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
+      <a href="contact.html">CONTACT</a>
+
+    </nav>
+
+    <!-- MOBILE MENU -->
+
+    <button class="mobile-menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu">
+
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </button>
+
+    <nav class="mobile-menu"
+         id="mobile-menu"
+         aria-label="Mobile navigation">
+
+      <a href="index.html">HOME</a>
+      <a href="services.html">WHAT I DO</a>
+      <a href="services.html#website-types">WHO IT'S FOR</a>
+      <a href="services.html#weddings">WEDDING WEBSITES</a>
+      <a href="services.html#occasions">SPECIAL OCCASIONS</a>
+      <a href="services.html#personal">PERSONAL WEBSITES</a>
+      <a href="services.html#community">CHARITIES & COMMUNITIES</a>
+      <a href="services.html#memorial">MEMORIAL WEBSITES</a>
+      <a href="services.html#website-audit">WEBSITE AUDITS</a>
       <a href="work.html">THE WORK</a>
       <a href="pricing.html">PRICING</a>
       <a href="about.html">WHO THE HELL AM I?</a>
@@ -148,726 +160,2026 @@
 
     </nav>
 
+    <a href="contact.html"
+       class="header-cta">
 
-
-    <a
-      href="contact.html"
-      class="header-cta"
-    >
       LET'S TALK
       <span>→</span>
-    </a>
 
+    </a>
 
   </header>
 
-
-
-
   <main>
 
-
-    <!-- ======================================================
-         DISCLAIMER HERO
-         ====================================================== -->
+    <!-- DISCLAIMER HERO -->
 
     <section class="legal-page-hero">
 
-
       <div class="legal-hero-copy">
 
-
         <p class="legal-eyebrow">
-          THE SMALL PRINT ◆ WITHOUT THE TINY FONT
-        </p>
 
+          THE SMALL PRINT ◆ WITHOUT THE TINY FONT
+
+        </p>
 
         <h1>
 
           WEBSITE
 
-          <span>
-            DISCLAIMER.
-          </span>
+          <span>DISCLAIMER.</span>
 
         </h1>
 
-
         <p class="legal-intro">
+
+          Whether you're building a business,
+          planning a wedding, celebrating something special
+          or remembering someone important,
+          it helps to know exactly where everybody stands.
 
           This page explains the limits of the information,
           services and third-party content connected with
           No Beige Websites.
 
-          In other words: what I am responsible for,
+          What I'm responsible for,
           what you're responsible for,
           and what nobody can reasonably promise.
 
         </p>
 
-
         <p class="legal-hand-note">
+
           Sensible expectations. Revolutionary concept.
+
         </p>
 
-
       </div>
-
-
 
       <div class="legal-hero-card">
 
-        <strong>
-          GOOD WORK.
-        </strong>
+        <strong>GOOD WORK.</strong>
 
-        <span>
-          NO MAGIC WAND.
-        </span>
+        <span>NO MAGIC WAND.</span>
 
-        <em>
-          Sadly.
-        </em>
+        <em>Sadly.</em>
 
       </div>
 
-
     </section>
 
-
-
-
-    <!-- ======================================================
-         DISCLAIMER CONTENT
-         ====================================================== -->
+    <!-- DISCLAIMER CONTENT -->
 
     <section class="legal-content-section">
 
-
       <div class="legal-content-wrap">
-
-
-        <!-- SIDEBAR -->
 
         <aside class="legal-side-note">
 
-          <span>
-            LAST UPDATED
-          </span>
+          <span>LAST UPDATED</span>
 
-          <strong>
-            16 SEPTEMBER 2026
-          </strong>
+          <strong>1 DECEMBER 2026</strong>
 
           <p>
 
-            This Disclaimer applies to the No Beige Websites
-            website and services.
+            This Disclaimer applies to
+            the No Beige Websites public website,
+            its information, tools and applicable services.
 
           </p>
 
         </aside>
 
-
-
-
-        <!-- MAIN CONTENT -->
-
         <div class="legal-copy">
 
+          <!-- QUICK NAVIGATION -->
 
-          <!-- INTRO -->
+          <nav class="nb-legal-navigation"
+               aria-label="Disclaimer sections">
 
-          <article class="legal-block">
+            <strong>FIND THE BIT YOU NEED</strong>
 
-            <span class="legal-number">
-              INTRO
-            </span>
+            <a href="#general">General Information</a>
+            <a href="#professional-advice">Professional Advice</a>
+            <a href="#business-results">Business Results</a>
+            <a href="#seo">SEO & Search Rankings</a>
+            <a href="#client-content">Client-Supplied Information</a>
+            <a href="#third-party">Third-Party Services</a>
+            <a href="#external-links">External Links</a>
+            <a href="#availability">Website Availability</a>
+            <a href="#security">Website Security</a>
+            <a href="#audits">Website Audits & Health Checks</a>
+            <a href="#professional-audits">Professional Website Assessments</a>
+            <a href="#accessibility">Accessibility & Compliance</a>
+            <a href="#weddings">Wedding & Occasion Websites</a>
+            <a href="#rsvp">RSVPs & Guest Information</a>
+            <a href="#private-access">Private Website Access</a>
+            <a href="#photographs">Photographs & Contributions</a>
+            <a href="#memorials">Memorial Websites</a>
+            <a href="#community">Charities & Communities</a>
+            <a href="#hosting">Hosting, Renewals & Storage</a>
+            <a href="#portfolio">Portfolio & Demonstrations</a>
+            <a href="#pricing">Pricing & Future Services</a>
+            <a href="#changes">Website Content Changes</a>
+            <a href="#limitations">Limitations & Legal Rights</a>
 
-            <h2>
-              GENERAL INFORMATION
-            </h2>
+          </nav>
+
+          <!-- INTRODUCTION -->
+
+          <article class="legal-block"
+                   id="general">
+
+            <span class="legal-number">INTRO</span>
+
+            <h2>GENERAL INFORMATION</h2>
 
             <p>
 
-              The information provided on the No Beige Websites
-              website is for general information about our services,
-              approach, portfolio and business.
+              The information provided on the
+              No Beige Websites public website
+              is intended to explain our services,
+              approach, portfolio, pricing
+              and business activities.
 
             </p>
 
             <p>
 
-              While reasonable care is taken to keep website information
-              accurate and up to date, we do not guarantee that every
-              page will always be completely error-free,
-              current or suitable for every individual situation.
-
-            </p>
-
-          </article>
-
-
-
-
-          <!-- 1 -->
-
-          <article class="legal-block">
-
-            <span class="legal-number">
-              01
-            </span>
-
-            <h2>
-              NO PROFESSIONAL ADVICE
-            </h2>
-
-            <p>
-
-              Information on this Website does not constitute
-              legal, financial, accounting, tax, regulatory
-              or other professional advice.
+              Our services include website design,
+              development, redesigns,
+              technical support and related services.
 
             </p>
 
             <p>
 
-              Where your website or business requires specialist
-              legal, financial, regulatory or compliance guidance,
-              you should obtain advice from an appropriately qualified professional.
-
-            </p>
-
-          </article>
-
-
-
-
-          <!-- 2 -->
-
-          <article class="legal-block">
-
-            <span class="legal-number">
-              02
-            </span>
-
-            <h2>
-              NO GUARANTEE OF BUSINESS RESULTS
-            </h2>
-
-            <p>
-
-              A well-designed website can support your business,
-              improve presentation and make information easier to access.
+              We are also developing additional services
+              for weddings, special occasions,
+              personal websites, memorial websites
+              and website assessments.
 
             </p>
 
             <p>
 
-              However, No Beige Websites does not guarantee
-              specific levels of traffic, search rankings,
-              enquiries, leads, conversions, revenue or sales.
+              References to future functionality
+              apply only where that functionality
+              has been introduced and made available.
 
             </p>
 
             <p>
 
-              Business results depend on many factors outside
-              the design or build of a website.
-
-            </p>
-
-          </article>
-
-
-
-
-          <!-- 3 -->
-
-          <article class="legal-block">
-
-            <span class="legal-number">
-              03
-            </span>
-
-            <h2>
-              CLIENT-SUPPLIED INFORMATION
-            </h2>
-
-            <p>
-
-              Clients are responsible for the accuracy,
-              legality and suitability of information,
-              images, claims, logos, trademarks,
-              copy and other materials they provide.
+              While reasonable care is taken
+              to keep website information accurate
+              and up to date,
+              general information may not be suitable
+              for every individual situation.
 
             </p>
 
             <p>
 
-              No Beige Websites is not responsible for issues
-              arising from inaccurate, misleading, unlawful
-              or unauthorised material supplied by a client.
+              This Disclaimer should be read alongside
+              our
+
+              <a href="terms.html">Terms & Conditions</a>,
+
+              <a href="privacy.html">Privacy Policy</a>
+
+              and
+
+              <a href="cookies.html">Cookie Policy.</a>
 
             </p>
 
           </article>
 
+          <!-- 01 -->
 
+          <article class="legal-block"
+                   id="professional-advice">
 
+            <span class="legal-number">01</span>
 
-          <!-- 4 -->
-
-          <article class="legal-block">
-
-            <span class="legal-number">
-              04
-            </span>
-
-            <h2>
-              THIRD-PARTY SERVICES
-            </h2>
+            <h2>NO SPECIALIST PROFESSIONAL ADVICE</h2>
 
             <p>
 
-              Websites may rely on external providers such as
-              domain registrars, hosting companies,
-              email providers, booking systems,
-              payment services, ecommerce platforms,
-              plugins, APIs and other third-party tools.
+              General information on this website
+              does not constitute legal,
+              financial, accounting, tax,
+              medical or regulatory advice.
 
             </p>
 
             <p>
 
-              No Beige Websites is not responsible for outages,
-              price changes, policy changes, security incidents,
-              service closures or failures caused directly
-              by third-party providers.
-
-            </p>
-
-          </article>
-
-
-
-
-          <!-- 5 -->
-
-          <article class="legal-block">
-
-            <span class="legal-number">
-              05
-            </span>
-
-            <h2>
-              EXTERNAL LINKS
-            </h2>
-
-            <p>
-
-              This Website may contain links to third-party websites.
+              Website design recommendations,
+              technical guidance and assessment findings
+              are provided within the scope
+              of the relevant website service.
 
             </p>
 
             <p>
 
-              External links are provided for convenience
-              or reference only.
+              Where a website or organisation
+              requires specialist legal,
+              regulatory or professional guidance,
+              advice should be obtained
+              from an appropriately qualified professional.
 
             </p>
 
             <p>
 
-              No Beige Websites does not control third-party websites
-              and is not responsible for their content,
-              availability, security, privacy practices or accuracy.
+              This does not remove our responsibility
+              to provide agreed services
+              with reasonable care and skill.
 
             </p>
 
           </article>
 
+          <!-- 02 -->
 
+          <article class="legal-block"
+                   id="business-results">
 
+            <span class="legal-number">02</span>
 
-          <!-- 6 -->
-
-          <article class="legal-block">
-
-            <span class="legal-number">
-              06
-            </span>
-
-            <h2>
-              WEBSITE AVAILABILITY
-            </h2>
+            <h2>NO GUARANTEE OF BUSINESS RESULTS</h2>
 
             <p>
 
-              We make reasonable efforts to keep the Website available
-              and functioning correctly.
+              A well-designed website can support
+              your business, improve presentation,
+              strengthen your online identity
+              and make information easier to access.
 
             </p>
 
             <p>
 
-              However, uninterrupted access cannot be guaranteed.
+              However, website design alone
+              cannot guarantee specific levels of:
 
             </p>
 
-            <p>
+            <ul>
 
-              The Website may occasionally be unavailable
-              because of maintenance, technical faults,
-              hosting issues, updates or circumstances
-              outside our reasonable control.
+              <li>Website traffic.</li>
 
-            </p>
+              <li>Customer enquiries.</li>
 
-          </article>
+              <li>Business leads.</li>
 
+              <li>Sales or conversions.</li>
 
+              <li>Revenue or profitability.</li>
 
+              <li>Customer retention.</li>
 
-          <!-- 7 -->
+              <li>Social media engagement.</li>
 
-          <article class="legal-block">
-
-            <span class="legal-number">
-              07
-            </span>
-
-            <h2>
-              SECURITY
-            </h2>
+            </ul>
 
             <p>
 
-              Reasonable care is taken when building
-              and maintaining websites.
-
-            </p>
-
-            <p>
-
-              However, no website, hosting platform
-              or online service can be guaranteed
-              to be completely immune from cyber attacks,
-              malware, vulnerabilities or unauthorised access.
-
-            </p>
-
-            <p>
-
-              Clients remain responsible for maintaining
-              appropriate passwords, account security,
-              subscriptions, software updates and access controls
-              after handover unless ongoing support has been agreed.
+              Business results depend on many factors,
+              including market conditions,
+              competition, pricing, customer demand,
+              marketing activity and business operations.
 
             </p>
 
           </article>
 
+          <!-- 03 -->
 
+          <article class="legal-block"
+                   id="seo">
 
+            <span class="legal-number">03</span>
 
-          <!-- 8 -->
-
-          <article class="legal-block">
-
-            <span class="legal-number">
-              08
-            </span>
-
-            <h2>
-              PORTFOLIO & CASE STUDIES
-            </h2>
+            <h2>SEO & SEARCH ENGINE RANKINGS</h2>
 
             <p>
 
-              Portfolio examples and case studies are provided
-              to demonstrate previous design work,
-              different project approaches and visual outcomes.
+              Search engine optimisation services
+              may help improve website structure,
+              technical discoverability,
+              content organisation and search visibility.
 
             </p>
 
             <p>
 
-              They are not a guarantee that another project
-              will achieve identical commercial or technical results.
+              Search engines operate independently
+              and regularly change their algorithms,
+              indexing practices and ranking criteria.
+
+            </p>
+
+            <p>
+
+              No Beige Websites does not guarantee:
+
+            </p>
+
+            <ul>
+
+              <li>First-page search engine rankings.</li>
+
+              <li>Specific keyword positions.</li>
+
+              <li>Immediate search engine indexing.</li>
+
+              <li>Permanent ranking improvements.</li>
+
+              <li>Specific amounts of organic traffic.</li>
+
+            </ul>
+
+            <p>
+
+              SEO recommendations and improvements
+              are based on the information available
+              at the time of the relevant work.
 
             </p>
 
           </article>
 
+          <!-- 04 -->
 
+          <article class="legal-block"
+                   id="client-content">
 
+            <span class="legal-number">04</span>
 
-          <!-- 9 -->
+            <h2>CLIENT-SUPPLIED INFORMATION</h2>
 
-          <article class="legal-block">
+            <p>
 
-            <span class="legal-number">
-              09
-            </span>
+              Clients are responsible for ensuring
+              that information and materials
+              they supply are accurate,
+              lawful and authorised for use.
 
-            <h2>
-              WEBSITE CONTENT MAY CHANGE
-            </h2>
+            </p>
+
+            <p>
+
+              This may include:
+
+            </p>
+
+            <ul>
+
+              <li>Business descriptions and service claims.</li>
+
+              <li>Prices and product information.</li>
+
+              <li>Photographs and videos.</li>
+
+              <li>Logos, trademarks and branding.</li>
+
+              <li>Written content and testimonials.</li>
+
+              <li>Event dates and venue details.</li>
+
+              <li>Personal stories and memorial content.</li>
+
+              <li>Professional qualifications and credentials.</li>
+
+            </ul>
+
+            <p>
+
+              Clients should review and approve
+              supplied content before publication.
+
+            </p>
+
+            <p>
+
+              Where inaccurate or unauthorised
+              client-supplied material causes an issue,
+              responsibility will depend on the circumstances
+              and the agreed responsibilities of each party.
+
+            </p>
+
+            <p>
+
+              No Beige Websites remains responsible
+              for its own errors, actions
+              and applicable legal obligations.
+
+            </p>
+
+          </article>
+
+          <!-- 05 -->
+
+          <article class="legal-block"
+                   id="third-party">
+
+            <span class="legal-number">05</span>
+
+            <h2>THIRD-PARTY SERVICES</h2>
+
+            <p>
+
+              Websites may rely on external providers
+              to deliver particular services
+              or technical functionality.
+
+            </p>
+
+            <p>
+
+              These may include:
+
+            </p>
+
+            <ul>
+
+              <li>Domain registrars.</li>
+
+              <li>Website hosting providers.</li>
+
+              <li>Email hosting services.</li>
+
+              <li>Payment and ecommerce platforms.</li>
+
+              <li>Booking and reservation systems.</li>
+
+              <li>Database and storage providers.</li>
+
+              <li>Authentication services.</li>
+
+              <li>Website assessment tools.</li>
+
+              <li>Form submission services.</li>
+
+              <li>Maps, plugins and external APIs.</li>
+
+            </ul>
+
+            <p>
+
+              Third-party providers may experience
+              outages, technical faults,
+              price changes, policy changes,
+              security incidents or service closures.
+
+            </p>
+
+            <p>
+
+              We cannot control every aspect
+              of an independently operated service.
+
+            </p>
+
+            <p>
+
+              Where problems arise solely from circumstances
+              outside our reasonable control,
+              our responsibilities will depend
+              on the agreed service arrangements
+              and applicable law.
+
+            </p>
+
+            <p>
+
+              This does not exclude responsibility
+              for our own selection, configuration
+              or management of third-party services
+              where those responsibilities form part
+              of the agreed service.
+
+            </p>
+
+          </article>
+
+          <!-- 06 -->
+
+          <article class="legal-block"
+                   id="external-links">
+
+            <span class="legal-number">06</span>
+
+            <h2>EXTERNAL LINKS</h2>
+
+            <p>
+
+              Our website and websites developed
+              for clients may contain links
+              to external websites.
+
+            </p>
+
+            <p>
+
+              These may include reference materials,
+              business directories, accommodation providers,
+              wedding venues, gift registries,
+              donation platforms or social media services.
+
+            </p>
+
+            <p>
+
+              External links may be provided
+              for convenience or reference.
+
+            </p>
+
+            <p>
+
+              No Beige Websites does not control
+              independently operated websites
+              or their ongoing content,
+              availability, pricing,
+              privacy practices or security.
+
+            </p>
+
+            <p>
+
+              The inclusion of an external link
+              does not necessarily constitute
+              an endorsement or recommendation.
+
+            </p>
+
+          </article>
+
+          <!-- 07 -->
+
+          <article class="legal-block"
+                   id="availability">
+
+            <span class="legal-number">07</span>
+
+            <h2>WEBSITE AVAILABILITY</h2>
+
+            <p>
+
+              We make reasonable efforts
+              to keep websites and managed services
+              available and functioning correctly.
+
+            </p>
+
+            <p>
+
+              However, uninterrupted access
+              cannot be guaranteed.
+
+            </p>
+
+            <p>
+
+              Websites may occasionally become
+              unavailable because of:
+
+            </p>
+
+            <ul>
+
+              <li>Planned maintenance.</li>
+
+              <li>Technical faults.</li>
+
+              <li>Hosting provider interruptions.</li>
+
+              <li>Network connectivity issues.</li>
+
+              <li>Software or infrastructure updates.</li>
+
+              <li>Domain or subscription expiry.</li>
+
+              <li>Other circumstances outside reasonable control.</li>
+
+            </ul>
+
+            <p>
+
+              Any specific availability commitments
+              or support arrangements will be set out
+              in the relevant service agreement.
+
+            </p>
+
+            <p>
+
+              Our contractual and statutory obligations
+              remain unaffected.
+
+            </p>
+
+          </article>
+
+          <!-- 08 -->
+
+          <article class="legal-block"
+                   id="security">
+
+            <span class="legal-number">08</span>
+
+            <h2>WEBSITE SECURITY</h2>
+
+            <p>
+
+              Reasonable care is taken
+              when developing and maintaining websites
+              and implementing agreed security measures.
+
+            </p>
+
+            <p>
+
+              However, no website, hosting platform,
+              database or online service
+              can be guaranteed to be completely
+              immune from cyber attacks,
+              vulnerabilities, malware
+              or unauthorised access.
+
+            </p>
+
+            <p>
+
+              Where clients manage their own websites
+              following handover,
+              they are responsible for appropriate
+              account management, passwords,
+              subscriptions and maintenance
+              within their agreed responsibilities.
+
+            </p>
+
+            <p>
+
+              Where ongoing hosting,
+              maintenance or security support
+              has been purchased,
+              our responsibilities will be defined
+              by the relevant service agreement.
+
+            </p>
+
+            <p>
+
+              Nothing in this section removes
+              our applicable data protection,
+              security or contractual obligations.
+
+            </p>
+
+          </article>
+
+          <!-- 09 -->
+
+          <article class="legal-block"
+                   id="audits">
+
+            <span class="legal-number">09</span>
+
+            <h2>WEBSITE AUDITS & FREE HEALTH CHECKS</h2>
+
+            <p>
+
+              No Beige Websites is developing
+              website health checks
+              intended to help website owners
+              identify potential areas for improvement.
+
+            </p>
+
+            <p>
+
+              Where available,
+              automated assessments may examine
+              publicly accessible website information,
+              including:
+
+            </p>
+
+            <ul>
+
+              <li>Website performance indicators.</li>
+
+              <li>Mobile usability indicators.</li>
+
+              <li>Search engine optimisation indicators.</li>
+
+              <li>Automated accessibility findings.</li>
+
+              <li>Publicly visible security configurations.</li>
+
+              <li>Technical website structure.</li>
+
+              <li>Potential improvement opportunities.</li>
+
+            </ul>
+
+            <p>
+
+              Automated results may depend
+              on external assessment providers,
+              network conditions,
+              website availability,
+              device simulations
+              and the information accessible
+              at the time of testing.
+
+            </p>
+
+            <p>
+
+              Results may vary between assessments
+              and may contain incomplete findings,
+              false positives or undetected issues.
+
+            </p>
+
+            <div class="nb-legal-important">
+
+              <strong>A HEALTH CHECK IS NOT A CERTIFICATE.</strong>
+
+              <p>
+
+                An automated website assessment
+                is an initial diagnostic tool.
+
+                It is not a comprehensive security audit,
+                penetration test, legal compliance certificate
+                or guarantee that a website
+                is free from defects.
+
+              </p>
+
+            </div>
+
+            <p>
+
+              Free assessment results
+              are intended to highlight potential issues
+              and general improvement opportunities.
+
+            </p>
+
+            <p>
+
+              They do not automatically include
+              a complete implementation plan,
+              bespoke replacement code,
+              professional remediation
+              or ongoing technical support.
+
+            </p>
+
+            <p>
+
+              Users should only submit websites
+              they own, manage or are otherwise
+              authorised to assess.
+
+            </p>
+
+            <p>
+
+              Free assessment tools are intended
+              for non-intrusive review
+              of publicly accessible information.
+
+            </p>
+
+          </article>
+
+          <!-- 10 -->
+
+          <article class="legal-block"
+                   id="professional-audits">
+
+            <span class="legal-number">10</span>
+
+            <h2>PROFESSIONAL WEBSITE ASSESSMENTS</h2>
+
+            <p>
+
+              Professional website assessments
+              may include more detailed investigation,
+              manual review, prioritised recommendations
+              and project-specific improvement guidance.
+
+            </p>
+
+            <p>
+
+              The scope of a professional assessment
+              will be agreed before work begins.
+
+            </p>
+
+            <p>
+
+              Findings relate to the website,
+              information, configuration
+              and agreed assessment scope
+              at the time the assessment is conducted.
+
+            </p>
+
+            <p>
+
+              Subsequent changes to the website,
+              hosting environment,
+              third-party services
+              or applicable technical standards
+              may affect the findings.
+
+            </p>
+
+            <p>
+
+              Recommendations do not automatically
+              include implementation work
+              unless implementation has been
+              expressly included in the agreed service.
+
+            </p>
+
+            <p>
+
+              Where estimated improvement costs
+              are provided, they are indicative
+              unless confirmed as part
+              of a formal quotation.
+
+            </p>
+
+            <p>
+
+              Professional assessments will be carried out
+              with reasonable care and skill
+              within the agreed scope.
+
+            </p>
+
+          </article>
+
+          <!-- 11 -->
+
+          <article class="legal-block"
+                   id="accessibility">
+
+            <span class="legal-number">11</span>
+
+            <h2>ACCESSIBILITY & LEGAL COMPLIANCE</h2>
+
+            <p>
+
+              Website accessibility is an important
+              consideration when designing,
+              developing and improving websites.
+
+            </p>
+
+            <p>
+
+              Automated accessibility tools
+              can identify certain technical issues,
+              but cannot independently determine
+              whether every aspect of a website
+              is accessible to every individual.
+
+            </p>
+
+            <p>
+
+              Accessibility assessments may require
+              manual testing, assistive technology testing
+              and consideration of actual user experiences.
+
+            </p>
+
+            <p>
+
+              Similarly, technical website assessments
+              cannot independently establish
+              complete compliance with all applicable
+              legal or regulatory requirements.
+
+            </p>
+
+            <p>
+
+              These may include:
+
+            </p>
+
+            <ul>
+
+              <li>Data protection legislation.</li>
+
+              <li>Cookie and electronic communications rules.</li>
+
+              <li>Accessibility requirements.</li>
+
+              <li>Consumer protection legislation.</li>
+
+              <li>Industry-specific regulations.</li>
+
+              <li>Professional advertising requirements.</li>
+
+            </ul>
+
+            <p>
+
+              Any specific accessibility standard,
+              compliance-related deliverable
+              or specialist assessment requirement
+              should be agreed as part
+              of the relevant project scope.
+
+            </p>
+
+            <p>
+
+              This does not remove any legal obligations
+              that apply to No Beige Websites
+              or its services.
+
+            </p>
+
+          </article>
+
+          <!-- 12 -->
+
+          <article class="legal-block"
+                   id="weddings">
+
+            <span class="legal-number">12</span>
+
+            <h2>WEDDING & SPECIAL OCCASION WEBSITES</h2>
+
+            <p>
+
+              Wedding and occasion websites
+              are intended to help individuals
+              share information, celebrate important events
+              and communicate with invited guests.
+
+            </p>
+
+            <p>
+
+              Depending on the agreed package,
+              websites may include:
+
+            </p>
+
+            <ul>
+
+              <li>Event dates and countdowns.</li>
+
+              <li>Venue information.</li>
+
+              <li>Event schedules and itineraries.</li>
+
+              <li>Travel and accommodation information.</li>
+
+              <li>Personal stories and photographs.</li>
+
+              <li>Digital invitations and QR codes.</li>
+
+              <li>Online RSVP functionality.</li>
+
+              <li>Guest information and private galleries.</li>
+
+            </ul>
+
+            <p>
+
+              Clients are responsible for providing
+              accurate event information
+              and notifying us of changes
+              that require website updates.
+
+            </p>
+
+            <p>
+
+              No Beige Websites is not acting
+              as a wedding planner, event organiser,
+              travel agent, accommodation provider
+              or venue booking service.
+
+            </p>
+
+            <p>
+
+              Event arrangements remain the responsibility
+              of the relevant organisers and suppliers.
+
+            </p>
+
+            <p>
+
+              Website delivery dates,
+              revision arrangements,
+              event-related deadlines
+              and ongoing support will be agreed
+              as part of the purchased service.
+
+            </p>
+
+          </article>
+
+          <!-- 13 -->
+
+          <article class="legal-block"
+                   id="rsvp">
+
+            <span class="legal-number">13</span>
+
+            <h2>RSVPS & GUEST INFORMATION</h2>
+
+            <p>
+
+              Where online RSVP functionality
+              is included in an agreed service,
+              it is intended to assist event organisers
+              with collecting and managing guest responses.
+
+            </p>
+
+            <p>
+
+              Guest responses depend on the information
+              submitted by individual guests
+              and the availability of the relevant service.
+
+            </p>
+
+            <p>
+
+              Event organisers should review
+              guest responses and confirm
+              important attendance arrangements
+              before making final event decisions.
+
+            </p>
+
+            <p>
+
+              Particular care should be taken
+              when managing dietary requirements,
+              allergies and accessibility needs.
+
+            </p>
+
+            <p>
+
+              An online RSVP form is not
+              a medical assessment
+              or a guarantee that a venue
+              or caterer can safely accommodate
+              a particular requirement.
+
+            </p>
+
+            <p>
+
+              Critical dietary and accessibility arrangements
+              should be confirmed directly
+              with the relevant guest,
+              venue or event supplier.
+
+            </p>
+
+            <p>
+
+              Personal information collected
+              through guest functionality
+              will be handled in accordance
+              with applicable privacy requirements
+              and the relevant service arrangements.
+
+            </p>
+
+            <p>
+
+              Further information is available in our
+
+              <a href="privacy.html">Privacy Policy.</a>
+
+            </p>
+
+          </article>
+
+          <!-- 14 -->
+
+          <article class="legal-block"
+                   id="private-access">
+
+            <span class="legal-number">14</span>
+
+            <h2>PRIVATE WEBSITE ACCESS</h2>
+
+            <p>
+
+              Some future website packages
+              may include restricted guest areas,
+              private galleries
+              or other controlled-access functionality.
+
+            </p>
+
+            <div class="nb-legal-important">
+
+              <strong>UNLISTED IS NOT THE SAME AS PRIVATE.</strong>
+
+              <p>
+
+                A website that is not advertised
+                or indexed by search engines
+                may still be accessible
+                to anyone who obtains its address.
+
+                Genuine restricted access requires
+                appropriate technical access controls.
+
+              </p>
+
+            </div>
+
+            <p>
+
+              Public and restricted-access options
+              will be explained before purchase
+              where applicable.
+
+            </p>
+
+            <p>
+
+              Clients and authorised users
+              should take reasonable care
+              when sharing invitation links,
+              access credentials and private content.
+
+            </p>
+
+            <p>
+
+              We cannot guarantee that an authorised guest
+              will not independently copy,
+              photograph or redistribute content
+              they have legitimately accessed.
+
+            </p>
+
+            <p>
+
+              This does not reduce our responsibility
+              to implement agreed access controls
+              or protect personal information
+              in accordance with applicable law.
+
+            </p>
+
+          </article>
+
+          <!-- 15 -->
+
+          <article class="legal-block"
+                   id="photographs">
+
+            <span class="legal-number">15</span>
+
+            <h2>PHOTOGRAPHS, VIDEOS & CONTRIBUTIONS</h2>
+
+            <p>
+
+              Certain website services
+              may include photographs,
+              videos, guest messages,
+              personal stories or other contributions.
+
+            </p>
+
+            <p>
+
+              Clients and contributors
+              should only submit content
+              they are entitled to share.
+
+            </p>
+
+            <p>
+
+              This includes obtaining appropriate
+              copyright permissions,
+              photographer permissions
+              and any necessary authority
+              relating to identifiable individuals.
+
+            </p>
+
+            <p>
+
+              Particular care should be taken
+              when publishing photographs
+              or information involving children
+              or vulnerable individuals.
+
+            </p>
+
+            <p>
+
+              Where guest upload functionality
+              is available, moderation arrangements
+              will depend on the agreed service.
+
+            </p>
+
+            <p>
+
+              Content may be restricted or removed
+              where necessary to address unlawful material,
+              privacy concerns, security issues
+              or breaches of applicable service terms.
+
+            </p>
+
+            <p>
+
+              Clients should retain their own copies
+              of important original photographs,
+              videos and personal materials.
+
+            </p>
+
+            <p>
+
+              Website hosting is not automatically
+              a permanent archival or backup service.
+
+            </p>
+
+          </article>
+
+          <!-- 16 -->
+
+          <article class="legal-block"
+                   id="memorials">
+
+            <span class="legal-number">16</span>
+
+            <h2>MEMORIAL & REMEMBRANCE WEBSITES</h2>
+
+            <p>
+
+              Memorial websites are intended
+              to provide a respectful space
+              for remembering individuals,
+              sharing memories and preserving tributes.
+
+            </p>
+
+            <p>
+
+              Clients commissioning memorial websites
+              should ensure that they have appropriate
+              authority or permission
+              to supply and publish the relevant content.
+
+            </p>
+
+            <p>
+
+              Where content concerns other family members,
+              friends or contributors,
+              their privacy and applicable rights
+              should also be respected.
+
+            </p>
+
+            <p>
+
+              No Beige Websites does not independently
+              verify every personal memory,
+              historical account or tribute
+              supplied by a client or contributor.
+
+            </p>
+
+            <p>
+
+              Where disputes arise concerning
+              memorial content, publication permissions
+              or competing requests from family members,
+              we may need to review the circumstances
+              before making changes.
+
+            </p>
+
+            <p>
+
+              Hosting periods, renewal arrangements,
+              content export options
+              and ongoing maintenance responsibilities
+              will be agreed before purchase.
+
+            </p>
+
+            <p>
+
+              Memorial websites are not automatically
+              guaranteed to remain online indefinitely.
+
+            </p>
+
+            <p>
+
+              Any long-term hosting arrangement
+              will be subject to the agreed service terms.
+
+            </p>
+
+          </article>
+
+          <!-- 17 -->
+
+          <article class="legal-block"
+                   id="community">
+
+            <span class="legal-number">17</span>
+
+            <h2>CHARITIES, COMMUNITIES & ORGANISATIONS</h2>
+
+            <p>
+
+              No Beige Websites may provide services
+              to charities, community groups,
+              nonprofit organisations,
+              voluntary initiatives and other organisations.
+
+            </p>
+
+            <p>
+
+              Organisations are responsible
+              for accurately representing
+              their legal status, registration,
+              activities, fundraising arrangements
+              and applicable credentials.
+
+            </p>
+
+            <p>
+
+              Website design services
+              do not independently establish
+              charitable status, regulatory approval
+              or eligibility for funding.
+
+            </p>
+
+            <p>
+
+              Where donation or fundraising functionality
+              is included, the relevant organisation
+              remains responsible for its fundraising activities
+              and applicable legal obligations.
+
+            </p>
+
+            <p>
+
+              Our Make Good Loud initiative
+              provides selected organisations
+              with agreed website services.
+
+            </p>
+
+            <p>
+
+              A nomination or expression of interest
+              does not automatically guarantee selection
+              or entitlement to a free website.
+
+            </p>
+
+            <p>
+
+              Further information is available on our
+
+              <a href="make-good-loud.html">
+
+                Make Good Loud page.
+
+              </a>
+
+            </p>
+
+          </article>
+
+          <!-- 18 -->
+
+          <article class="legal-block"
+                   id="hosting">
+
+            <span class="legal-number">18</span>
+
+            <h2>HOSTING, RENEWALS & STORAGE</h2>
+
+            <p>
+
+              Website hosting arrangements
+              may differ depending on the type
+              of website and purchased service.
+
+            </p>
+
+            <p>
+
+              Some services may include hosting
+              for an agreed period,
+              while others may use separately
+              managed hosting arrangements.
+
+            </p>
+
+            <p>
+
+              Where applicable, the following
+              will be confirmed before purchase:
+
+            </p>
+
+            <ul>
+
+              <li>Included hosting duration.</li>
+
+              <li>Renewal arrangements and applicable charges.</li>
+
+              <li>Domain registration arrangements.</li>
+
+              <li>Storage allowances.</li>
+
+              <li>Photograph and video upload limitations.</li>
+
+              <li>Maintenance and support arrangements.</li>
+
+              <li>Content export and handover options.</li>
+
+              <li>Expiry and applicable deletion arrangements.</li>
+
+            </ul>
+
+            <p>
+
+              Website hosting does not automatically
+              include unlimited storage,
+              unlimited bandwidth,
+              indefinite maintenance
+              or permanent website availability.
+
+            </p>
+
+            <p>
+
+              Where a third-party provider
+              changes its pricing, limits or services,
+              any resulting changes to agreed arrangements
+              will be handled in accordance
+              with the applicable contract and law.
+
+            </p>
+
+            <p>
+
+              Personal information will be retained
+              and removed in accordance with
+              applicable privacy requirements
+              and agreed retention arrangements.
+
+            </p>
+
+          </article>
+
+          <!-- 19 -->
+
+          <article class="legal-block"
+                   id="portfolio">
+
+            <span class="legal-number">19</span>
+
+            <h2>PORTFOLIO, CASE STUDIES & DEMONSTRATIONS</h2>
+
+            <p>
+
+              Portfolio examples and case studies
+              are provided to demonstrate
+              previous design work,
+              different project approaches
+              and visual outcomes.
+
+            </p>
+
+            <p>
+
+              Demonstration websites may also be created
+              to illustrate potential designs,
+              layouts, themes and functionality.
+
+            </p>
+
+            <p>
+
+              Wedding, occasion and personal website
+              demonstrations may contain fictional names,
+              sample photographs,
+              illustrative event details
+              and example content.
+
+            </p>
+
+            <p>
+
+              Demonstration projects will be identified
+              as examples where appropriate
+              and should not be mistaken
+              for actual client events or testimonials.
+
+            </p>
+
+            <p>
+
+              Interactive demonstration features
+              may use sample data
+              or simulated functionality.
+
+            </p>
+
+            <p>
+
+              Users should not enter genuine
+              sensitive personal information
+              into demonstration forms.
+
+            </p>
+
+            <p>
+
+              The functionality included
+              in a purchased website
+              will depend on the agreed package
+              and project requirements.
+
+            </p>
+
+            <p>
+
+              Portfolio examples do not guarantee
+              identical commercial or technical results
+              for another project.
+
+            </p>
+
+          </article>
+
+          <!-- 20 -->
+
+          <article class="legal-block"
+                   id="pricing">
+
+            <span class="legal-number">20</span>
+
+            <h2>PRICING & FUTURE SERVICES</h2>
+
+            <p>
+
+              Prices displayed on our website
+              may include starting prices,
+              indicative estimates
+              or defined package prices.
+
+            </p>
+
+            <p>
+
+              Where a starting price is displayed,
+              the final project price may depend
+              on the agreed scope,
+              functionality and requirements.
+
+            </p>
+
+            <p>
+
+              Applicable charges,
+              included services
+              and relevant third-party costs
+              will be explained before
+              a binding purchase is agreed.
+
+            </p>
+
+            <p>
+
+              Services marked as
+              <strong>COMING SOON</strong>
+              are being developed
+              and are not necessarily available
+              for immediate purchase or use.
+
+            </p>
+
+            <p>
+
+              Proposed features, package structures
+              and launch arrangements
+              may change during development.
+
+            </p>
+
+            <p>
+
+              This does not permit us
+              to change an existing agreed contract
+              without an appropriate contractual
+              or legal basis.
+
+            </p>
+
+            <p>
+
+              Current pricing information
+              is available on our
+
+              <a href="pricing.html">Pricing page.</a>
+
+            </p>
+
+          </article>
+
+          <!-- 21 -->
+
+          <article class="legal-block"
+                   id="changes">
+
+            <span class="legal-number">21</span>
+
+            <h2>WEBSITE CONTENT MAY CHANGE</h2>
 
             <p>
 
               No Beige Websites may update,
-              remove, replace or amend Website content
-              without prior notice.
+              replace, remove or amend
+              public website content
+              as its services develop.
 
             </p>
 
             <p>
 
-              Services, pricing, availability,
-              policies and business information
+              Services, public pricing,
+              availability, policies
+              and business information
               may change over time.
 
             </p>
 
-          </article>
-
-
-
-
-          <!-- 10 -->
-
-          <article class="legal-block">
-
-            <span class="legal-number">
-              10
-            </span>
-
-            <h2>
-              LIMITATION
-            </h2>
-
             <p>
 
-              Nothing on this Disclaimer is intended
-              to exclude or limit any liability
-              that cannot lawfully be excluded or limited.
+              Changes to general website information
+              do not automatically amend
+              existing agreed project terms.
 
             </p>
 
             <p>
 
-              Any project-specific limitations
-              and responsibilities are also subject
-              to the Terms & Conditions agreed
-              for that particular project.
+              Where material changes affect
+              an existing purchased service,
+              applicable contractual
+              and legal requirements will be followed.
 
             </p>
 
           </article>
 
+          <!-- 22 -->
 
+          <article class="legal-block"
+                   id="limitations">
 
+            <span class="legal-number">22</span>
+
+            <h2>LIMITATIONS & YOUR LEGAL RIGHTS</h2>
+
+            <p>
+
+              This Disclaimer is intended
+              to explain the scope and limitations
+              of general website information,
+              technical assessments
+              and applicable services.
+
+            </p>
+
+            <p>
+
+              Nothing in this Disclaimer
+              excludes or restricts
+              any liability that cannot lawfully
+              be excluded or restricted.
+
+            </p>
+
+            <p>
+
+              This includes liability
+              for death or personal injury
+              caused by negligence,
+              fraud or fraudulent misrepresentation.
+
+            </p>
+
+            <p>
+
+              Nothing in this Disclaimer
+              removes applicable consumer rights,
+              including the right to receive services
+              performed with reasonable care and skill.
+
+            </p>
+
+            <p>
+
+              Applicable rights and remedies
+              relating to defective services,
+              digital content, cancellations
+              or other statutory protections
+              remain unaffected.
+
+            </p>
+
+            <p>
+
+              Project-specific responsibilities,
+              service commitments
+              and any lawful contractual limitations
+              will be governed by the relevant
+              agreed Terms & Conditions
+              and applicable law.
+
+            </p>
+
+            <p>
+
+              Further information is available in our
+
+              <a href="terms.html">Terms & Conditions.</a>
+
+            </p>
+
+          </article>
 
           <!-- CONTACT -->
 
           <article class="legal-block legal-block-final">
 
-            <span class="legal-number">
-              QUESTION?
-            </span>
+            <span class="legal-number">QUESTION?</span>
 
-            <h2>
-              ASK BEFORE ASSUMING.
-            </h2>
+            <h2>ASK BEFORE ASSUMING.</h2>
 
             <p>
 
-              If you're unsure whether something is included,
-              guaranteed or your responsibility,
-              ask.
+              If you're unsure whether something
+              is included, available, guaranteed
+              or your responsibility, ask.
 
             </p>
 
             <p>
 
-              That's significantly easier than both of us
-              discovering six weeks later that we had
+              Whether it's a business website,
+              your wedding, a family celebration
+              or a website that needs rescuing,
+              I'd rather explain everything properly
+              before we get started.
+
+            </p>
+
+            <p>
+
+              That's significantly easier
+              than both of us discovering
+              six weeks later that we had
               completely different ideas. 😂
 
             </p>
 
+            <a href="contact.html"
+               class="btn btn-pink">
 
-            <a
-              href="contact.html"
-              class="btn btn-pink"
-            >
               CONTACT NO BEIGE WEBSITES
+
             </a>
 
           </article>
 
-
         </div>
-
 
       </div>
 
-
     </section>
-
 
   </main>
 
-
-
-
-  <!-- ======================================================
-       FOOTER
-       ====================================================== -->
+  <!-- FOOTER -->
 
   <footer class="site-footer site-footer-expanded">
 
-
     <div class="footer-brand">
 
-      <strong>
-        NO BEIGE WEBSITES
-      </strong>
+      <strong>NO BEIGE WEBSITES</strong>
 
       <span>
-        BESPOKE WEBSITES WITH PERSONALITY
+
+        FOR BUSINESS. FOR LIFE. WITH PERSONALITY.
+
       </span>
 
       <span>
-        © 2026 No Beige Websites
+
+        © <span id="footer-year">2026</span>
+        No Beige Websites
+
       </span>
 
     </div>
 
+    <nav class="footer-nav"
+         aria-label="Footer navigation">
 
-    <nav
-      class="footer-nav"
-      aria-label="Footer navigation"
-    >
+      <a href="services.html#business">
 
-      <a href="services.html">
-        WHAT I DO
+        BUSINESS WEBSITES
+
       </a>
 
-      <a href="work.html">
-        THE WORK
+      <a href="services.html#weddings">
+
+        WEDDING WEBSITES
+
       </a>
 
-      <a href="pricing.html">
-        PRICING
+      <a href="services.html#occasions">
+
+        SPECIAL OCCASIONS
+
       </a>
 
-      <a href="about.html">
-        ABOUT
+      <a href="services.html#personal">
+
+        PERSONAL WEBSITES
+
       </a>
 
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
+      <a href="services.html#community">
+
+        CHARITIES & COMMUNITIES
+
       </a>
 
-      <a href="contact.html">
-        CONTACT
+      <a href="services.html#memorial">
+
+        MEMORIAL WEBSITES
+
       </a>
+
+      <a href="services.html#website-audit">
+
+        WEBSITE AUDITS
+
+      </a>
+
+      <a href="services.html">WHAT I DO</a>
+
+      <a href="work.html">THE WORK</a>
+
+      <a href="pricing.html">PRICING</a>
+
+      <a href="about.html">ABOUT</a>
+
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
+
+      <a href="contact.html">CONTACT</a>
 
     </nav>
 
-
-    <nav
-      class="footer-legal"
-      aria-label="Legal navigation"
-    >
+    <nav class="footer-legal"
+         aria-label="Legal navigation">
 
       <a href="terms.html">
+
         TERMS & CONDITIONS
+
       </a>
 
-      <a href="privacy.html">
-        PRIVACY
-      </a>
+      <a href="privacy.html">PRIVACY</a>
 
-      <a href="cookies.html">
-        COOKIES
-      </a>
+      <a href="cookies.html">COOKIES</a>
 
-      <a href="disclaimer.html">
+      <a href="disclaimer.html"
+         aria-current="page">
+
         DISCLAIMER
+
       </a>
 
     </nav>
-
 
   </footer>
 
+  <!-- COOKIE CONSENT -->
 
-
-
-  <!-- ======================================================
-       COOKIE CONSENT
-       ====================================================== -->
-
-  <div
-    class="cookie-banner"
-    id="cookie-banner"
-    role="dialog"
-    aria-label="Cookie preferences"
-    aria-live="polite"
-    hidden
-  >
+  <div class="cookie-banner"
+       id="cookie-banner"
+       role="dialog"
+       aria-label="Cookie preferences"
+       aria-live="polite"
+       hidden>
 
     <div class="cookie-banner-copy">
 
       <strong>
+
         COOKIES. THE USEFUL KIND, NOT THE CHOCOLATE KIND. 🍪
+
       </strong>
 
       <p>
-        I use analytics to see how people use No Beige Websites —
-        things like which pages get visited and how people found the site.
-        It helps me work out what's working and what's being completely ignored.
+
+        I use optional analytics to see
+        how people use No Beige Websites —
+        things like which pages get visited
+        and how people found the site.
+
+        It helps me work out what's working
+        and what's being completely ignored.
+
+        You can accept or reject analytics
+        and still use the website.
+
       </p>
 
       <a href="cookies.html">
+
         READ THE COOKIE POLICY
+
       </a>
 
     </div>
 
-
     <div class="cookie-banner-actions">
 
-      <button
-        type="button"
-        id="cookie-accept"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-accept"
+              class="cookie-btn">
+
         ACCEPT ANALYTICS
+
       </button>
 
-      <button
-        type="button"
-        id="cookie-reject"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-reject"
+              class="cookie-btn">
+
         NO THANKS
+
       </button>
 
     </div>
 
   </div>
 
-
-
-
-  <!-- ======================================================
-       MOBILE MENU
-       ====================================================== -->
+  <!-- MOBILE MENU -->
 
   <script>
 
@@ -877,13 +2189,14 @@
     const mobileMenu =
       document.querySelector('.mobile-menu');
 
-
     if (menuButton && mobileMenu) {
 
-      menuButton.addEventListener('click', () => {
+      function setMenuState(isOpen) {
 
-        const isOpen =
-          mobileMenu.classList.toggle('is-open');
+        mobileMenu.classList.toggle(
+          'is-open',
+          isOpen
+        );
 
         menuButton.classList.toggle(
           'is-open',
@@ -892,15 +2205,66 @@
 
         menuButton.setAttribute(
           'aria-expanded',
-          isOpen ? 'true' : 'false'
+          String(isOpen)
         );
+
+        menuButton.setAttribute(
+          'aria-label',
+          isOpen
+            ? 'Close navigation menu'
+            : 'Open navigation menu'
+        );
+
+      }
+
+      menuButton.addEventListener('click', () => {
+
+        setMenuState(
+          !mobileMenu.classList.contains('is-open')
+        );
+
+      });
+
+      mobileMenu.querySelectorAll('a').forEach(link => {
+
+        link.addEventListener('click', () => {
+
+          setMenuState(false);
+
+        });
+
+      });
+
+      document.addEventListener('keydown', event => {
+
+        if (
+          event.key === 'Escape' &&
+          mobileMenu.classList.contains('is-open')
+        ) {
+
+          setMenuState(false);
+
+          menuButton.focus();
+
+        }
 
       });
 
     }
 
-  </script>
+    // AUTOMATIC FOOTER YEAR
 
+    const footerYear =
+      document.getElementById('footer-year');
+
+    if (footerYear) {
+
+      footerYear.textContent =
+        new Date().getFullYear();
+
+    }
+
+  </script>
 
 </body>
 
