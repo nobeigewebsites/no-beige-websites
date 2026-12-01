@@ -9,7 +9,7 @@
 
   /* Replace this with your Cloudflare Worker URL */
 
-  const API_ENDPOINT = 'YOUR_CLOUDFLARE_WORKER_URL';
+ const API_ENDPOINT = 'https://no-beige-audit.nobeigewebsites.workers.dev';
 
   const CATEGORIES = [
     {
