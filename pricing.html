@@ -5,44 +5,271 @@
 
   <meta charset="UTF-8">
 
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-  <meta
-    name="description"
-    content="Website pricing from No Beige Websites. Clear project pricing for bespoke website design, builds, website rescue and ongoing support."
-  >
+  <meta name="description"
+        content="Transparent website pricing for businesses, weddings, special occasions, personal websites, charities and communities. Website audits, redesigns and support from No Beige Websites.">
 
-  <title>
-    Pricing | No Beige Websites
-  </title>
-
+  <title>Website Pricing & Packages | No Beige Websites</title>
 
   <!-- GOOGLE FONTS -->
 
-  <link
-    rel="preconnect"
-    href="https://fonts.googleapis.com"
-  >
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
 
-  <link
-    rel="preconnect"
-    href="https://fonts.gstatic.com"
-    crossorigin
-  >
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
+        rel="stylesheet">
 
-  <link
-    rel="stylesheet"
-    href="style.css?v=11"
-  >
+  <link rel="stylesheet" href="style.css?v=11">
 
+  <!-- ADDITIONAL PRICING STYLING -->
+
+  <style>
+
+    .nb-pricing-navigation {
+      padding: 28px 5%;
+      background: #fff8ed;
+      color: #242124;
+    }
+
+    .nb-pricing-navigation-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+
+    .nb-pricing-navigation a {
+      display: inline-block;
+      padding: 12px 18px;
+      border: 2px solid #242124;
+      background: #fff;
+      color: #242124;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: .5px;
+      transition: background .2s ease;
+    }
+
+    .nb-pricing-navigation a:hover {
+      background: #ffd3df;
+    }
+
+    .nb-pricing-navigation a:focus-visible,
+    .nb-package-link:focus-visible {
+      outline: 3px solid #242124;
+      outline-offset: 5px;
+    }
+
+    .nb-pricing-section {
+      padding: clamp(60px, 8vw, 110px) 6%;
+      color: #242124;
+      scroll-margin-top: 120px;
+    }
+
+    .nb-wedding-pricing {
+      background: #f9e1e7;
+    }
+
+    .nb-occasion-pricing {
+      background: #fff0c8;
+    }
+
+    .nb-personal-pricing {
+      background: #e9e2fa;
+    }
+
+    .nb-community-pricing {
+      background: #dcefe5;
+    }
+
+    .nb-memorial-pricing {
+      background: #e9edf1;
+    }
+
+    .nb-audit-pricing {
+      background: #f5d0df;
+    }
+
+    .nb-pricing-heading {
+      max-width: 850px;
+      margin: 0 auto 45px;
+      text-align: center;
+    }
+
+    .nb-pricing-kicker {
+      display: block;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+    }
+
+    .nb-pricing-heading h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(32px, 5vw, 60px);
+      line-height: 1.1;
+      margin: 0 0 20px;
+    }
+
+    .nb-pricing-heading h2 span {
+      display: block;
+      font-family: 'Caveat', cursive;
+      color: #9e2353;
+      font-size: 1.15em;
+    }
+
+    .nb-pricing-heading p {
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .nb-package-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+
+    .nb-package-grid-two {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      max-width: 1000px;
+    }
+
+    .nb-package-card {
+      display: flex;
+      flex-direction: column;
+      padding: 30px;
+      background: #fffaf4;
+      border: 2px solid #242124;
+      box-shadow: 5px 5px 0 #242124;
+      border-radius: 4px;
+    }
+
+    .nb-package-featured {
+      background: #ffd3df;
+    }
+
+    .nb-package-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(25px, 3vw, 34px);
+      line-height: 1.15;
+      margin: 0 0 15px;
+    }
+
+    .nb-package-card p {
+      font-size: 15px;
+      line-height: 1.7;
+      margin: 0 0 20px;
+    }
+
+    .nb-package-price {
+      display: block;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      margin-bottom: 20px;
+    }
+
+    .nb-package-price strong {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(28px, 4vw, 46px);
+      line-height: 1.2;
+      margin-top: 5px;
+    }
+
+    .nb-package-card ul {
+      padding-left: 20px;
+      margin: 0 0 25px;
+      flex-grow: 1;
+    }
+
+    .nb-package-card li {
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 9px;
+    }
+
+    .nb-package-link {
+      display: block;
+      margin-top: auto;
+      padding: 15px 18px;
+      background: #242124;
+      color: #fff;
+      text-align: center;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: .5px;
+    }
+
+    .nb-package-link:hover {
+      background: #9e2353;
+    }
+
+    .nb-package-note {
+      max-width: 900px;
+      margin: 35px auto 0;
+      text-align: center;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .nb-package-note a {
+      color: inherit;
+      font-weight: 800;
+      text-decoration: underline;
+    }
+
+    .nb-single-package {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .nb-pricing-anchor {
+      scroll-margin-top: 120px;
+    }
+
+    @media (max-width: 950px) {
+
+      .nb-package-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+    }
+
+    @media (max-width: 600px) {
+
+      .nb-package-grid,
+      .nb-package-grid-two {
+        grid-template-columns: 1fr;
+      }
+
+      .nb-package-card {
+        padding: 24px;
+      }
+
+      .nb-pricing-navigation a {
+        font-size: 11px;
+        padding: 10px 12px;
+      }
+
+    }
+
+  </style>
 
   <!-- COOKIE CONSENT + GOOGLE ANALYTICS -->
 
@@ -50,131 +277,98 @@
 
 </head>
 
-
-
 <body>
 
-
-  <!-- ======================================================
-       HEADER
-       ====================================================== -->
+  <!-- HEADER -->
 
   <header class="site-header">
 
+    <a href="index.html"
+       class="header-logo"
+       aria-label="No Beige Websites home">
 
-    <a
-      href="index.html"
-      class="header-logo"
-      aria-label="No Beige Websites home"
-    >
-
-      <img
-        src="images/logono.png"
-        alt="No Beige Websites"
-      >
+      <img src="images/logono.png"
+           alt="No Beige Websites">
 
     </a>
 
-
-
     <!-- DESKTOP NAVIGATION -->
 
-    <nav class="main-nav">
+    <nav class="main-nav"
+         aria-label="Main navigation">
 
-      <a href="index.html">
-        HOME
-      </a>
+      <a href="index.html">HOME</a>
 
-      <a href="services.html">
-        WHAT I DO
-      </a>
+      <a href="services.html">WHAT I DO</a>
 
-      <a href="work.html">
-        THE WORK
-      </a>
+      <a href="index.html#website-types">WHO IT'S FOR</a>
 
-      <a
-        href="pricing.html"
-        class="active"
-      >
-        PRICING
-      </a>
+      <a href="work.html">THE WORK</a>
 
-      <a href="about.html">
-        WHO THE HELL AM I?
-      </a>
+      <a href="pricing.html"
+         class="active"
+         aria-current="page">PRICING</a>
 
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
-      </a>
+      <a href="about.html">ABOUT</a>
 
-      <a href="contact.html">
-        CONTACT
-      </a>
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
+
+      <a href="contact.html">CONTACT</a>
 
     </nav>
 
-
-
     <!-- MOBILE MENU BUTTON -->
 
-    <button
-      class="mobile-menu-toggle"
-      type="button"
-      aria-label="Open navigation menu"
-      aria-expanded="false"
-      aria-controls="mobile-menu"
-    >
+    <button class="mobile-menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu">
+
       <span></span>
       <span></span>
       <span></span>
+
     </button>
-
-
 
     <!-- MOBILE NAVIGATION -->
 
-    <nav
-      class="mobile-menu"
-      id="mobile-menu"
-      aria-label="Mobile navigation"
-    >
+    <nav class="mobile-menu"
+         id="mobile-menu"
+         aria-label="Mobile navigation">
 
       <a href="index.html">HOME</a>
       <a href="services.html">WHAT I DO</a>
+      <a href="index.html#website-types">WHO IT'S FOR</a>
+      <a href="#wedding-pricing">WEDDING WEBSITES</a>
+      <a href="#occasion-pricing">SPECIAL OCCASIONS</a>
+      <a href="#personal-pricing">PERSONAL WEBSITES</a>
+      <a href="#community-pricing">CHARITIES & COMMUNITIES</a>
+      <a href="#memorial-pricing">MEMORIAL WEBSITES</a>
+      <a href="#audit-pricing">WEBSITE AUDITS</a>
       <a href="work.html">THE WORK</a>
-      <a href="pricing.html">PRICING</a>
+      <a href="pricing.html" aria-current="page">PRICING</a>
       <a href="about.html">WHO THE HELL AM I?</a>
       <a href="make-good-loud.html">MAKE GOOD LOUD</a>
       <a href="contact.html">CONTACT</a>
 
     </nav>
 
+    <a href="contact.html"
+       class="header-cta">
 
-
-    <a
-      href="contact.html"
-      class="header-cta"
-    >
       LET'S TALK
       <span>→</span>
-    </a>
 
+    </a>
 
   </header>
 
-
-
-
   <main>
 
-
-    <!-- ======================================================
-         PRICING HERO
-         ====================================================== -->
+    <!-- PRICING HERO -->
 
     <section class="pricing-page-hero">
-
 
       <div class="pricing-hero-copy">
 
@@ -192,139 +386,135 @@
 
         </p>
 
-
         <h1>
 
           LET'S TALK
 
-          <span>
-            money.
-          </span>
+          <span>money.</span>
 
         </h1>
 
-
         <p class="pricing-intro">
 
-          Every website is different because every business is different.
+          Every website is different because every
+          person, business and occasion is different.
 
-          But that doesn't mean pricing needs to be some mysterious
-          “contact me and maybe I'll tell you” situation.
+          A wedding website doesn't need the same
+          budget as a full commercial website.
+          And a small personal project shouldn't
+          cost the same as a complex business build.
 
-          These prices give you a proper starting point.
-          Your final quote confirms exactly what your project includes.
+          These packages give you a proper starting point.
+          Your final quote confirms exactly what your
+          project includes and what it costs.
 
         </p>
 
       </div>
-
-
 
       <div class="pricing-hero-art">
 
         <div class="pricing-note">
 
-          <span>
-            NO
-          </span>
+          <span>NO</span>
 
-          <strong>
-            SURPRISE
-          </strong>
+          <strong>SURPRISE</strong>
 
-          <em>
-            invoices.
-          </em>
+          <em>invoices.</em>
 
         </div>
 
       </div>
 
-
     </section>
 
-
-
-
-    <!-- ======================================================
-         PRICING STRIP
-         ====================================================== -->
+    <!-- PRICING STRIP -->
 
     <section class="pricing-strip">
 
       <p>
+
         CLEAR STARTING PRICES ◆
         EXTRA WORK AGREED FIRST ◆
         YOUR QUOTE CONFIRMS YOUR ACTUAL PROJECT COST
+
       </p>
 
     </section>
 
+    <!-- PRICING CATEGORY NAVIGATION -->
 
+    <nav class="nb-pricing-navigation"
+         aria-label="Pricing categories">
 
+      <div class="nb-pricing-navigation-inner">
 
-    <!-- ======================================================
-         MAIN PACKAGES
-         ====================================================== -->
+        <a href="#business-pricing">BUSINESS</a>
 
-    <section class="pricing-packages-section">
+        <a href="#wedding-pricing">WEDDINGS</a>
 
+        <a href="#occasion-pricing">OCCASIONS</a>
+
+        <a href="#personal-pricing">PERSONAL</a>
+
+        <a href="#community-pricing">CHARITIES & COMMUNITIES</a>
+
+        <a href="#memorial-pricing">MEMORIALS</a>
+
+        <a href="#audit-pricing">WEBSITE AUDITS</a>
+
+        <a href="#rescue-pricing">WEBSITE RESCUE</a>
+
+        <a href="#support-pricing">SUPPORT</a>
+
+      </div>
+
+    </nav>
+
+    <!-- BUSINESS PACKAGES -->
+
+    <section class="pricing-packages-section nb-pricing-anchor"
+             id="business-pricing">
 
       <div class="pricing-section-heading">
 
-        <p>
-          THE MAIN OPTIONS
-        </p>
+        <p>BUSINESS WEBSITE PACKAGES</p>
 
         <h2>
 
           PICK YOUR
 
-          <span>
-            starting point.
-          </span>
+          <span>starting point.</span>
 
         </h2>
 
       </div>
 
-
-
-
       <div class="pricing-grid">
-
 
         <!-- THE ONE -->
 
         <article class="pricing-card">
 
-
           <div class="pricing-card-top">
 
-            <span class="pricing-card-number">
-              01
-            </span>
+            <span class="pricing-card-number">01</span>
 
             <p class="pricing-card-label">
               SMALL BUT MIGHTY
             </p>
 
-            <h3>
-              THE ONE
-            </h3>
+            <h3>THE ONE</h3>
 
             <p class="pricing-price">
 
               FROM
 
-              <strong>
-                £495
-              </strong>
+              <strong>£495</strong>
 
             </p>
 
           </div>
-
 
           <p class="pricing-card-intro">
 
@@ -335,77 +525,55 @@
 
           </p>
 
-
           <ul class="pricing-list">
 
             <li>One bespoke scrolling website</li>
-
             <li>Custom visual design</li>
-
             <li>Multiple content sections</li>
-
             <li>Responsive desktop, tablet and mobile layout</li>
-
             <li>Contact route or enquiry form</li>
-
             <li>Basic on-page SEO structure</li>
-
             <li>Two rounds of design revisions</li>
-
             <li>Launch support</li>
 
           </ul>
 
+          <a href="contact.html"
+             class="pricing-card-link">
 
-          <a
-            href="contact.html"
-            class="pricing-card-link"
-          >
             TALK TO ME →
+
           </a>
 
-
         </article>
-
-
-
 
         <!-- THE BUSINESS -->
 
         <article class="pricing-card pricing-card-featured">
 
-
           <span class="pricing-popular">
             MOST POPULAR
           </span>
 
-
           <div class="pricing-card-top">
 
-            <span class="pricing-card-number">
-              02
-            </span>
+            <span class="pricing-card-number">02</span>
 
             <p class="pricing-card-label">
               THE FULL PERSONALITY TREATMENT
             </p>
 
-            <h3>
-              THE BUSINESS
-            </h3>
+            <h3>THE BUSINESS</h3>
 
             <p class="pricing-price">
 
               FROM
 
-              <strong>
-                £1,295
-              </strong>
+              <strong>£1,295</strong>
 
             </p>
 
           </div>
-
 
           <p class="pricing-card-intro">
 
@@ -416,147 +584,1063 @@
 
           </p>
 
-
           <ul class="pricing-list">
 
             <li>Up to 5 core pages</li>
-
             <li>Fully bespoke visual design</li>
-
             <li>Custom page layouts</li>
-
             <li>Responsive desktop, tablet and mobile build</li>
-
             <li>Contact or enquiry setup</li>
-
             <li>Basic on-page SEO structure</li>
-
             <li>Two rounds of design revisions</li>
-
             <li>Launch and handover support</li>
 
           </ul>
 
+          <a href="contact.html"
+             class="pricing-card-link">
 
-          <a
-            href="contact.html"
-            class="pricing-card-link"
-          >
             BUILD SOMETHING DIFFERENT →
-          </a>
 
+          </a>
 
         </article>
 
-
-
-
-        <!-- BIGGER BEAST -->
+        <!-- THE BIGGER BEAST -->
 
         <article class="pricing-card">
 
-
           <div class="pricing-card-top">
 
-            <span class="pricing-card-number">
-              03
-            </span>
+            <span class="pricing-card-number">03</span>
 
             <p class="pricing-card-label">
               MORE PAGES ◆ MORE STRUCTURE
             </p>
 
-            <h3>
-              THE BIGGER BEAST
-            </h3>
+            <h3>THE BIGGER BEAST</h3>
 
             <p class="pricing-price">
 
               FROM
 
-              <strong>
-                £1,795
-              </strong>
+              <strong>£1,795</strong>
 
             </p>
 
           </div>
 
-
           <p class="pricing-card-intro">
 
             For businesses with more to say,
             more services to organise
-            or a website that simply needs more room to breathe.
+            or a website that simply needs
+            more room to breathe.
 
           </p>
-
 
           <ul class="pricing-list">
 
             <li>6–10 core pages</li>
-
             <li>Fully bespoke design</li>
-
             <li>More complex site structure</li>
-
             <li>Custom page layouts</li>
-
             <li>Responsive build</li>
-
             <li>Forms and contact routes</li>
-
             <li>Basic on-page SEO structure</li>
-
             <li>Two rounds of design revisions</li>
-
             <li>Launch and handover support</li>
 
           </ul>
 
+          <a href="contact.html"
+             class="pricing-card-link">
 
-          <a
-            href="contact.html"
-            class="pricing-card-link"
-          >
             BUILD THE BEAST →
-          </a>
 
+          </a>
 
         </article>
 
-
       </div>
-
 
     </section>
 
+    <!-- WEDDING WEBSITE PACKAGES -->
 
+    <section class="nb-pricing-section nb-wedding-pricing"
+             id="wedding-pricing">
 
+      <div class="nb-pricing-heading">
 
-    <!-- ======================================================
-         WORKING WITH YOUR BUDGET
-         ====================================================== -->
+        <span class="nb-pricing-kicker">
+
+          NO BEIGE OCCASIONS ◆ WEDDINGS
+
+        </span>
+
+        <h2>
+
+          BIG LOVE.
+
+          <span>Not a ridiculous price tag.</span>
+
+        </h2>
+
+        <p>
+
+          Getting married is expensive enough without
+          your wedding website becoming another
+          enormous expense.
+
+          Beautiful personalised websites designed
+          around your story, your wedding and your style.
+
+        </p>
+
+      </div>
+
+      <div class="nb-package-grid">
+
+        <!-- ESSENTIAL -->
+
+        <article class="nb-package-card">
+
+          <span class="nb-pricing-kicker">
+            01 ◆ SIMPLE & BEAUTIFUL
+          </span>
+
+          <h3>The Essential</h3>
+
+          <span class="nb-package-price">
+
+            PACKAGE PRICING
+
+            <strong>Coming soon</strong>
+
+          </span>
+
+          <p>
+
+            Everything your guests need to know,
+            presented in one beautiful personalised
+            wedding website.
+
+          </p>
+
+          <ul>
+
+            <li>Personalised design from our wedding collection</li>
+            <li>Your names and wedding date</li>
+            <li>Wedding countdown</li>
+            <li>Your love story</li>
+            <li>Venue and ceremony information</li>
+            <li>Wedding day itinerary</li>
+            <li>Photograph gallery</li>
+            <li>Mobile-friendly layout</li>
+            <li>Personalised website QR code</li>
+
+          </ul>
+
+          <a href="contact.html"
+             class="nb-package-link">
+
+            ENQUIRE ABOUT ESSENTIAL →
+
+          </a>
+
+        </article>
+
+        <!-- SIGNATURE -->
+
+        <article class="nb-package-card nb-package-featured">
+
+          <span class="nb-pricing-kicker">
+            02 ◆ MORE THAN AN INVITATION
+          </span>
+
+          <h3>The Signature</h3>
+
+          <span class="nb-package-price">
+
+            PACKAGE PRICING
+
+            <strong>Coming soon</strong>
+
+          </span>
+
+          <p>
+
+            A beautiful wedding website with additional
+            features to help organise your guests
+            and make planning a little less chaotic.
+
+          </p>
+
+          <ul>
+
+            <li>Everything in Essential</li>
+            <li>Online RSVP functionality</li>
+            <li>Guest response management</li>
+            <li>Dietary requirement collection</li>
+            <li>Accommodation recommendations</li>
+            <li>Travel and parking information</li>
+            <li>Gift registry links</li>
+            <li>Frequently asked questions</li>
+
+          </ul>
+
+          <a href="contact.html"
+             class="nb-package-link">
+
+            ENQUIRE ABOUT SIGNATURE →
+
+          </a>
+
+        </article>
+
+        <!-- LUXE -->
+
+        <article class="nb-package-card">
+
+          <span class="nb-pricing-kicker">
+            03 ◆ THE FULL EXPERIENCE
+          </span>
+
+          <h3>The Luxe</h3>
+
+          <span class="nb-package-price">
+
+            PACKAGE PRICING
+
+            <strong>Coming soon</strong>
+
+          </span>
+
+          <p>
+
+            A more complete digital wedding experience,
+            bringing your invitations, guests and
+            memories together in one place.
+
+          </p>
+
+          <ul>
+
+            <li>Everything in Signature</li>
+            <li>Additional design personalisation</li>
+            <li>Digital wedding invitations</li>
+            <li>Private guest access options</li>
+            <li>Guest photograph upload options</li>
+            <li>Post-wedding memories gallery</li>
+            <li>Additional content sections</li>
+
+          </ul>
+
+          <a href="contact.html"
+             class="nb-package-link">
+
+            ENQUIRE ABOUT LUXE →
+
+          </a>
+
+        </article>
+
+      </div>
+
+      <p class="nb-package-note">
+
+        Our wedding website collection is currently
+        being developed. Enquiries are welcome.
+
+        Package prices, included hosting periods,
+        revision allowances, storage limits and
+        interactive functionality will be confirmed
+        before bookings are accepted.
+
+        Custom domains and additional services
+        may be available separately.
+
+      </p>
+
+    </section>
+
+    <!-- SPECIAL OCCASION PACKAGES -->
+
+    <section class="nb-pricing-section nb-occasion-pricing"
+             id="occasion-pricing">
+
+      <div class="nb-pricing-heading">
+
+        <span class="nb-pricing-kicker">
+
+          NO BEIGE OCCASIONS ◆ CELEBRATIONS
+
+        </span>
+
+        <h2>
+
+          LIFE'S BIG MOMENTS.
+
+          <span>Worth celebrating properly.</span>
+
+        </h2>
+
+        <p>
+
+          Birthdays, anniversaries, baby showers,
+          christenings, reunions and everything in between.
+
+          Because not every celebration needs another
+          group chat with 87 unread messages.
+
+        </p>
+
+      </div>
+
+      <div class="nb-package-grid">
+
+        <article class="nb-package-card">
+
+          <span class="nb-pricing-kicker">
+            01 ◆ THE INVITATION
+          </span>
+
+          <h3>The Celebration</h3>
+
+          <span class="nb-package-price">
+
+            PRICING
+
+            <strong>By quote</strong>
+
+          </span>
+
+          <p>
+
+            A personalised event website with all
+            the important information in one place.
+
+          </p>
+
+          <ul>
+
+            <li>Personalised event design</li>
+            <li>Event date and countdown</li>
+            <li>Venue and location details</li>
+            <li>Event information</li>
+            <li>Mobile-friendly layout</li>
+            <li>Shareable website link and QR code</li>
+
+          </ul>
+
+          <a href="contact.html"
+             class="nb-package-link">
+
+            PLAN YOUR CELEBRATION →
+
+          </a>
+
+        </article>
+
+        <article class="nb-package-card">
+
+          <span class="nb-pricing-kicker">
+            02 ◆ BRING EVERYONE TOGETHER
+          </span>
+
+          <h3>The Gathering</h3>
+
+          <span class="nb-package-price">
+
+            PRICING
+
+            <strong>By quote</strong>
+
+          </span>
+
+          <p>
+
+            A more interactive event website
+            for celebrations that need a little
+            more organisation.
+
+          </p>
+
+          <ul>
+
+            <li>Everything in The Celebration</li>
+            <li>Online RSVP options</li>
+            <li>Guest information</li>
+            <li>Event schedule</li>
+            <li>Travel and accommodation information</li>
+            <li>Additional photographs and content</li>
+
+          </ul>
+
+          <a href="contact.html"
+             class="nb-package-link">
+
+            ORGANISE YOUR GATHERING →
+
+          </a>
+
+        </article>
+
+        <article class="nb-package-card">
+
+          <span class="nb-pricing-kicker">
+            03 ◆ SOMETHING TO KEEP
+          </span>
+
+          <h3>The Memories</h3>
+
+          <span class="nb-package-price">
+
+            PRICING
+
+            <strong>By quote</strong>
+
+          </span>
+
+          <p>
+
+            Celebrate the occasion and create
+            somewhere to preserve the memories afterwards.
+
+          </p>
+
+          <ul>
+
+            <li>Everything in The Gathering</li>
+            <li>Expanded photograph galleries</li>
+            <li>Guest photograph contribution options</li>
+            <li>Messages and memories</li>
+            <li>Post-event website updates</li>
+            <li>Agreed longer-term hosting options</li>
+
+          </ul>
+
+          <a href="contact.html"
+             class="nb-package-link">
+
+            MAKE SOME MEMORIES →
+
+          </a>
+
+        </article>
+
+      </div>
+
+      <p class="nb-package-note">
+
+        Occasion packages are priced according to
+        design requirements, functionality, hosting
+        duration and the size of your event.
+
+        Interactive features are subject to availability
+        and agreed project scope.
+
+      </p>
+
+    </section>
+
+    <!-- PERSONAL WEBSITE PACKAGES -->
+
+    <section class="nb-pricing-section nb-personal-pricing"
+             id="personal-pricing">
+
+      <div class="nb-pricing-heading">
+
+        <span class="nb-pricing-kicker">
+
+          YOUR OWN CORNER OF THE INTERNET
+
+        </span>
+
+        <h2>
+
+          SOMETHING PERSONAL.
+
+          <span>Something unmistakably you.</span>
+
+        </h2>
+
+        <p>
+
+          You don't need a registered company,
+          a giant budget or a corporate identity
+          to have a website of your own.
+
+        </p>
+
+      </div>
+
+      <div class="nb-package-grid">
+
+        <article class="nb-package-card">
+
+          <span class="nb-pricing-kicker">
+            01 ◆ YOUR ONLINE PRESENCE
+          </span>
+
+          <h3>The Personal</h3>
+
+          <span class="nb-package-price">
+
+            PRICING
+
+            <strong>By quote</strong>
+
+          </span>
+
+          <p>
+
+            A simple personalised website for
+            introducing yourself, sharing your story
+            or showcasing something you love.
+
+          </p>
+
+          <ul>
+
+            <li>Personal introduction</li>
+            <li>Personalised visual design</li>
+            <li>Photographs and content sections</li>
+            <li>Social media links</li>
+            <li>Contact information where required</li>
+            <li>Mobile-friendly layout</li>
+
+          </ul>
+
+          <a href="contact.html"
+             class="nb-package-link">
+
+            MAKE IT YOURS →
+
+          </a>
+
+        </article>
+
+        <article class="nb-package-card">
+
+          <span class="nb-pricing-kicker">
+            02 ◆ SHOW WHAT YOU DO
+          </span>
+
+          <h3>The Portfolio</h3>
+
+          <span class="nb-package-price">
+
+            PRICING
+
+            <strong>By quote</strong>
+
+          </span>
+
+          <p>
+
+            For artists, photographers, designers,
+            musicians, freelancers and other
+            wonderfully creative humans.
+
+          </p>
+
+          <ul>
+
+            <li>Personal or professional biography</li>
+            <li>Project showcases</li>
+            <li>Portfolio galleries</li>
+            <li>Experience and achievements</li>
+            <li>Contact or enquiry options</li>
+            <li>Agreed page structure</li>
+
+          </ul>
+
+          <a href="contact.html"
+             class="nb-package-link">
+
+            SHOWCASE YOUR WORK →
+
+          </a>
+
+        </article>
+
+        <article class="nb-package-card">
+
+          <span class="nb-pricing-kicker">
+            03 ◆ STORIES & CREATIVITY
+          </span>
+
+          <h3>The Creator</h3>
+
+          <span class="nb-package-price">
+
+            PRICING
+
+            <strong>By quote</strong>
+
+          </span>
+
+          <p>
+
+            For authors, writers, bloggers,
+            performers and people creating
+            something worth sharing.
+
+          </p>
+
+          <ul>
+
+            <li>Author or creator biography</li>
+            <li>Book, publication or project showcases</li>
+            <li>Purchase and external platform links</li>
+            <li>News or announcement sections</li>
+            <li>Social media integration</li>
+            <li>Agreed additional functionality</li>
+
+          </ul>
+
+          <a href="contact.html"
+             class="nb-package-link">
+
+            SHARE YOUR CREATIONS →
+
+          </a>
+
+        </article>
+
+      </div>
+
+      <p class="nb-package-note">
+
+        Personal packages are intended for smaller,
+        non-commercial or portfolio-style projects.
+
+        Commercial functionality, online shops,
+        complex integrations and larger professional
+        websites are quoted according to their requirements.
+
+      </p>
+
+    </section>
+
+    <!-- CHARITIES AND COMMUNITIES -->
+
+    <section class="nb-pricing-section nb-community-pricing"
+             id="community-pricing">
+
+      <div class="nb-pricing-heading">
+
+        <span class="nb-pricing-kicker">
+
+          GOOD PEOPLE ◆ GOOD PURPOSES
+
+        </span>
+
+        <h2>
+
+          MAKING A DIFFERENCE.
+
+          <span>Without wasting your budget.</span>
+
+        </h2>
+
+        <p>
+
+          Charities, CICs, community groups and voluntary
+          organisations deserve websites that reflect
+          the importance of their work.
+
+        </p>
+
+      </div>
+
+      <div class="nb-package-grid nb-package-grid-two">
+
+        <article class="nb-package-card">
+
+          <span class="nb-pricing-kicker">
+            COMMUNITY WEBSITE PROJECTS
+          </span>
+
+          <h3>Community & Nonprofit</h3>
+
+          <span class="nb-package-price">
+
+            PRICING
+
+            <strong>By quote</strong>
+
+          </span>
+
+          <p>
+
+            Purpose-led websites with a scope
+            that reflects your organisation's
+            needs and available budget.
+
+          </p>
+
+          <ul>
+
+            <li>Charity and nonprofit websites</li>
+            <li>Community interest companies</li>
+            <li>Community groups and clubs</li>
+            <li>Support and information websites</li>
+            <li>Fundraising and donation links</li>
+            <li>Volunteer information</li>
+            <li>Accessible design considerations</li>
+
+          </ul>
+
+          <a href="contact.html"
+             class="nb-package-link">
+
+            DISCUSS YOUR ORGANISATION →
+
+          </a>
+
+        </article>
+
+        <article class="nb-package-card">
+
+          <span class="nb-pricing-kicker">
+            THE NO BEIGE GIVEBACK
+          </span>
+
+          <h3>Make Good Loud</h3>
+
+          <span class="nb-package-price">
+
+            SELECTED CHARITY PROJECTS
+
+            <strong>On us.</strong>
+
+          </span>
+
+          <p>
+
+            Every so often, No Beige Websites
+            chooses one small independent charity
+            and gives its website a complete
+            custom redesign.
+
+          </p>
+
+          <ul>
+
+            <li>Selected projects only</li>
+            <li>Proper custom website design</li>
+            <li>Built around the charity's purpose</li>
+            <li>No reduced design standards</li>
+            <li>Subject to programme eligibility and availability</li>
+
+          </ul>
+
+          <a href="make-good-loud.html"
+             class="nb-package-link">
+
+            DISCOVER MAKE GOOD LOUD →
+
+          </a>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- MEMORIAL WEBSITES -->
+
+    <section class="nb-pricing-section nb-memorial-pricing"
+             id="memorial-pricing">
+
+      <div class="nb-pricing-heading">
+
+        <span class="nb-pricing-kicker">
+
+          REMEMBERING SOMEONE SPECIAL
+
+        </span>
+
+        <h2>
+
+          A LIFE REMEMBERED.
+
+          <span>A story worth keeping.</span>
+
+        </h2>
+
+        <p>
+
+          A thoughtful online space where family
+          and friends can remember someone special,
+          share their stories and preserve memories.
+
+        </p>
+
+      </div>
+
+      <div class="nb-single-package">
+
+        <article class="nb-package-card">
+
+          <span class="nb-pricing-kicker">
+
+            PERSONALISED REMEMBRANCE WEBSITES
+
+          </span>
+
+          <h3>In Loving Memory</h3>
+
+          <span class="nb-package-price">
+
+            PRICING
+
+            <strong>By quote</strong>
+
+          </span>
+
+          <p>
+
+            Every life is different.
+            Every remembrance website should be too.
+
+            Designed with care, sensitivity and respect,
+            with no pressure to purchase unnecessary extras.
+
+          </p>
+
+          <ul>
+
+            <li>Personalised memorial design</li>
+            <li>Life story and biography</li>
+            <li>Photograph galleries</li>
+            <li>Family stories and memories</li>
+            <li>Tributes and remembrance messages</li>
+            <li>Memorial event information</li>
+            <li>Charitable donation links</li>
+            <li>Private access options where agreed</li>
+            <li>Longer-term hosting arrangements</li>
+
+          </ul>
+
+          <a href="contact.html"
+             class="nb-package-link">
+
+            DISCUSS A REMEMBRANCE WEBSITE →
+
+          </a>
+
+        </article>
+
+      </div>
+
+      <p class="nb-package-note">
+
+        Hosting duration, privacy arrangements,
+        content permissions, storage and ongoing
+        costs will be agreed before work begins.
+
+      </p>
+
+    </section>
+
+    <!-- WEBSITE AUDIT PACKAGES -->
+
+    <section class="nb-pricing-section nb-audit-pricing"
+             id="audit-pricing">
+
+      <div class="nb-pricing-heading">
+
+        <span class="nb-pricing-kicker">
+
+          THE NO BEIGE BUSINESS TOOLKIT
+
+        </span>
+
+        <h2>
+
+          KNOW WHAT'S WRONG.
+
+          <span>Before paying to fix it.</span>
+
+        </h2>
+
+        <p>
+
+          You don't always need a new website.
+          Sometimes you just need to understand
+          what's holding your existing one back.
+
+        </p>
+
+      </div>
+
+      <div class="nb-package-grid">
+
+        <article class="nb-package-card">
+
+          <span class="nb-pricing-kicker">
+            AUTOMATED ◆ COMING SOON
+          </span>
+
+          <h3>Website Health Check</h3>
+
+          <span class="nb-package-price">
+
+            PRICE
+
+            <strong>FREE</strong>
+
+          </span>
+
+          <p>
+
+            An initial automated assessment
+            of your existing website.
+
+          </p>
+
+          <ul>
+
+            <li>Website performance checks</li>
+            <li>Mobile usability indicators</li>
+            <li>Basic SEO checks</li>
+            <li>Automated accessibility indicators</li>
+            <li>Public security indicators</li>
+            <li>General improvement suggestions</li>
+
+          </ul>
+
+          <a href="contact.html"
+             class="nb-package-link">
+
+            REGISTER YOUR INTEREST →
+
+          </a>
+
+        </article>
+
+        <article class="nb-package-card">
+
+          <span class="nb-pricing-kicker">
+            PROFESSIONAL REVIEW
+          </span>
+
+          <h3>Detailed Website Audit</h3>
+
+          <span class="nb-package-price">
+
+            PRICING
+
+            <strong>By quote</strong>
+
+          </span>
+
+          <p>
+
+            A more detailed personal assessment
+            of your website and what could be improved.
+
+          </p>
+
+          <ul>
+
+            <li>Agreed page-by-page review</li>
+            <li>Design and usability assessment</li>
+            <li>Navigation and content structure</li>
+            <li>SEO improvement opportunities</li>
+            <li>Prioritised recommendations</li>
+            <li>Hosting and running-cost review where agreed</li>
+            <li>Personalised improvement report</li>
+
+          </ul>
+
+          <a href="contact.html"
+             class="nb-package-link">
+
+            REQUEST A PROFESSIONAL AUDIT →
+
+          </a>
+
+        </article>
+
+        <article class="nb-package-card">
+
+          <span class="nb-pricing-kicker">
+            IMPROVEMENTS & IMPLEMENTATION
+          </span>
+
+          <h3>Let Me Fix It</h3>
+
+          <span class="nb-package-price">
+
+            PRICING
+
+            <strong>By quote</strong>
+
+          </span>
+
+          <p>
+
+            Practical improvements based on
+            what your website actually needs.
+
+          </p>
+
+          <ul>
+
+            <li>Targeted website improvements</li>
+            <li>Technical fixes</li>
+            <li>Mobile layout improvements</li>
+            <li>Content and navigation changes</li>
+            <li>Design improvements</li>
+            <li>Redesign or rebuild where appropriate</li>
+            <li>Agreed post-improvement checks</li>
+
+          </ul>
+
+          <a href="contact.html"
+             class="nb-package-link">
+
+            IMPROVE MY WEBSITE →
+
+          </a>
+
+        </article>
+
+      </div>
+
+      <p class="nb-package-note">
+
+        Website assessments identify issues and
+        improvement opportunities within their scope.
+
+        They do not constitute formal security,
+        accessibility or legal compliance certification,
+        and cannot guarantee search engine rankings.
+
+      </p>
+
+    </section>
+
+    <!-- WORKING WITH YOUR BUDGET -->
 
     <section class="custom-project-section">
 
-
       <div class="custom-project-copy">
 
-        <p>
-          NEED TO WORK TO A BUDGET?
-        </p>
+        <p>NEED TO WORK TO A BUDGET?</p>
 
         <h2>
 
           LET'S ADJUST THE
 
-          <span>
-            scope, not the standards.
-          </span>
+          <span>scope, not the standards.</span>
 
         </h2>
-
 
         <p class="custom-project-text">
 
@@ -573,7 +1657,6 @@
 
         </p>
 
-
         <p class="custom-project-text">
 
           I'll always be clear about what's included,
@@ -581,299 +1664,238 @@
           and what can be added later.
 
           <strong>
+
             Cheaper means a smaller scope —
-            not the same work quietly squeezed into a smaller price.
+            not the same work quietly squeezed
+            into a smaller price.
+
           </strong>
 
         </p>
 
       </div>
 
+      <a href="contact.html"
+         class="btn btn-pink">
 
-      <a
-        href="contact.html"
-        class="btn btn-pink"
-      >
         LET'S TALK BUDGET
-      </a>
 
+      </a>
 
     </section>
 
+    <!-- WEBSITE RESCUE -->
 
-
-
-    <!-- ======================================================
-         WEBSITE RESCUE
-         ====================================================== -->
-
-    <section class="custom-project-section">
-
+    <section class="custom-project-section nb-pricing-anchor"
+             id="rescue-pricing">
 
       <div class="custom-project-copy">
 
-        <p>
-          WEBSITE CURRENTLY A BIT TRAGIC?
-        </p>
+        <p>WEBSITE CURRENTLY A BIT TRAGIC?</p>
 
         <h2>
 
           WEBSITE RESCUE.
 
-          <span>
-            FROM £450.
-          </span>
+          <span>FROM £450.</span>
 
         </h2>
-
 
         <p class="custom-project-text">
 
           Sometimes you don't need a completely new website.
 
-          You need somebody to look at the one you've already got,
-          work out what the hell went wrong
-          and make it considerably less painful.
+          You need somebody to look at the one
+          you've already got, work out what the hell
+          went wrong and make it considerably less painful.
 
-          Rescue pricing depends on the size of the existing site,
-          what needs changing and whether we're repairing,
-          redesigning or rebuilding parts of it.
+          Rescue pricing depends on the size of the existing
+          site, what needs changing and whether we're
+          repairing, redesigning or rebuilding parts of it.
+
+        </p>
+
+        <p class="custom-project-text">
+
+          Smaller individual fixes can also be
+          quoted separately without requiring
+          a full website rescue package.
 
         </p>
 
       </div>
 
+      <a href="contact.html"
+         class="btn btn-pink">
 
-      <a
-        href="contact.html"
-        class="btn btn-pink"
-      >
         RESCUE MY WEBSITE
-      </a>
 
+      </a>
 
     </section>
 
-
-
-
-    <!-- ======================================================
-         CUSTOM PROJECT
-         ====================================================== -->
+    <!-- CUSTOM PROJECTS -->
 
     <section class="pricing-addons-section">
 
-
       <div class="pricing-section-heading">
 
-        <p>
-          DOESN'T FIT A PACKAGE?
-        </p>
+        <p>DOESN'T FIT A PACKAGE?</p>
 
         <h2>
 
           GOOD.
 
-          <span>
-            Let's quote it properly.
-          </span>
+          <span>Let's quote it properly.</span>
 
         </h2>
 
       </div>
 
-
       <p class="addon-note">
 
-        Ecommerce, memberships, large content-heavy websites,
-        unusual functionality and specialist builds
-        get a custom quote based on what they actually need.
+        Ecommerce, memberships, large content-heavy
+        websites, unusual functionality, specialist
+        builds and completely individual designs
+        get a custom quote based on what they
+        actually need.
 
       </p>
 
+      <a href="contact.html"
+         class="btn btn-pink">
 
-      <a
-        href="contact.html"
-        class="btn btn-pink"
-      >
         ASK FOR A CUSTOM QUOTE
-      </a>
 
+      </a>
 
     </section>
 
-
-
-
-    <!-- ======================================================
-         ADD-ONS & EXTRA WORK
-         ====================================================== -->
+    <!-- ADD-ONS AND EXTRA WORK -->
 
     <section class="pricing-addons-section">
 
-
       <div class="pricing-section-heading">
 
-        <p>
-          NEED MORE?
-        </p>
+        <p>NEED MORE?</p>
 
         <h2>
 
           OPTIONAL
 
-          <span>
-            extras.
-          </span>
+          <span>extras.</span>
 
         </h2>
 
       </div>
 
-
-
       <div class="addons-grid">
-
 
         <article class="addon-card">
 
           <span>+</span>
 
-          <h3>
-            EXTRA PAGE
-          </h3>
+          <h3>EXTRA PAGE</h3>
 
           <p>
             Additional standard website page.
           </p>
 
-          <strong>
-            £125
-          </strong>
+          <strong>£125</strong>
 
         </article>
-
-
 
         <article class="addon-card">
 
           <span>+</span>
 
-          <h3>
-            HOURLY WORK
-          </h3>
+          <h3>HOURLY WORK</h3>
 
           <p>
-            Changes or extra work outside the agreed project scope.
+            Changes or extra work outside the
+            agreed project scope.
           </p>
 
-          <strong>
-            £45 / HOUR
-          </strong>
+          <strong>£45 / HOUR</strong>
 
         </article>
-
-
 
         <article class="addon-card">
 
           <span>+</span>
 
-          <h3>
-            HALF DAY
-          </h3>
+          <h3>HALF DAY</h3>
 
           <p>
             A focused block of website work or updates.
           </p>
 
-          <strong>
-            £160
-          </strong>
+          <strong>£160</strong>
 
         </article>
-
-
 
         <article class="addon-card">
 
           <span>+</span>
 
-          <h3>
-            FULL DAY
-          </h3>
+          <h3>FULL DAY</h3>
 
           <p>
-            A larger block of focused design, build or website work.
+            A larger block of focused design,
+            build or website work.
           </p>
 
-          <strong>
-            £300
-          </strong>
+          <strong>£300</strong>
 
         </article>
 
-
       </div>
-
 
       <p class="addon-note">
 
+        These are standard website work rates.
+
+        Occasion-specific extras may have separate
+        package pricing.
+
         Any additional work is agreed and priced
-        <strong>
-          before
-        </strong>
+
+        <strong>before</strong>
+
         I do it.
 
         Because surprise invoices are shit.
 
       </p>
 
-
     </section>
 
+    <!-- ONGOING SUPPORT -->
 
-
-
-    <!-- ======================================================
-         ONGOING SUPPORT
-         ====================================================== -->
-
-    <section class="pricing-addons-section">
-
+    <section class="pricing-addons-section nb-pricing-anchor"
+             id="support-pricing">
 
       <div class="pricing-section-heading">
 
-        <p>
-          AFTER LAUNCH
-        </p>
+        <p>AFTER LAUNCH</p>
 
         <h2>
 
           WANT ME TO
 
-          <span>
-            stick around?
-          </span>
+          <span>stick around?</span>
 
         </h2>
 
       </div>
 
-
-
       <div class="cost-comparison">
-
 
         <article class="cost-card cost-card-me">
 
-          <small>
-            PAY AS YOU GO
-          </small>
+          <small>PAY AS YOU GO</small>
 
-          <h3>
-            £45 / HOUR
-          </h3>
+          <h3>£45 / HOUR</h3>
 
           <p>
 
@@ -886,17 +1908,11 @@
 
         </article>
 
-
-
         <article class="cost-card cost-card-them">
 
-          <small>
-            LITTLE & OFTEN
-          </small>
+          <small>LITTLE & OFTEN</small>
 
-          <h3>
-            £75 / MONTH
-          </h3>
+          <h3>£75 / MONTH</h3>
 
           <p>
 
@@ -909,23 +1925,15 @@
 
         </article>
 
-
       </div>
-
-
 
       <div class="cost-comparison">
 
-
         <article class="cost-card cost-card-them">
 
-          <small>
-            KEEP IT SORTED
-          </small>
+          <small>KEEP IT SORTED</small>
 
-          <h3>
-            £125 / MONTH
-          </h3>
+          <h3>£125 / MONTH</h3>
 
           <p>
 
@@ -938,76 +1946,64 @@
 
         </article>
 
-
       </div>
 
+      <p class="addon-note">
+
+        Monthly support is optional.
+
+        Wedding, occasion and memorial website
+        updates can be agreed separately according
+        to the chosen package.
+
+      </p>
 
     </section>
 
-
-
-
-    <!-- ======================================================
-         PAYMENT SCHEDULE
-         ====================================================== -->
+    <!-- PAYMENT SCHEDULE -->
 
     <section class="payment-section">
 
-
       <div class="payment-heading">
 
-        <p>
-          HOW PAYMENT WORKS
-        </p>
+        <p>HOW PAYMENT WORKS</p>
 
         <h2>
 
           NO NEED TO
 
-          <span>
-            GUESS.
-          </span>
+          <span>GUESS.</span>
 
         </h2>
 
       </div>
 
-
-
       <div class="payment-steps">
-
 
         <article class="payment-step">
 
-          <span>
-            01
-          </span>
+          <span>01</span>
 
-          <h3>
-            40% TO BOOK
-          </h3>
+          <h3>40% TO BOOK</h3>
 
           <p>
 
-            A 40% non-refundable booking payment
-            secures your project slot
-            and allows work to begin.
+            A 40% booking payment secures
+            your standard project slot and
+            allows agreed work to begin.
+
+            Cancellation and refund conditions
+            are explained before booking.
 
           </p>
 
         </article>
 
-
-
         <article class="payment-step">
 
-          <span>
-            02
-          </span>
+          <span>02</span>
 
-          <h3>
-            DESIGN
-          </h3>
+          <h3>DESIGN</h3>
 
           <p>
 
@@ -1018,17 +2014,11 @@
 
         </article>
 
-
-
         <article class="payment-step">
 
-          <span>
-            03
-          </span>
+          <span>03</span>
 
-          <h3>
-            30% ON APPROVAL
-          </h3>
+          <h3>30% ON APPROVAL</h3>
 
           <p>
 
@@ -1039,17 +2029,11 @@
 
         </article>
 
-
-
         <article class="payment-step">
 
-          <span>
-            04
-          </span>
+          <span>04</span>
 
-          <h3>
-            30% BEFORE LAUNCH
-          </h3>
+          <h3>30% BEFORE LAUNCH</h3>
 
           <p>
 
@@ -1061,42 +2045,52 @@
 
         </article>
 
-
       </div>
-
 
       <p class="addon-note">
 
+        Standard business website projects use the
+        40% / 30% / 30% payment structure.
+
+        Smaller personal and occasion packages may
+        have different payment arrangements,
+        confirmed before booking.
+
         Standard invoices are due within
-        <strong>
-          7 days.
-        </strong>
+
+        <strong>7 days.</strong>
 
       </p>
 
+      <p class="addon-note">
+
+        Consumer cancellation and refund rights apply
+        where relevant. Nothing in the payment arrangements
+        removes your statutory rights.
+
+        Please see the
+
+        <a href="terms.html">Terms & Conditions</a>
+
+        for further information.
+
+      </p>
 
     </section>
 
-
-
-
-    <!-- ======================================================
-         HOW TO PAY
-         ====================================================== -->
+    <!-- HOW TO PAY -->
 
     <section class="how-to-pay-section">
-
 
       <div class="how-to-pay-card">
 
         <p class="how-to-pay-kicker">
+
           HOW DO I ACTUALLY PAY YOU?
+
         </p>
 
-        <h2>
-          EASY.
-        </h2>
-
+        <h2>EASY.</h2>
 
         <p>
 
@@ -1104,262 +2098,234 @@
           when your invoice or payment request is issued.
 
           Bank transfer is accepted,
-          with other payment methods available where agreed.
+          with other payment methods available
+          where agreed.
 
         </p>
 
-
         <span class="payment-hand-note">
+
           No bank details plastered across the internet. 😂
+
         </span>
 
       </div>
 
-
     </section>
 
-
-
-
-    <!-- ======================================================
-         THIRD PARTY COSTS
-         ====================================================== -->
+    <!-- THIRD PARTY COSTS -->
 
     <section class="third-party-costs-section">
 
-
       <div class="third-party-heading">
 
-        <p>
-          IMPORTANT DISTINCTION
-        </p>
+        <p>IMPORTANT DISTINCTION</p>
 
         <h2>
 
           MY FEE
 
-          <span>
-            isn't every fee.
-          </span>
+          <span>isn't every fee.</span>
 
         </h2>
 
       </div>
 
-
-
       <div class="cost-comparison">
-
 
         <article class="cost-card cost-card-me">
 
-          <small>
-            PAID TO
-          </small>
+          <small>PAID TO</small>
 
-          <h3>
-            NO BEIGE WEBSITES
-          </h3>
+          <h3>NO BEIGE WEBSITES</h3>
 
           <p>
 
             The agreed design, build, rescue,
-            revisions and support included in your quote.
+            revisions, functionality and support
+            included in your package or quote.
 
           </p>
 
         </article>
 
-
-
         <article class="cost-card cost-card-them">
 
-          <small>
-            PAID SEPARATELY
-          </small>
+          <small>PAID SEPARATELY UNLESS INCLUDED</small>
 
-          <h3>
-            THIRD-PARTY SERVICES
-          </h3>
+          <h3>THIRD-PARTY SERVICES</h3>
 
           <p>
 
             Hosting, domains, premium apps,
             business email, booking systems,
             ecommerce platforms, paid assets,
-            transaction fees and other subscriptions.
+            additional storage, transaction fees
+            and other subscriptions.
 
           </p>
 
         </article>
 
-
       </div>
-
-
 
       <p class="third-party-note">
 
-        Wherever practical, third-party services should be set up
+        Wherever practical, third-party services
+        should be set up
+
         <strong>
-          in your own name, under your own account and paid directly by you.
+
+          in your own name, under your own account
+          and paid directly by you.
+
         </strong>
 
-        That means you stay in control of your website services
-        instead of depending on me forever just to renew your bloody domain. 😂
+        That means you stay in control of your
+        website services instead of depending on
+        me forever just to renew your bloody domain. 😂
 
       </p>
 
+      <p class="third-party-note">
+
+        Where an occasion or personal package includes
+        managed hosting, the hosting period, renewal
+        arrangements, storage limits and any ongoing
+        costs will be explained before you commit.
+
+      </p>
 
     </section>
 
-
-
-
-    <!-- ======================================================
-         PROJECT DELAYS
-         ====================================================== -->
+    <!-- PROJECT DELAYS -->
 
     <section class="pricing-addons-section">
 
-
       <div class="pricing-section-heading">
 
-        <p>
-          PLEASE DON'T DISAPPEAR 😂
-        </p>
+        <p>PLEASE DON'T DISAPPEAR 😂</p>
 
         <h2>
 
           PROJECT
 
-          <span>
-            reactivation.
-          </span>
+          <span>reactivation.</span>
 
         </h2>
 
       </div>
 
-
       <p class="addon-note">
 
-        If a project is delayed for more than 30 days
-        because content, feedback or approvals haven't been supplied,
-        it may be paused and moved out of the active schedule.
+        If a standard website project is delayed
+        for more than 30 days because content,
+        feedback or approvals haven't been supplied,
+        it may be paused and moved out of the
+        active schedule.
 
-        Restarting a paused project may carry a
-        <strong>
-          £100 reactivation fee
-        </strong>
-        because I have to fit the project back into the workload.
+        Restarting a paused standard project may carry a
+
+        <strong>£100 reactivation fee</strong>
+
+        where agreed in the applicable project terms.
 
       </p>
 
+      <p class="addon-note">
+
+        Wedding and occasion projects may have
+        separate scheduling arrangements because
+        they are often working towards a fixed date.
+
+        Any applicable charges will be explained
+        before booking and remain subject to
+        applicable consumer rights.
+
+      </p>
 
     </section>
 
-
-
-
-    <!-- ======================================================
-         FAQ
-         ====================================================== -->
+    <!-- FAQ -->
 
     <section class="pricing-faq-section">
 
-
       <div class="pricing-section-heading">
 
-        <p>
-          BEFORE YOU ASK
-        </p>
+        <p>BEFORE YOU ASK</p>
 
         <h2>
 
           THE OBVIOUS
 
-          <span>
-            questions.
-          </span>
+          <span>questions.</span>
 
         </h2>
 
       </div>
 
-
-
       <div class="pricing-faq-grid">
-
 
         <article class="pricing-faq">
 
-          <h3>
-            IS HOSTING INCLUDED?
-          </h3>
+          <h3>IS HOSTING INCLUDED?</h3>
 
           <p>
 
-            No, unless your quote specifically says otherwise.
+            Standard business website prices do not
+            include hosting unless your quote
+            specifically says otherwise.
 
-            Hosting, domains and other ongoing third-party
-            services are normally paid separately by you.
+            Occasion packages may include a defined
+            hosting period, confirmed before booking.
 
           </p>
 
         </article>
 
-
-
         <article class="pricing-faq">
 
-          <h3>
-            CAN THE PRICE CHANGE?
-          </h3>
+          <h3>CAN THE PRICE CHANGE?</h3>
 
           <p>
 
             Your agreed project scope has an agreed price.
 
             If you later request additional pages,
-            functionality or work,
-            I'll tell you the cost before doing it.
+            functionality or work, I'll tell you
+            the cost before doing it.
 
           </p>
 
         </article>
 
-
-
         <article class="pricing-faq">
 
-          <h3>
-            DO I HAVE TO PAY EVERYTHING UP FRONT?
-          </h3>
+          <h3>DO I HAVE TO PAY EVERYTHING UP FRONT?</h3>
 
           <p>
 
-            Nope.
+            Standard business website projects use
+            a 40% / 30% / 30% payment structure.
 
-            Standard website projects use a
-            40% / 30% / 30% payment structure.
+            Smaller packages may have different
+            arrangements, explained before booking.
 
           </p>
 
         </article>
 
-
-
         <article class="pricing-faq">
 
-          <h3>
-            HOW MANY REVISIONS ARE INCLUDED?
-          </h3>
+          <h3>HOW MANY REVISIONS ARE INCLUDED?</h3>
 
           <p>
 
-            Standard custom website projects include
-            two rounds of design revisions.
+            Standard custom business website projects
+            include two rounds of design revisions.
+
+            Personal and occasion packages have
+            their own agreed revision allowances.
 
             Changes outside the agreed scope
             are charged separately.
@@ -1368,36 +2334,30 @@
 
         </article>
 
-
-
         <article class="pricing-faq">
 
-          <h3>
-            WHAT IF I NEED SOMETHING WEIRD?
-          </h3>
+          <h3>WHAT IF I NEED SOMETHING WEIRD?</h3>
 
           <p>
 
             Excellent.
 
             Tell me what it is and I'll work out
-            whether I can build it and what it will cost.
+            whether I can build it and what
+            it will cost.
 
           </p>
 
         </article>
 
-
-
         <article class="pricing-faq">
 
-          <h3>
-            ARE THE PRICES FIXED?
-          </h3>
+          <h3>ARE THE PRICES FIXED?</h3>
 
           <p>
 
-            The prices shown are starting points.
+            Prices marked as starting prices
+            are starting points.
 
             Your quote confirms the actual price
             based on the size, complexity
@@ -1407,199 +2367,276 @@
 
         </article>
 
+        <article class="pricing-faq">
+
+          <h3>WHY ARE OCCASION WEBSITES PRICED DIFFERENTLY?</h3>
+
+          <p>
+
+            Wedding and occasion websites use
+            specialist design collections and
+            reusable functionality.
+
+            This reduces development time without
+            reducing the care taken over your
+            finished website.
+
+            Commercial websites generally require
+            a different level of planning,
+            structure and functionality.
+
+          </p>
+
+        </article>
+
+        <article class="pricing-faq">
+
+          <h3>CAN MY WEDDING WEBSITE BE PRIVATE?</h3>
+
+          <p>
+
+            Private guest access is a planned
+            option for suitable wedding packages.
+
+            Privacy requirements and access
+            arrangements will be agreed before
+            any guest information is collected.
+
+          </p>
+
+        </article>
+
+        <article class="pricing-faq">
+
+          <h3>WHAT HAPPENS AFTER MY EVENT?</h3>
+
+          <p>
+
+            Your package will confirm how long
+            the website remains available.
+
+            Where appropriate, you can discuss
+            extended hosting, a memories website
+            or an agreed content handover.
+
+          </p>
+
+        </article>
+
+        <article class="pricing-faq">
+
+          <h3>DO I HAVE TO PAY FOR MONTHLY SUPPORT?</h3>
+
+          <p>
+
+            No.
+
+            Ongoing website support is optional
+            unless a particular managed service
+            has been agreed as part of your package.
+
+            Hosting and third-party renewals
+            are separate considerations.
+
+          </p>
+
+        </article>
+
+        <article class="pricing-faq">
+
+          <h3>CAN YOU FIX A WEBSITE YOU DIDN'T BUILD?</h3>
+
+          <p>
+
+            Absolutely, provided the existing
+            platform and access arrangements
+            allow the required changes.
+
+            I'll assess what is possible before
+            agreeing the work.
+
+          </p>
+
+        </article>
+
+        <article class="pricing-faq">
+
+          <h3>CAN I CANCEL MY PROJECT?</h3>
+
+          <p>
+
+            Cancellation arrangements depend
+            on your project agreement and
+            the work already undertaken.
+
+            Applicable consumer cancellation
+            and refund rights are respected.
+
+            Full arrangements are provided
+            before booking.
+
+          </p>
+
+        </article>
 
       </div>
 
-
     </section>
 
-
-
-
-    <!-- ======================================================
-         CTA
-         ====================================================== -->
+    <!-- FINAL CTA -->
 
     <section class="pricing-bottom-cta">
 
-
-      <p>
-        GOT A PROJECT?
-      </p>
-
+      <p>GOT A PROJECT?</p>
 
       <h2>
 
         LET'S WORK OUT
 
-        <span>
-          WHAT IT ACTUALLY NEEDS.
-        </span>
+        <span>WHAT IT ACTUALLY NEEDS.</span>
 
       </h2>
 
+      <a href="contact.html"
+         class="btn btn-pink">
 
-      <a
-        href="contact.html"
-        class="btn btn-pink"
-      >
         GET A QUOTE
-      </a>
 
+      </a>
 
     </section>
 
-
   </main>
 
-
-
-
-  <!-- ======================================================
-       FOOTER
-       ====================================================== -->
+  <!-- FOOTER -->
 
   <footer class="site-footer site-footer-expanded">
-
 
     <div class="footer-brand">
 
       <strong>
+
         NO BEIGE WEBSITES
+
       </strong>
 
       <span>
-        BESPOKE WEBSITES WITH PERSONALITY
+
+        FOR BUSINESS. FOR LIFE. WITH PERSONALITY.
+
       </span>
 
       <span>
-        © 2026 No Beige Websites
+
+        © <span id="footer-year">2026</span> No Beige Websites
+
       </span>
 
     </div>
 
+    <nav class="footer-nav"
+         aria-label="Footer navigation">
 
-    <nav
-      class="footer-nav"
-      aria-label="Footer navigation"
-    >
+      <a href="#business-pricing">BUSINESS WEBSITES</a>
 
-      <a href="services.html">
-        WHAT I DO
-      </a>
+      <a href="#wedding-pricing">WEDDING WEBSITES</a>
 
-      <a href="work.html">
-        THE WORK
-      </a>
+      <a href="#occasion-pricing">SPECIAL OCCASIONS</a>
 
-      <a href="pricing.html">
-        PRICING
-      </a>
+      <a href="#personal-pricing">PERSONAL WEBSITES</a>
 
-      <a href="about.html">
-        ABOUT
-      </a>
+      <a href="#community-pricing">CHARITIES & COMMUNITIES</a>
 
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
-      </a>
+      <a href="#memorial-pricing">MEMORIAL WEBSITES</a>
 
-      <a href="contact.html">
-        CONTACT
-      </a>
+      <a href="#audit-pricing">WEBSITE AUDITS</a>
+
+      <a href="services.html">WHAT I DO</a>
+
+      <a href="work.html">THE WORK</a>
+
+      <a href="about.html">ABOUT</a>
+
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
+
+      <a href="contact.html">CONTACT</a>
 
     </nav>
 
+    <nav class="footer-legal"
+         aria-label="Legal navigation">
 
-    <nav
-      class="footer-legal"
-      aria-label="Legal navigation"
-    >
+      <a href="terms.html">TERMS & CONDITIONS</a>
 
-      <a href="terms.html">
-        TERMS & CONDITIONS
-      </a>
+      <a href="privacy.html">PRIVACY</a>
 
-      <a href="privacy.html">
-        PRIVACY
-      </a>
+      <a href="cookies.html">COOKIES</a>
 
-      <a href="cookies.html">
-        COOKIES
-      </a>
-
-      <a href="disclaimer.html">
-        DISCLAIMER
-      </a>
+      <a href="disclaimer.html">DISCLAIMER</a>
 
     </nav>
-
 
   </footer>
 
+  <!-- COOKIE CONSENT -->
 
-
-
-  <!-- ======================================================
-       COOKIE CONSENT
-       ====================================================== -->
-
-  <div
-    class="cookie-banner"
-    id="cookie-banner"
-    role="dialog"
-    aria-label="Cookie preferences"
-    aria-live="polite"
-    hidden
-  >
+  <div class="cookie-banner"
+       id="cookie-banner"
+       role="dialog"
+       aria-label="Cookie preferences"
+       aria-live="polite"
+       hidden>
 
     <div class="cookie-banner-copy">
 
       <strong>
+
         COOKIES. THE USEFUL KIND, NOT THE CHOCOLATE KIND. 🍪
+
       </strong>
 
       <p>
-        I use analytics to see how people use No Beige Websites —
-        things like which pages get visited and how people found the site.
-        It helps me work out what's working and what's being completely ignored.
+
+        I use analytics to see how people use
+        No Beige Websites — things like which pages
+        get visited and how people found the site.
+
+        It helps me work out what's working
+        and what's being completely ignored.
+
       </p>
 
       <a href="cookies.html">
+
         READ THE COOKIE POLICY
+
       </a>
 
     </div>
 
-
     <div class="cookie-banner-actions">
 
-      <button
-        type="button"
-        id="cookie-accept"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-accept"
+              class="cookie-btn">
+
         ACCEPT ANALYTICS
+
       </button>
 
-      <button
-        type="button"
-        id="cookie-reject"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-reject"
+              class="cookie-btn">
+
         NO THANKS
+
       </button>
 
     </div>
 
   </div>
 
-
-
-
-  <!-- ======================================================
-       MOBILE MENU
-       ====================================================== -->
+  <!-- MOBILE MENU -->
 
   <script>
 
@@ -1609,30 +2646,76 @@
     const mobileMenu =
       document.querySelector('.mobile-menu');
 
-
     if (menuButton && mobileMenu) {
 
-      menuButton.addEventListener('click', () => {
+      function setMenuState(isOpen) {
 
-        const isOpen =
-          mobileMenu.classList.toggle('is-open');
+        mobileMenu.classList.toggle('is-open', isOpen);
 
-        menuButton.classList.toggle(
-          'is-open',
-          isOpen
-        );
+        menuButton.classList.toggle('is-open', isOpen);
 
         menuButton.setAttribute(
           'aria-expanded',
-          isOpen ? 'true' : 'false'
+          String(isOpen)
         );
+
+        menuButton.setAttribute(
+          'aria-label',
+          isOpen
+            ? 'Close navigation menu'
+            : 'Open navigation menu'
+        );
+
+      }
+
+      menuButton.addEventListener('click', () => {
+
+        setMenuState(
+          !mobileMenu.classList.contains('is-open')
+        );
+
+      });
+
+      mobileMenu.querySelectorAll('a').forEach(link => {
+
+        link.addEventListener('click', () => {
+
+          setMenuState(false);
+
+        });
+
+      });
+
+      document.addEventListener('keydown', event => {
+
+        if (
+          event.key === 'Escape' &&
+          mobileMenu.classList.contains('is-open')
+        ) {
+
+          setMenuState(false);
+
+          menuButton.focus();
+
+        }
 
       });
 
     }
 
-  </script>
+    // AUTOMATIC FOOTER YEAR
 
+    const footerYear =
+      document.getElementById('footer-year');
+
+    if (footerYear) {
+
+      footerYear.textContent =
+        new Date().getFullYear();
+
+    }
+
+  </script>
 
 </body>
 
