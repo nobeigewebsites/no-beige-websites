@@ -5,45 +5,206 @@
 
   <meta charset="UTF-8">
 
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-  <meta
-    name="description"
-    content="Who No Beige Websites works with, how projects are approached and the person behind the websites."
-  >
+  <meta name="description"
+        content="Meet the person behind No Beige Websites. Personalised websites for businesses, weddings, special occasions, creative projects, charities, communities and remembrance.">
 
-  <title>
-    Who I Help | No Beige Websites
-  </title>
-
+  <title>About & Who I Help | No Beige Websites</title>
 
   <!-- GOOGLE FONTS -->
 
-  <link
-    rel="preconnect"
-    href="https://fonts.googleapis.com"
-  >
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
 
-  <link
-    rel="preconnect"
-    href="https://fonts.gstatic.com"
-    crossorigin
-  >
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
+        rel="stylesheet">
 
+  <link rel="stylesheet" href="style.css?v=11">
 
-  <link
-    rel="stylesheet"
-    href="style.css?v=11"
-  >
+  <!-- ADDITIONAL ABOUT STYLING -->
 
+  <style>
+
+    .nb-expanded-who-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .nb-expanded-who-grid .who-help-card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .nb-about-card-link {
+      display: inline-block;
+      align-self: flex-start;
+      margin-top: auto;
+      padding-top: 18px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12px;
+      font-weight: 900;
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .nb-about-card-link:hover {
+      text-decoration-thickness: 3px;
+    }
+
+    .nb-about-card-link:focus-visible {
+      outline: 3px solid currentColor;
+      outline-offset: 5px;
+    }
+
+    .nb-about-philosophy {
+      padding: clamp(60px, 8vw, 110px) 6%;
+      background: #fff0c8;
+      color: #242124;
+    }
+
+    .nb-about-philosophy-inner {
+      max-width: 1250px;
+      margin: 0 auto;
+    }
+
+    .nb-about-philosophy-heading {
+      max-width: 850px;
+      margin: 0 auto 45px;
+      text-align: center;
+    }
+
+    .nb-about-philosophy-heading > p {
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      margin-bottom: 18px;
+    }
+
+    .nb-about-philosophy-heading h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(34px, 5vw, 65px);
+      line-height: 1.1;
+      margin: 0;
+    }
+
+    .nb-about-philosophy-heading h2 span {
+      display: block;
+      font-family: 'Caveat', cursive;
+      color: #9e2353;
+      font-size: 1.15em;
+    }
+
+    .nb-about-values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .nb-about-value {
+      background: #fffaf4;
+      border: 2px solid #242124;
+      box-shadow: 5px 5px 0 #242124;
+      padding: 28px;
+    }
+
+    .nb-about-value > span {
+      display: block;
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+    }
+
+    .nb-about-value h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 26px;
+      line-height: 1.2;
+      margin: 0 0 15px;
+    }
+
+    .nb-about-value p {
+      font-size: 15px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .nb-about-giveback {
+      padding: clamp(60px, 8vw, 100px) 6%;
+      background: #dcefe5;
+      color: #242124;
+    }
+
+    .nb-about-giveback-inner {
+      max-width: 850px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .nb-about-giveback-kicker {
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      margin-bottom: 18px;
+    }
+
+    .nb-about-giveback h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(35px, 5vw, 65px);
+      line-height: 1.1;
+      margin: 0 0 25px;
+    }
+
+    .nb-about-giveback h2 span {
+      display: block;
+      font-family: 'Caveat', cursive;
+      color: #9e2353;
+      font-size: 1.15em;
+    }
+
+    .nb-about-giveback-copy {
+      font-size: 16px;
+      line-height: 1.8;
+      margin-bottom: 30px;
+    }
+
+    #website-types {
+      scroll-margin-top: 120px;
+    }
+
+    @media (max-width: 1050px) {
+
+      .nb-expanded-who-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .nb-about-values-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+    }
+
+    @media (max-width: 600px) {
+
+      .nb-expanded-who-grid,
+      .nb-about-values-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nb-about-value {
+        padding: 24px;
+      }
+
+    }
+
+  </style>
 
   <!-- COOKIE CONSENT + GOOGLE ANALYTICS -->
 
@@ -51,594 +212,792 @@
 
 </head>
 
-
-
 <body>
 
-
-  <!-- ======================================================
-       HEADER
-       ====================================================== -->
+  <!-- HEADER -->
 
   <header class="site-header">
 
+    <a href="index.html"
+       class="header-logo"
+       aria-label="No Beige Websites home">
 
-    <a
-      href="index.html"
-      class="header-logo"
-      aria-label="No Beige Websites home"
-    >
-
-      <img
-        src="images/logono.png"
-        alt="No Beige Websites"
-      >
+      <img src="images/logono.png"
+           alt="No Beige Websites">
 
     </a>
 
-
-
     <!-- DESKTOP NAVIGATION -->
 
-    <nav class="main-nav">
+    <nav class="main-nav"
+         aria-label="Main navigation">
 
-      <a href="index.html">
-        HOME
-      </a>
+      <a href="index.html">HOME</a>
 
-      <a href="services.html">
-        WHAT I DO
-      </a>
+      <a href="services.html">WHAT I DO</a>
 
-      <a href="work.html">
-        THE WORK
-      </a>
+      <a href="index.html#website-types">WHO IT'S FOR</a>
 
-      <a href="pricing.html">
-        PRICING
-      </a>
+      <a href="work.html">THE WORK</a>
 
-      <a
-        href="about.html"
-        class="active"
-      >
-        WHO THE HELL AM I?
-      </a>
+      <a href="pricing.html">PRICING</a>
 
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
-      </a>
+      <a href="about.html"
+         class="active"
+         aria-current="page">ABOUT</a>
 
-      <a href="contact.html">
-        CONTACT
-      </a>
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
+
+      <a href="contact.html">CONTACT</a>
 
     </nav>
 
-
-
     <!-- MOBILE MENU BUTTON -->
 
-    <button
-      class="mobile-menu-toggle"
-      type="button"
-      aria-label="Open navigation menu"
-      aria-expanded="false"
-      aria-controls="mobile-menu"
-    >
+    <button class="mobile-menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu">
+
       <span></span>
       <span></span>
       <span></span>
+
     </button>
-
-
 
     <!-- MOBILE NAVIGATION -->
 
-    <nav
-      class="mobile-menu"
-      id="mobile-menu"
-      aria-label="Mobile navigation"
-    >
+    <nav class="mobile-menu"
+         id="mobile-menu"
+         aria-label="Mobile navigation">
 
       <a href="index.html">HOME</a>
       <a href="services.html">WHAT I DO</a>
+      <a href="#website-types">WHO IT'S FOR</a>
+      <a href="pricing.html#wedding-pricing">WEDDING WEBSITES</a>
+      <a href="pricing.html#occasion-pricing">SPECIAL OCCASIONS</a>
+      <a href="pricing.html#personal-pricing">PERSONAL WEBSITES</a>
+      <a href="pricing.html#community-pricing">CHARITIES & COMMUNITIES</a>
+      <a href="pricing.html#memorial-pricing">MEMORIAL WEBSITES</a>
+      <a href="pricing.html#audit-pricing">WEBSITE AUDITS</a>
       <a href="work.html">THE WORK</a>
       <a href="pricing.html">PRICING</a>
-      <a href="about.html">WHO THE HELL AM I?</a>
+
+      <a href="about.html"
+         class="active"
+         aria-current="page">WHO THE HELL AM I?</a>
+
       <a href="make-good-loud.html">MAKE GOOD LOUD</a>
       <a href="contact.html">CONTACT</a>
 
     </nav>
 
+    <a href="contact.html"
+       class="header-cta">
 
-
-    <a
-      href="contact.html"
-      class="header-cta"
-    >
       LET'S TALK
       <span>→</span>
-    </a>
 
+    </a>
 
   </header>
 
-
-
-
   <main>
 
-
-    <!-- ======================================================
-         ABOUT HERO
-         ====================================================== -->
+    <!-- ABOUT HERO -->
 
     <section class="about-page-hero">
 
-
       <div class="about-hero-copy">
-
 
         <p class="about-eyebrow">
 
-          SMALL BUSINESS
+          REAL PEOPLE
 
           <span>◆</span>
 
-          PERSONAL BRANDS
+          REAL STORIES
 
           <span>◆</span>
 
-          PEOPLE WITH SOMETHING TO SAY
+          REAL PERSONALITY
 
         </p>
-
-
 
         <h1>
 
           WHO DO
 
-          <span>
-            I HELP?
-          </span>
+          <span>I HELP?</span>
 
         </h1>
 
-
-
         <p class="about-intro">
 
-          Businesses that want a website that actually feels like them.
+          People who want a website that actually
+          feels like them.
 
           That's basically it.
 
+          You might be starting a business,
+          planning a wedding, sharing your creativity,
+          bringing a community together
+          or preserving something important.
+
           You don't need a giant company.
           You don't need a perfectly polished brand.
-          And you definitely don't need to know what CSS means.
+          You don't even need a business.
+
+          And you definitely don't need
+          to know what CSS means.
 
         </p>
-
-
 
         <p class="about-hand-note">
-          That's my problem. Not yours. 😂
-        </p>
 
+          That's my problem. Not yours. 😂
+
+        </p>
 
       </div>
 
-
-
       <div class="about-hero-art">
-
 
         <div class="about-note-card">
 
-          <span>
-            GOOD FIT:
-          </span>
+          <span>GOOD FIT:</span>
 
           <strong>
-            YOU CARE WHAT YOUR BUSINESS FEELS LIKE.
+
+            YOU WANT SOMETHING THAT FEELS LIKE YOU.
+
           </strong>
 
           <em>
+
             That's enough.
+
           </em>
 
         </div>
 
-
       </div>
-
 
     </section>
 
+    <!-- WHO I HELP -->
 
-
-
-    <!-- ======================================================
-         WHO I HELP
-         ====================================================== -->
-
-    <section class="who-help-section">
-
+    <section class="who-help-section"
+             id="website-types">
 
       <div class="about-section-heading">
 
-
-        <p>
-          MY KIND OF PEOPLE
-        </p>
-
+        <p>MY KIND OF PEOPLE</p>
 
         <h2>
 
           YOU DON'T HAVE TO
 
-          <span>
-            FIT A NICHE.
-          </span>
+          <span>FIT A NICHE.</span>
 
         </h2>
 
-
       </div>
 
-
-
-      <div class="who-help-grid">
-
+      <div class="who-help-grid nb-expanded-who-grid">
 
         <article class="who-help-card">
 
-          <span>
-            01
-          </span>
+          <span>01</span>
 
-          <h3>
-            SMALL BUSINESSES
-          </h3>
+          <h3>SMALL BUSINESSES & STARTUPS</h3>
 
           <p>
 
-            Businesses that need a proper online presence
-            without pretending they're a multinational corporation.
+            Businesses taking their first steps
+            or established businesses that need
+            a proper online presence without
+            pretending they're a multinational corporation.
 
           </p>
 
+          <a href="pricing.html#business-pricing"
+             class="nb-about-card-link">
+
+            BUSINESS WEBSITE PACKAGES →
+
+          </a>
+
         </article>
-
-
 
         <article class="who-help-card">
 
-          <span>
-            02
-          </span>
+          <span>02</span>
 
-          <h3>
-            PERSONAL BRANDS
-          </h3>
+          <h3>PERSONAL BRANDS & CREATIVES</h3>
 
           <p>
 
-            Coaches, creatives, consultants and anyone
-            whose personality is part of what they're selling.
+            Coaches, authors, artists, photographers,
+            consultants, musicians, freelancers
+            and anyone whose personality
+            is part of what they do.
 
           </p>
 
+          <a href="pricing.html#personal-pricing"
+             class="nb-about-card-link">
+
+            PERSONAL WEBSITE OPTIONS →
+
+          </a>
+
         </article>
-
-
 
         <article class="who-help-card">
 
-          <span>
-            03
-          </span>
+          <span>03</span>
 
-          <h3>
-            COMMUNITY PROJECTS
-          </h3>
+          <h3>COUPLES GETTING MARRIED</h3>
 
           <p>
 
-            Groups, organisations and communities
-            that need useful information without looking institutional.
+            Couples who want a beautiful wedding website
+            that reflects their story, their style
+            and their big day without adding another
+            ridiculous expense to the wedding budget.
 
           </p>
 
+          <a href="pricing.html#wedding-pricing"
+             class="nb-about-card-link">
+
+            EXPLORE WEDDING WEBSITES →
+
+          </a>
+
         </article>
-
-
 
         <article class="who-help-card">
 
-          <span>
-            04
-          </span>
+          <span>04</span>
 
-          <h3>
-            WEBSITE RESCUES
-          </h3>
+          <h3>PEOPLE CELEBRATING LIFE</h3>
 
           <p>
 
-            Good businesses currently being represented
-            by websites that look like they gave up years ago.
+            Birthdays, anniversaries, baby showers,
+            christenings, engagements, reunions
+            and all those moments that deserve
+            something more memorable than a group chat.
 
           </p>
 
+          <a href="pricing.html#occasion-pricing"
+             class="nb-about-card-link">
+
+            SPECIAL OCCASION WEBSITES →
+
+          </a>
+
         </article>
 
+        <article class="who-help-card">
+
+          <span>05</span>
+
+          <h3>CHARITIES & COMMUNITIES</h3>
+
+          <p>
+
+            Charities, CICs, clubs, societies,
+            voluntary organisations and communities
+            that need useful, welcoming websites
+            without looking painfully institutional.
+
+          </p>
+
+          <a href="pricing.html#community-pricing"
+             class="nb-about-card-link">
+
+            COMMUNITY WEBSITE OPTIONS →
+
+          </a>
+
+        </article>
+
+        <article class="who-help-card">
+
+          <span>06</span>
+
+          <h3>PEOPLE WITH A STORY TO SHARE</h3>
+
+          <p>
+
+            Personal projects, hobbies, portfolios,
+            blogs, family histories and people
+            who simply want their own little
+            corner of the internet.
+
+          </p>
+
+          <a href="pricing.html#personal-pricing"
+             class="nb-about-card-link">
+
+            MAKE SOMETHING PERSONAL →
+
+          </a>
+
+        </article>
+
+        <article class="who-help-card">
+
+          <span>07</span>
+
+          <h3>FAMILIES PRESERVING MEMORIES</h3>
+
+          <p>
+
+            Families and friends who want
+            a thoughtful online space to remember
+            someone special, celebrate their life
+            and preserve the stories that matter.
+
+          </p>
+
+          <a href="pricing.html#memorial-pricing"
+             class="nb-about-card-link">
+
+            REMEMBRANCE WEBSITES →
+
+          </a>
+
+        </article>
+
+        <article class="who-help-card">
+
+          <span>08</span>
+
+          <h3>WEBSITES NEEDING SOME LOVE</h3>
+
+          <p>
+
+            People and businesses with existing
+            websites that are outdated, confusing,
+            expensive to maintain or simply
+            not doing what they need them to do.
+
+          </p>
+
+          <a href="pricing.html#audit-pricing"
+             class="nb-about-card-link">
+
+            AUDITS & IMPROVEMENTS →
+
+          </a>
+
+        </article>
 
       </div>
-
 
     </section>
 
+    <!-- THE NO BEIGE PHILOSOPHY -->
 
+    <section class="nb-about-philosophy">
 
+      <div class="nb-about-philosophy-inner">
 
-    <!-- ======================================================
-         THE FIT
-         ====================================================== -->
+        <div class="nb-about-philosophy-heading">
+
+          <p>WHY NO BEIGE EXISTS</p>
+
+          <h2>
+
+            THE INTERNET IS FOR EVERYONE.
+
+            <span>Not just people with big budgets.</span>
+
+          </h2>
+
+        </div>
+
+        <div class="nb-about-values-grid">
+
+          <article class="nb-about-value">
+
+            <span>01 ◆ PERSONALITY</span>
+
+            <h3>Different isn't difficult.</h3>
+
+            <p>
+
+              Not everyone wants the same colours,
+              the same layouts or the same polished
+              corporate language.
+
+              Your website should reflect your purpose,
+              personality and audience.
+
+              Sometimes that's bold and colourful.
+              Sometimes it's quiet and elegant.
+
+              The point is that it feels right for you.
+
+            </p>
+
+          </article>
+
+          <article class="nb-about-value">
+
+            <span>02 ◆ AFFORDABILITY</span>
+
+            <h3>Price should make sense.</h3>
+
+            <p>
+
+              A wedding website shouldn't automatically
+              cost more just because it contains
+              the word wedding.
+
+              A small startup shouldn't be pushed
+              into a website it doesn't need.
+
+              I price projects around the actual work,
+              functionality and requirements involved.
+
+            </p>
+
+          </article>
+
+          <article class="nb-about-value">
+
+            <span>03 ◆ TRANSPARENCY</span>
+
+            <h3>No financial surprises.</h3>
+
+            <p>
+
+              You should know what you're paying for,
+              what's included, what costs extra
+              and what happens after your website launches.
+
+              No mystery subscriptions.
+              No unnecessary extras.
+              No pretending something complicated
+              is more expensive than it needs to be.
+
+            </p>
+
+          </article>
+
+          <article class="nb-about-value">
+
+            <span>04 ◆ OWNERSHIP</span>
+
+            <h3>Your website. Your control.</h3>
+
+            <p>
+
+              Where practical, business domains,
+              hosting and third-party services
+              should be held in your own accounts.
+
+              Managed personal and occasion packages
+              have clearly agreed hosting arrangements.
+
+              You should always understand what you own,
+              what you have access to and what happens next.
+
+            </p>
+
+          </article>
+
+          <article class="nb-about-value">
+
+            <span>05 ◆ FUNCTIONALITY</span>
+
+            <h3>Pretty isn't enough.</h3>
+
+            <p>
+
+              A beautiful website that nobody
+              can navigate is not a successful website.
+
+              Information should be easy to find.
+              Buttons should work.
+              Mobile visitors shouldn't need
+              microscopic fingers and a magnifying glass.
+
+              Design needs a purpose.
+
+            </p>
+
+          </article>
+
+          <article class="nb-about-value">
+
+            <span>06 ◆ HONESTY</span>
+
+            <h3>Not everything needs replacing.</h3>
+
+            <p>
+
+              Sometimes your existing website
+              just needs a few improvements.
+
+              Sometimes your hosting costs
+              are unnecessarily high.
+
+              Sometimes a rebuild really is
+              the better option.
+
+              I'll recommend what I think makes sense,
+              not automatically the most expensive solution.
+
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- THE FIT -->
 
     <section class="fit-section">
 
-
       <div class="fit-copy">
 
-
         <p class="fit-kicker">
-          THE IMPORTANT BIT
-        </p>
 
+          THE IMPORTANT BIT
+
+        </p>
 
         <h2>
 
           YOU'RE PROBABLY
 
-          <span>
-            MY KIND OF CLIENT
-          </span>
+          <span>MY KIND OF CLIENT</span>
 
           IF...
 
         </h2>
 
-
         <div class="fit-list">
 
-
           <p>
-            ◆ You want something that looks like your business,
-            not somebody else's.
+
+            ◆ You want something that reflects you,
+            your business, your story or your occasion.
+
           </p>
 
-
           <p>
+
             ◆ You're happy to have an actual conversation
-            about what the website needs.
+            about what your website needs.
+
           </p>
 
-
           <p>
-            ◆ You'd rather be clear and useful
-            than painfully corporate.
+
+            ◆ You'd rather have something useful
+            and authentic than something generic.
+
           </p>
 
-
           <p>
-            ◆ You want somebody to tell you when an idea
-            doesn't make sense instead of nodding politely.
+
+            ◆ You want somebody to tell you
+            when an idea doesn't make sense
+            instead of nodding politely.
+
           </p>
 
-
           <p>
+
             ◆ You appreciate personality,
             but still want the bloody thing to work.
+
           </p>
 
+          <p>
+
+            ◆ You want clear costs and an honest
+            explanation of what you're getting.
+
+          </p>
 
         </div>
 
-
       </div>
-
-
 
       <div class="fit-sticker">
 
-        <strong>
-          PERSONALITY
-        </strong>
+        <strong>PERSONALITY</strong>
 
-        <span>
-          ≠
-        </span>
+        <span>≠</span>
 
-        <em>
-          chaos without purpose.
-        </em>
+        <em>chaos without purpose.</em>
 
       </div>
 
-
     </section>
 
-
-
-
-    <!-- ======================================================
-         NOT THE RIGHT FIT
-         ====================================================== -->
+    <!-- NOT THE RIGHT FIT -->
 
     <section class="not-fit-section">
 
-
       <div class="about-section-heading">
 
-
-        <p>
-          ALSO IMPORTANT
-        </p>
-
+        <p>ALSO IMPORTANT</p>
 
         <h2>
 
           I MIGHT NOT BE
 
-          <span>
-            FOR YOU.
-          </span>
+          <span>FOR YOU.</span>
 
         </h2>
 
-
       </div>
-
-
 
       <div class="not-fit-grid">
 
-
         <article>
 
-          <span>
-            ✕
-          </span>
+          <span>✕</span>
 
           <h3>
+
             YOU WANT A COPY OF SOMEONE ELSE'S SITE
+
           </h3>
 
           <p>
 
             Inspiration is normal.
-            Cloning somebody else's business is not the assignment.
+
+            Cloning somebody else's website
+            is not the assignment.
 
           </p>
 
         </article>
 
-
-
         <article>
 
-          <span>
-            ✕
-          </span>
+          <span>✕</span>
 
           <h3>
+
             YOU WANT EVERYTHING YESTERDAY
+
           </h3>
 
           <p>
 
             Good work takes actual time.
-            I'm fast when I can be, but I don't manufacture websites via panic.
+
+            I'm fast when I can be,
+            but I don't manufacture websites via panic.
+
+            Fixed event dates and urgent requirements
+            can be discussed before booking.
 
           </p>
 
         </article>
 
-
-
         <article>
 
-          <span>
-            ✕
-          </span>
+          <span>✕</span>
 
           <h3>
+
             YOU DON'T WANT TO BE INVOLVED AT ALL
+
           </h3>
 
           <p>
 
             I can do the website work.
-            I cannot psychically download your business from your forehead.
+
+            I cannot psychically download
+            your business, wedding or entire life story
+            from your forehead.
 
           </p>
 
         </article>
 
-
-
         <article>
 
-          <span>
-            ✕
-          </span>
+          <span>✕</span>
 
           <h3>
-            YOU WANT BEIGE BECAUSE EVERYONE ELSE HAS BEIGE
+
+            YOU WANT GENERIC BECAUSE EVERYONE ELSE HAS GENERIC
+
           </h3>
 
           <p>
 
-            I mean... the business name really did try to warn you.
+            Simple is lovely.
+            Elegant is lovely.
+            Neutral colours are absolutely fine.
+
+            Boring for the sake of fitting in?
+
+            I mean... the business name
+            really did try to warn you.
 
           </p>
 
         </article>
 
-
       </div>
-
 
     </section>
 
-
-
-
-    <!-- ======================================================
-         ABOUT ME
-         ====================================================== -->
+    <!-- ABOUT ME -->
 
     <section class="about-me-section">
 
-
       <div class="about-me-heading">
 
-
         <p>
-          AND APPARENTLY I SHOULD INTRODUCE MYSELF
-        </p>
 
+          AND APPARENTLY I SHOULD INTRODUCE MYSELF
+
+        </p>
 
         <h2>
 
           HI.
 
-          <span>
-            I'M SHELLEY.
-          </span>
+          <span>I'M SHELLEY.</span>
 
         </h2>
 
-
       </div>
-
-
 
       <div class="about-me-grid">
 
-
         <div class="about-me-copy">
-
 
           <p>
 
-            I build websites by looking at the business first
+            I build websites by looking at
+            the person, purpose or project first
             and the website second.
 
           </p>
-
 
           <p>
 
@@ -650,15 +1009,15 @@
 
           </p>
 
-
           <p>
 
-            I don't particularly care whether your business
-            is financial planning, gaming, coaching,
-            community support or something completely different.
+            I don't particularly care whether
+            your project is financial planning,
+            gaming, coaching, community support,
+            a wedding, a creative portfolio
+            or something completely different.
 
           </p>
-
 
           <p>
 
@@ -667,397 +1026,453 @@
 
           </p>
 
+          <p>
+
+            No Beige Websites isn't about
+            making every website loud, pink
+            or covered in ridiculous amounts of colour.
+
+            It's about making websites that suit
+            the people they're being built for.
+
+          </p>
+
+          <p>
+
+            A financial planning website
+            needs a completely different approach
+            to a wedding website.
+
+            A remembrance website needs a different
+            approach to a gaming community.
+
+            And that's exactly what makes
+            building websites interesting.
+
+          </p>
+
+          <p>
+
+            I also believe that having a smaller budget
+            shouldn't automatically mean
+            receiving something badly designed.
+
+            We can adjust the size of a project,
+            the functionality or the amount of work involved.
+
+            The care taken over it shouldn't disappear.
+
+          </p>
 
         </div>
 
-
-
         <div class="about-me-card">
 
-
           <span class="about-me-small">
-            BASICALLY
-          </span>
 
+            BASICALLY
+
+          </span>
 
           <strong>
 
             I LIKE MAKING
 
             <em>
+
               THINGS MAKE SENSE.
+
             </em>
 
           </strong>
 
-
           <p>
 
-            And making them look considerably less boring
-            while I'm at it.
+            And making them look considerably
+            less boring while I'm at it.
 
           </p>
 
-
         </div>
-
 
       </div>
 
-
     </section>
 
-
-
-
-    <!-- ======================================================
-         HOW I WORK
-         ====================================================== -->
+    <!-- HOW I WORK -->
 
     <section class="how-i-work-section">
 
-
       <div class="about-section-heading">
 
-
-        <p>
-          HOW THIS ACTUALLY WORKS
-        </p>
-
+        <p>HOW THIS ACTUALLY WORKS</p>
 
         <h2>
 
           NO MYSTERY.
 
-          <span>
-            NO DRAMA.
-          </span>
+          <span>NO DRAMA.</span>
 
         </h2>
 
-
       </div>
-
-
 
       <div class="how-i-work-grid">
 
-
         <article>
 
-          <span>
-            01
-          </span>
+          <span>01</span>
 
           <h3>
-            YOU TELL ME THE PROBLEM
+
+            YOU TELL ME WHAT YOU NEED
+
           </h3>
 
           <p>
 
-            What you need, what you've already got
-            and what is currently doing your head in.
+            What you're creating,
+            what you've already got,
+            what you're celebrating
+            or what is currently doing your head in.
+
+            We'll discuss your budget,
+            requirements and timescale.
 
           </p>
 
         </article>
 
-
-
         <article>
 
-          <span>
-            02
-          </span>
+          <span>02</span>
 
           <h3>
-            I WORK OUT THE STRUCTURE
+
+            I WORK OUT THE RIGHT APPROACH
+
           </h3>
 
           <p>
 
             Pages, layout, visual direction,
-            content priorities and what actually belongs where.
+            content priorities, functionality
+            and what actually belongs where.
+
+            I'll confirm the proposed scope
+            and costs before work begins.
 
           </p>
 
         </article>
 
-
-
         <article>
 
-          <span>
-            03
-          </span>
+          <span>03</span>
 
           <h3>
+
             WE BUILD IT
+
           </h3>
 
           <p>
 
             Design becomes functioning website.
+
             Feedback happens.
             Things get refined.
+
+            Whether it's a bespoke business build
+            or a personalised occasion design,
+            it should feel right for your project.
 
           </p>
 
         </article>
 
-
-
         <article>
 
-          <span>
-            04
-          </span>
+          <span>04</span>
 
           <h3>
+
             IT GOES LIVE
+
           </h3>
 
           <p>
 
             Your website launches,
-            and I don't immediately vanish into the wilderness.
+            with the agreed hosting,
+            access and handover arrangements.
+
+            And I don't immediately
+            vanish into the wilderness.
 
           </p>
 
         </article>
 
+      </div>
+
+    </section>
+
+    <!-- MAKE GOOD LOUD -->
+
+    <section class="nb-about-giveback">
+
+      <div class="nb-about-giveback-inner">
+
+        <p class="nb-about-giveback-kicker">
+
+          THE NO BEIGE GIVEBACK
+
+        </p>
+
+        <h2>
+
+          GOOD WORK DESERVES
+
+          <span>to be seen.</span>
+
+        </h2>
+
+        <p class="nb-about-giveback-copy">
+
+          Some organisations are doing incredible things
+          with incredibly limited resources.
+
+          Their websites shouldn't hold them back.
+
+          Make Good Loud is the No Beige initiative
+          supporting selected small independent charities
+          through custom website redesigns.
+
+          Because making a difference
+          shouldn't depend entirely on
+          how much money you have available.
+
+        </p>
+
+        <a href="make-good-loud.html"
+           class="btn btn-pink">
+
+          DISCOVER MAKE GOOD LOUD →
+
+        </a>
 
       </div>
 
-
     </section>
 
-
-
-
-    <!-- ======================================================
-         FINAL POINT
-         ====================================================== -->
+    <!-- FINAL POINT -->
 
     <section class="about-point-section">
 
-
-      <p>
-        THE SHORT VERSION
-      </p>
-
+      <p>THE SHORT VERSION</p>
 
       <h2>
 
-        GOOD BUSINESS.
+        YOUR STORY.
 
-        <span>
-          WRONG WEBSITE?
-        </span>
+        <span>YOUR KIND OF WEBSITE.</span>
 
       </h2>
 
-
       <p class="about-point-copy">
 
-        That's fixable.
-
         No giant agency performance.
-        No template conveyor belt.
-        No pretending every business needs to look the same.
+
+        No unnecessary complexity.
+
+        No pretending everyone needs
+        the same website.
+
+        Just thoughtful design,
+        practical functionality,
+        clear pricing and something
+        that actually feels like you.
 
       </p>
-
 
     </section>
 
-
-
-
-    <!-- ======================================================
-         CTA
-         ====================================================== -->
+    <!-- FINAL CTA -->
 
     <section class="about-bottom-cta">
 
-
       <p>
-        SOUND LIKE YOUR KIND OF THING?
-      </p>
 
+        SOUND LIKE YOUR KIND OF THING?
+
+      </p>
 
       <h2>
 
         COME SAY
 
-        <span>
-          HELLO.
-        </span>
+        <span>HELLO.</span>
 
       </h2>
 
+      <a href="contact.html"
+         class="btn btn-pink">
 
-      <a
-        href="contact.html"
-        class="btn btn-pink"
-      >
-        TELL ME ABOUT YOUR BUSINESS
+        TELL ME ABOUT YOUR PROJECT
+
       </a>
-
 
     </section>
 
-
   </main>
 
-
-
-
-  <!-- ======================================================
-       FOOTER
-       ====================================================== -->
+  <!-- FOOTER -->
 
   <footer class="site-footer site-footer-expanded">
-
 
     <div class="footer-brand">
 
       <strong>
+
         NO BEIGE WEBSITES
+
       </strong>
 
       <span>
-        BESPOKE WEBSITES WITH PERSONALITY
+
+        FOR BUSINESS. FOR LIFE. WITH PERSONALITY.
+
       </span>
 
       <span>
-        © 2026 No Beige Websites
+
+        © <span id="footer-year">2026</span>
+        No Beige Websites
+
       </span>
 
     </div>
 
+    <nav class="footer-nav"
+         aria-label="Footer navigation">
 
-    <nav
-      class="footer-nav"
-      aria-label="Footer navigation"
-    >
-
-      <a href="services.html">
-        WHAT I DO
+      <a href="pricing.html#business-pricing">
+        BUSINESS WEBSITES
       </a>
 
-      <a href="work.html">
-        THE WORK
+      <a href="pricing.html#wedding-pricing">
+        WEDDING WEBSITES
       </a>
 
-      <a href="pricing.html">
-        PRICING
+      <a href="pricing.html#occasion-pricing">
+        SPECIAL OCCASIONS
       </a>
 
-      <a href="about.html">
-        ABOUT
+      <a href="pricing.html#personal-pricing">
+        PERSONAL WEBSITES
       </a>
 
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
+      <a href="pricing.html#community-pricing">
+        CHARITIES & COMMUNITIES
       </a>
 
-      <a href="contact.html">
-        CONTACT
+      <a href="pricing.html#memorial-pricing">
+        MEMORIAL WEBSITES
       </a>
+
+      <a href="pricing.html#audit-pricing">
+        WEBSITE AUDITS
+      </a>
+
+      <a href="services.html">WHAT I DO</a>
+
+      <a href="work.html">THE WORK</a>
+
+      <a href="pricing.html">PRICING</a>
+
+      <a href="about.html">ABOUT</a>
+
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
+
+      <a href="contact.html">CONTACT</a>
 
     </nav>
 
+    <nav class="footer-legal"
+         aria-label="Legal navigation">
 
-    <nav
-      class="footer-legal"
-      aria-label="Legal navigation"
-    >
+      <a href="terms.html">TERMS & CONDITIONS</a>
 
-      <a href="terms.html">
-        TERMS & CONDITIONS
-      </a>
+      <a href="privacy.html">PRIVACY</a>
 
-      <a href="privacy.html">
-        PRIVACY
-      </a>
+      <a href="cookies.html">COOKIES</a>
 
-      <a href="cookies.html">
-        COOKIES
-      </a>
-
-      <a href="disclaimer.html">
-        DISCLAIMER
-      </a>
+      <a href="disclaimer.html">DISCLAIMER</a>
 
     </nav>
-
 
   </footer>
 
+  <!-- COOKIE CONSENT -->
 
-
-
-  <!-- ======================================================
-       COOKIE CONSENT
-       ====================================================== -->
-
-  <div
-    class="cookie-banner"
-    id="cookie-banner"
-    role="dialog"
-    aria-label="Cookie preferences"
-    aria-live="polite"
-    hidden
-  >
+  <div class="cookie-banner"
+       id="cookie-banner"
+       role="dialog"
+       aria-label="Cookie preferences"
+       aria-live="polite"
+       hidden>
 
     <div class="cookie-banner-copy">
 
       <strong>
+
         COOKIES. THE USEFUL KIND, NOT THE CHOCOLATE KIND. 🍪
+
       </strong>
 
       <p>
-        I use analytics to see how people use No Beige Websites —
-        things like which pages get visited and how people found the site.
-        It helps me work out what's working and what's being completely ignored.
+
+        I use analytics to see how people use
+        No Beige Websites — things like which pages
+        get visited and how people found the site.
+
+        It helps me work out what's working
+        and what's being completely ignored.
+
       </p>
 
       <a href="cookies.html">
+
         READ THE COOKIE POLICY
+
       </a>
 
     </div>
 
-
     <div class="cookie-banner-actions">
 
-      <button
-        type="button"
-        id="cookie-accept"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-accept"
+              class="cookie-btn">
+
         ACCEPT ANALYTICS
+
       </button>
 
-      <button
-        type="button"
-        id="cookie-reject"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-reject"
+              class="cookie-btn">
+
         NO THANKS
+
       </button>
 
     </div>
 
   </div>
 
-
-
-
-  <!-- ======================================================
-       MOBILE MENU
-       ====================================================== -->
+  <!-- MOBILE MENU -->
 
   <script>
 
@@ -1067,30 +1482,76 @@
     const mobileMenu =
       document.querySelector('.mobile-menu');
 
-
     if (menuButton && mobileMenu) {
 
-      menuButton.addEventListener('click', () => {
+      function setMenuState(isOpen) {
 
-        const isOpen =
-          mobileMenu.classList.toggle('is-open');
+        mobileMenu.classList.toggle('is-open', isOpen);
 
-        menuButton.classList.toggle(
-          'is-open',
-          isOpen
-        );
+        menuButton.classList.toggle('is-open', isOpen);
 
         menuButton.setAttribute(
           'aria-expanded',
-          isOpen ? 'true' : 'false'
+          String(isOpen)
         );
+
+        menuButton.setAttribute(
+          'aria-label',
+          isOpen
+            ? 'Close navigation menu'
+            : 'Open navigation menu'
+        );
+
+      }
+
+      menuButton.addEventListener('click', () => {
+
+        setMenuState(
+          !mobileMenu.classList.contains('is-open')
+        );
+
+      });
+
+      mobileMenu.querySelectorAll('a').forEach(link => {
+
+        link.addEventListener('click', () => {
+
+          setMenuState(false);
+
+        });
+
+      });
+
+      document.addEventListener('keydown', event => {
+
+        if (
+          event.key === 'Escape' &&
+          mobileMenu.classList.contains('is-open')
+        ) {
+
+          setMenuState(false);
+
+          menuButton.focus();
+
+        }
 
       });
 
     }
 
-  </script>
+    // AUTOMATIC FOOTER YEAR
 
+    const footerYear =
+      document.getElementById('footer-year');
+
+    if (footerYear) {
+
+      footerYear.textContent =
+        new Date().getFullYear();
+
+    }
+
+  </script>
 
 </body>
 
