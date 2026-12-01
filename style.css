@@ -9563,3 +9563,758 @@ a.service-card:hover {
 
 }
 
+
+/* =========================================================
+   NO BEIGE WEBSITES
+   BUSINESS, PERSONAL & OCCASIONS EXPANSION
+   ========================================================= */
+
+:root {
+
+  --nb-business: #ffd3df;
+  --nb-weddings: #f9e1e7;
+  --nb-occasions: #ffe5a8;
+  --nb-personal: #dcd3f7;
+  --nb-community: #cdebdc;
+  --nb-memorial: #e6e9ed;
+
+  --nb-audit: #f5d0df;
+  --nb-ink: #242124;
+  --nb-accent: #c52d68;
+
+}
+
+
+/* =========================================================
+   SERVICE CATEGORY COLOURS
+   ========================================================= */
+
+.nb-theme-business {
+  background-color: var(--nb-business);
+}
+
+.nb-theme-weddings {
+  background-color: var(--nb-weddings);
+}
+
+.nb-theme-occasions {
+  background-color: var(--nb-occasions);
+}
+
+.nb-theme-personal {
+  background-color: var(--nb-personal);
+}
+
+.nb-theme-community {
+  background-color: var(--nb-community);
+}
+
+.nb-theme-memorial {
+  background-color: var(--nb-memorial);
+}
+
+.nb-theme-audit {
+  background-color: var(--nb-audit);
+}
+
+
+/* =========================================================
+   SHARED SECTION LAYOUT
+   ========================================================= */
+
+.nb-section {
+
+  padding: clamp(60px, 8vw, 110px) 24px;
+
+}
+
+.nb-container {
+
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+
+}
+
+.nb-section-heading {
+
+  max-width: 850px;
+  margin: 0 auto 45px;
+  text-align: center;
+
+}
+
+.nb-section-heading h2 {
+
+  font-family: var(--serif);
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.1;
+  font-weight: 900;
+
+}
+
+.nb-section-heading p {
+
+  max-width: 700px;
+  margin: 18px auto 0;
+  font-size: 1rem;
+  line-height: 1.75;
+
+}
+
+.nb-eyebrow {
+
+  display: block;
+  margin-bottom: 16px;
+
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+
+}
+
+.nb-handwritten {
+
+  font-family: var(--hand);
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+  line-height: 1.2;
+
+}
+
+
+/* =========================================================
+   SHARED CARD GRIDS
+   ========================================================= */
+
+.nb-card-grid {
+
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+
+}
+
+.nb-card-grid-two {
+
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+
+}
+
+.nb-card-grid-four {
+
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+
+}
+
+.nb-card {
+
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  padding: 30px;
+
+  border: 2px solid var(--nb-ink);
+  border-radius: 18px;
+
+  box-shadow: 6px 6px 0 var(--nb-ink);
+
+  color: var(--nb-ink);
+
+  overflow-wrap: anywhere;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+}
+
+.nb-card h3 {
+
+  font-family: var(--serif);
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  line-height: 1.2;
+  margin-bottom: 16px;
+
+}
+
+.nb-card p {
+
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 18px;
+
+}
+
+.nb-card ul {
+
+  padding-left: 20px;
+  margin-bottom: 24px;
+
+}
+
+.nb-card li {
+
+  margin-bottom: 8px;
+
+}
+
+.nb-card .nb-button {
+
+  margin-top: auto;
+  align-self: flex-start;
+
+}
+
+@media (hover: hover) {
+
+  .nb-card:hover {
+
+    transform: translate(-3px, -3px);
+    box-shadow: 9px 9px 0 var(--nb-ink);
+
+  }
+
+}
+
+
+/* =========================================================
+   SHARED BUTTONS
+   ========================================================= */
+
+.nb-button {
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 48px;
+  max-width: 100%;
+  padding: 13px 24px;
+
+  background: var(--nb-ink);
+  color: var(--white);
+
+  border: 2px solid var(--nb-ink);
+  border-radius: 999px;
+
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+
+  text-align: center;
+  text-decoration: none;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+
+}
+
+.nb-button:hover {
+
+  background: var(--white);
+  color: var(--nb-ink);
+
+}
+
+.nb-button-outline {
+
+  background: transparent;
+  color: var(--nb-ink);
+
+}
+
+.nb-button-outline:hover {
+
+  background: var(--nb-ink);
+  color: var(--white);
+
+}
+
+.nb-button-group {
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+
+}
+
+
+/* =========================================================
+   WEDDING DESIGN COLLECTION
+   ========================================================= */
+
+.nb-wedding-preview {
+
+  min-height: 260px;
+  padding: 35px 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  border-radius: 12px;
+  margin-bottom: 24px;
+
+}
+
+.nb-wedding-preview h3 {
+
+  font-family: var(--serif);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+
+}
+
+.nb-wedding-preview p {
+
+  margin: 0;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+
+}
+
+.nb-wedding-botanical {
+
+  background: #dce5d5;
+  color: #344a36;
+
+}
+
+.nb-wedding-luxe {
+
+  background: #f3e6d2;
+  color: #71552b;
+
+}
+
+.nb-wedding-bohemian {
+
+  background: #e8c4ad;
+  color: #693e2c;
+
+}
+
+.nb-wedding-modern {
+
+  background: #f4f4f4;
+  color: #171717;
+
+}
+
+.nb-wedding-romantic {
+
+  background: #f5dce4;
+  color: #783c53;
+
+}
+
+.nb-wedding-destination {
+
+  background: #dce9ef;
+  color: #31576c;
+
+}
+
+
+/* =========================================================
+   PACKAGE PRICING
+   ========================================================= */
+
+.nb-package-price {
+
+  font-family: var(--serif);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  line-height: 1.1;
+
+  margin: 15px 0;
+
+}
+
+.nb-package-note {
+
+  font-size: 0.85rem;
+  line-height: 1.6;
+
+}
+
+.nb-package-features {
+
+  list-style: none;
+  padding: 0 !important;
+
+}
+
+.nb-package-features li {
+
+  position: relative;
+  padding-left: 26px;
+
+}
+
+.nb-package-features li::before {
+
+  content: "✓";
+
+  position: absolute;
+  left: 0;
+
+  font-weight: 900;
+
+}
+
+
+/* =========================================================
+   SHARED FORM ELEMENTS
+   ========================================================= */
+
+.nb-form-grid {
+
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+
+}
+
+.nb-form-field {
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  min-width: 0;
+
+}
+
+.nb-form-field-full {
+
+  grid-column: 1 / -1;
+
+}
+
+.nb-form-field label {
+
+  font-size: 0.88rem;
+  font-weight: 800;
+
+}
+
+.nb-form-field input,
+.nb-form-field select,
+.nb-form-field textarea {
+
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+
+  padding: 12px 15px;
+
+  background: var(--white);
+  color: var(--nb-ink);
+
+  border: 2px solid var(--nb-ink);
+  border-radius: 10px;
+
+  font: inherit;
+  font-size: 1rem;
+
+}
+
+.nb-form-field textarea {
+
+  min-height: 150px;
+  resize: vertical;
+
+}
+
+.nb-form-field small {
+
+  font-size: 0.8rem;
+  line-height: 1.5;
+
+}
+
+.nb-form-field[hidden] {
+
+  display: none !important;
+
+}
+
+
+/* =========================================================
+   INFORMATION & PRIVACY NOTES
+   ========================================================= */
+
+.nb-information-note {
+
+  padding: 20px 24px;
+
+  background: var(--paper);
+  color: var(--nb-ink);
+
+  border: 2px solid var(--nb-ink);
+  border-radius: 12px;
+
+  font-size: 0.88rem;
+  line-height: 1.7;
+
+}
+
+.nb-information-note a {
+
+  text-decoration: underline;
+  text-underline-offset: 3px;
+
+}
+
+
+/* =========================================================
+   FOOTER EXPANSION
+   ========================================================= */
+
+.footer-legal {
+
+  flex-wrap: wrap;
+
+}
+
+.footer-legal a,
+.footer-legal button {
+
+  overflow-wrap: anywhere;
+
+}
+
+.footer-legal .nb-cookie-settings-button {
+
+  appearance: none;
+
+  background: transparent;
+  border: 0;
+
+  padding: 0;
+  margin: 0;
+
+  color: inherit;
+  font: inherit;
+
+  text-transform: uppercase;
+  cursor: pointer;
+
+}
+
+.footer-legal .nb-cookie-settings-button:hover {
+
+  text-decoration: underline;
+  text-underline-offset: 4px;
+
+}
+
+
+/* =========================================================
+   COOKIE CONSENT
+   ========================================================= */
+
+#cookie-banner[hidden] {
+
+  display: none !important;
+
+}
+
+#nb-cookie-preference-status {
+
+  margin-top: 12px;
+
+  font-size: 0.75rem;
+  font-weight: 700;
+
+}
+
+.cookie-banner {
+
+  max-height: calc(100vh - 24px);
+  max-height: calc(100dvh - 24px);
+
+  overflow-y: auto;
+
+}
+
+.cookie-banner-actions {
+
+  flex-wrap: wrap;
+
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+   ========================================================= */
+
+.nb-button:focus-visible,
+.nb-card a:focus-visible,
+.nb-form-field input:focus-visible,
+.nb-form-field select:focus-visible,
+.nb-form-field textarea:focus-visible,
+.nb-cookie-settings-button:focus-visible {
+
+  outline: 3px solid currentColor;
+  outline-offset: 5px;
+
+}
+
+#website-types,
+#website-audit,
+#business,
+#weddings,
+#occasions,
+#personal,
+#community,
+#memorial,
+#business-pricing,
+#wedding-pricing,
+#occasion-pricing,
+#personal-pricing,
+#community-pricing,
+#memorial-pricing,
+#audit-pricing,
+#rescue-pricing,
+#support-pricing,
+#project-enquiry {
+
+  scroll-margin-top: 120px;
+
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+  .nb-card-grid,
+  .nb-card-grid-four {
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+  .nb-section {
+
+    padding: 55px 20px;
+
+  }
+
+  .nb-card-grid,
+  .nb-card-grid-two,
+  .nb-card-grid-four,
+  .nb-form-grid {
+
+    grid-template-columns: minmax(0, 1fr);
+
+  }
+
+  .nb-card {
+
+    padding: 24px;
+    box-shadow: 4px 4px 0 var(--nb-ink);
+
+  }
+
+  .nb-button-group {
+
+    flex-direction: column;
+    align-items: stretch;
+
+  }
+
+  .nb-button-group .nb-button {
+
+    width: 100%;
+
+  }
+
+  .nb-wedding-preview {
+
+    min-height: 220px;
+
+  }
+
+  .footer-legal {
+
+    gap: 12px;
+
+  }
+
+}
+
+@media (max-width: 360px) {
+
+  .cookie-banner-actions {
+
+    grid-template-columns: 1fr;
+
+  }
+
+}
+
+
+/* =========================================================
+   REDUCED MOTION PREFERENCES
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+
+    scroll-behavior: auto;
+
+  }
+
+  .nb-card,
+  .nb-button,
+  .cookie-btn {
+
+    transition: none !important;
+
+  }
+
+  .nb-card:hover,
+  .nb-button:hover,
+  .cookie-btn:hover {
+
+    transform: none !important;
+
+  }
+
+}
+
+
+/* =========================================================
+   END — NO BEIGE EXPANSION
+   ========================================================= */
+
