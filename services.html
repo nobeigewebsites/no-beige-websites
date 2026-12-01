@@ -5,45 +5,269 @@
 
   <meta charset="UTF-8">
 
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-  <meta
-    name="description"
-    content="Website design, build, rescue and ongoing support from No Beige Websites."
-  >
+  <meta name="description"
+        content="Bespoke website design for businesses, weddings, special occasions, individuals, charities and communities. Website redesigns, audits and ongoing support from No Beige Websites.">
 
-  <title>
-    What I Do | No Beige Websites
-  </title>
-
+  <title>Website Design & Services | No Beige Websites</title>
 
   <!-- GOOGLE FONTS -->
 
-  <link
-    rel="preconnect"
-    href="https://fonts.googleapis.com"
-  >
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
 
-  <link
-    rel="preconnect"
-    href="https://fonts.gstatic.com"
-    crossorigin
-  >
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
+        rel="stylesheet">
 
+  <link rel="stylesheet" href="style.css?v=11">
 
-  <link
-    rel="stylesheet"
-    href="style.css?v=11"
-  >
+  <!-- ADDITIONAL SERVICES STYLING -->
 
+  <style>
+
+    .nb-service-types {
+      padding: clamp(60px, 8vw, 110px) 6%;
+      background: #fff8ed;
+      color: #242124;
+    }
+
+    .nb-service-heading {
+      max-width: 850px;
+      margin: 0 auto 45px;
+      text-align: center;
+    }
+
+    .nb-service-kicker {
+      display: block;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .nb-service-heading h2,
+    .nb-review-copy h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(32px, 5vw, 60px);
+      line-height: 1.1;
+      margin: 0 0 20px;
+    }
+
+    .nb-service-heading h2 span,
+    .nb-review-copy h2 span {
+      display: block;
+      font-family: 'Caveat', cursive;
+      color: #c52d68;
+      font-size: 1.15em;
+    }
+
+    .nb-service-heading p {
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    .nb-service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+
+    .nb-service-card {
+      display: flex;
+      flex-direction: column;
+      padding: 30px;
+      border: 2px solid #242124;
+      border-radius: 5px;
+      box-shadow: 5px 5px 0 #242124;
+      scroll-margin-top: 120px;
+    }
+
+    .nb-service-business {
+      background: #ffd3df;
+    }
+
+    .nb-service-weddings {
+      background: #f9e1e7;
+    }
+
+    .nb-service-occasions {
+      background: #ffe5a8;
+    }
+
+    .nb-service-personal {
+      background: #dcd3f7;
+    }
+
+    .nb-service-community {
+      background: #cdebdc;
+    }
+
+    .nb-service-memorial {
+      background: #e6e9ed;
+    }
+
+    .nb-service-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(25px, 3vw, 34px);
+      line-height: 1.15;
+      margin: 0 0 16px;
+    }
+
+    .nb-service-card p {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      margin: 0 0 18px;
+    }
+
+    .nb-service-card ul {
+      padding-left: 20px;
+      margin: 0 0 25px;
+      flex-grow: 1;
+    }
+
+    .nb-service-card li {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 8px;
+    }
+
+    .nb-service-card a {
+      align-self: flex-start;
+      color: #242124;
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      text-decoration: none;
+      border-bottom: 2px solid currentColor;
+      padding-bottom: 5px;
+    }
+
+    .nb-service-card a:hover {
+      color: #9e2353;
+    }
+
+    .nb-service-card a:focus-visible,
+    .nb-review-link:focus-visible {
+      outline: 3px solid #242124;
+      outline-offset: 5px;
+    }
+
+    .nb-service-note {
+      max-width: 850px;
+      margin: 35px auto 0;
+      font-size: 14px;
+      line-height: 1.7;
+      text-align: center;
+    }
+
+    .nb-review-section {
+      padding: clamp(60px, 8vw, 100px) 6%;
+      background: #f5d0df;
+      color: #242124;
+      scroll-margin-top: 120px;
+    }
+
+    .nb-review-inner {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 50px;
+      align-items: center;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .nb-review-copy p {
+      font-size: 16px;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .nb-review-options {
+      display: grid;
+      gap: 18px;
+    }
+
+    .nb-review-card {
+      padding: 25px;
+      background: #fff8ed;
+      border: 2px solid #242124;
+      box-shadow: 5px 5px 0 #242124;
+    }
+
+    .nb-review-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 25px;
+      margin: 0 0 12px;
+    }
+
+    .nb-review-card p {
+      font-size: 14px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .nb-review-label {
+      display: block;
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      color: #9e2353;
+      margin-bottom: 10px;
+    }
+
+    .nb-review-link {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 16px 24px;
+      background: #242124;
+      color: #fff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    .nb-review-link:hover {
+      background: #a92558;
+    }
+
+    @media (max-width: 950px) {
+
+      .nb-service-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .nb-review-inner {
+        grid-template-columns: 1fr;
+      }
+
+    }
+
+    @media (max-width: 600px) {
+
+      .nb-service-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nb-service-card {
+        padding: 25px;
+      }
+
+    }
+
+  </style>
 
   <!-- COOKIE CONSENT + GOOGLE ANALYTICS -->
 
@@ -51,98 +275,75 @@
 
 </head>
 
-
-
 <body>
 
-
-  <!-- ======================================================
-       HEADER
-       ====================================================== -->
+  <!-- HEADER -->
 
   <header class="site-header">
 
+    <a href="index.html"
+       class="header-logo"
+       aria-label="No Beige Websites home">
 
-    <a
-      href="index.html"
-      class="header-logo"
-      aria-label="No Beige Websites home"
-    >
-
-      <img
-        src="images/logono.png"
-        alt="No Beige Websites"
-      >
+      <img src="images/logono.png"
+           alt="No Beige Websites">
 
     </a>
 
-
-
     <!-- DESKTOP NAVIGATION -->
 
-    <nav class="main-nav">
+    <nav class="main-nav"
+         aria-label="Main navigation">
 
-      <a href="index.html">
-        HOME
-      </a>
+      <a href="index.html">HOME</a>
 
-      <a
-        href="services.html"
-        class="active"
-      >
-        WHAT I DO
-      </a>
+      <a href="services.html"
+         class="active"
+         aria-current="page">WHAT I DO</a>
 
-      <a href="work.html">
-        THE WORK
-      </a>
+      <a href="#website-types">WHO IT'S FOR</a>
 
-      <a href="pricing.html">
-        PRICING
-      </a>
+      <a href="work.html">THE WORK</a>
 
-      <a href="about.html">
-        WHO THE HELL AM I?
-      </a>
+      <a href="pricing.html">PRICING</a>
 
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
-      </a>
+      <a href="about.html">ABOUT</a>
 
-      <a href="contact.html">
-        CONTACT
-      </a>
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
+
+      <a href="contact.html">CONTACT</a>
 
     </nav>
 
-
-
     <!-- MOBILE MENU BUTTON -->
 
-    <button
-      class="mobile-menu-toggle"
-      type="button"
-      aria-label="Open navigation menu"
-      aria-expanded="false"
-      aria-controls="mobile-menu"
-    >
+    <button class="mobile-menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu">
+
       <span></span>
       <span></span>
       <span></span>
+
     </button>
-
-
 
     <!-- MOBILE NAVIGATION -->
 
-    <nav
-      class="mobile-menu"
-      id="mobile-menu"
-      aria-label="Mobile navigation"
-    >
+    <nav class="mobile-menu"
+         id="mobile-menu"
+         aria-label="Mobile navigation">
 
       <a href="index.html">HOME</a>
-      <a href="services.html">WHAT I DO</a>
+      <a href="services.html" aria-current="page">WHAT I DO</a>
+      <a href="#website-types">WHO IT'S FOR</a>
+      <a href="#weddings">WEDDING WEBSITES</a>
+      <a href="#occasions">SPECIAL OCCASIONS</a>
+      <a href="#personal">PERSONAL WEBSITES</a>
+      <a href="#community">CHARITIES & COMMUNITIES</a>
+      <a href="#memorial">MEMORIAL WEBSITES</a>
+      <a href="#website-audit">WEBSITE AUDITS</a>
       <a href="work.html">THE WORK</a>
       <a href="pricing.html">PRICING</a>
       <a href="about.html">WHO THE HELL AM I?</a>
@@ -151,34 +352,23 @@
 
     </nav>
 
+    <a href="contact.html"
+       class="header-cta">
 
-
-    <a
-      href="contact.html"
-      class="header-cta"
-    >
       LET'S TALK
       <span>→</span>
-    </a>
 
+    </a>
 
   </header>
 
-
-
-
   <main>
 
-
-    <!-- ======================================================
-         SERVICES HERO
-         ====================================================== -->
+    <!-- SERVICES HERO -->
 
     <section class="services-page-hero">
 
-
       <div class="services-page-copy">
-
 
         <p class="services-page-eyebrow">
 
@@ -198,8 +388,6 @@
 
         </p>
 
-
-
         <h1>
 
           WHAT
@@ -210,19 +398,21 @@
 
         </h1>
 
-
-
         <p class="services-page-intro">
 
-          I build websites around the business they belong to.
+          I build websites around the people,
+          businesses and stories they belong to.
+
+          From ambitious startups to weddings,
+          celebrations, personal projects and
+          organisations making a difference.
 
           Not whatever template happens to be fashionable.
-          Not whatever every other website in your industry is doing.
-          And definitely not beige for the sake of looking “professional”.
+          Not whatever everyone else is doing.
+          And definitely not beige for the sake
+          of looking professional.
 
         </p>
-
-
 
         <p class="services-page-hand">
 
@@ -230,24 +420,17 @@
 
         </p>
 
-
       </div>
 
-
-
       <div class="services-page-art">
-
 
         <div class="services-paint services-paint-one"></div>
 
         <div class="services-paint services-paint-two"></div>
 
-
         <div class="services-note-card">
 
-          <span>
-            NO
-          </span>
+          <span>NO</span>
 
           <strong>
             ONE-SIZE-FITS-ALL
@@ -259,388 +442,788 @@
 
         </div>
 
-
       </div>
-
 
     </section>
 
+    <!-- WEBSITE TYPES -->
 
+    <section class="nb-service-types"
+             id="website-types">
 
+      <div class="nb-service-heading">
 
-    <!-- ======================================================
-         SERVICE 01 — DESIGN
-         ====================================================== -->
+        <span class="nb-service-kicker">
 
-    <section class="service-feature service-feature-light">
+          FOR BUSINESS ◆ FOR LIFE ◆ FOR YOU
 
+        </span>
+
+        <h2>
+
+          WHAT KIND OF WEBSITE
+
+          <span>are we making?</span>
+
+        </h2>
+
+        <p>
+
+          Websites aren't just for businesses.
+
+          They can celebrate milestones, share creativity,
+          bring communities together and preserve memories.
+
+          Different purposes deserve different approaches,
+          not the same design with a few colours changed.
+
+        </p>
+
+      </div>
+
+      <div class="nb-service-grid">
+
+        <!-- BUSINESS WEBSITES -->
+
+        <article class="nb-service-card nb-service-business"
+                 id="business">
+
+          <span class="nb-service-kicker">
+            01 ◆ BUSINESS
+          </span>
+
+          <h3>Business Websites</h3>
+
+          <p>
+
+            Whether you're taking the plunge into
+            self-employment or running an established
+            business, your website should work as hard
+            as you do.
+
+          </p>
+
+          <ul>
+
+            <li>Startup and sole trader websites</li>
+            <li>Independent business websites</li>
+            <li>Professional services</li>
+            <li>Service and product showcases</li>
+            <li>Ecommerce and online shop projects</li>
+            <li>Booking and enquiry integrations</li>
+            <li>Existing website redesigns</li>
+
+          </ul>
+
+          <a href="pricing.html">
+
+            EXPLORE BUSINESS PRICING →
+
+          </a>
+
+        </article>
+
+        <!-- WEDDING WEBSITES -->
+
+        <article class="nb-service-card nb-service-weddings"
+                 id="weddings">
+
+          <span class="nb-service-kicker">
+            02 ◆ WEDDINGS
+          </span>
+
+          <h3>Wedding Websites</h3>
+
+          <p>
+
+            Your wedding. Your story. Your style.
+
+            A beautiful personalised website that brings
+            everything your guests need into one place,
+            without another ridiculous wedding expense.
+
+          </p>
+
+          <ul>
+
+            <li>Personalised wedding designs</li>
+            <li>Wedding countdowns</li>
+            <li>Your story and photographs</li>
+            <li>Venue, travel and accommodation details</li>
+            <li>Wedding day schedules</li>
+            <li>Online RSVP options</li>
+            <li>Digital invitations and QR codes</li>
+            <li>Gift registry links</li>
+
+          </ul>
+
+          <a href="contact.html">
+
+            ENQUIRE ABOUT WEDDING WEBSITES →
+
+          </a>
+
+        </article>
+
+        <!-- SPECIAL OCCASIONS -->
+
+        <article class="nb-service-card nb-service-occasions"
+                 id="occasions">
+
+          <span class="nb-service-kicker">
+            03 ◆ CELEBRATIONS
+          </span>
+
+          <h3>Special Occasions</h3>
+
+          <p>
+
+            Some moments deserve more than a Facebook
+            event and a group chat nobody reads.
+
+            Give your celebration its own little
+            corner of the internet.
+
+          </p>
+
+          <ul>
+
+            <li>Milestone birthdays</li>
+            <li>Anniversaries</li>
+            <li>Baby showers</li>
+            <li>Christenings and naming ceremonies</li>
+            <li>Engagement celebrations</li>
+            <li>Family reunions</li>
+            <li>Graduations and retirement celebrations</li>
+            <li>Private parties and special events</li>
+
+          </ul>
+
+          <a href="contact.html">
+
+            ENQUIRE ABOUT OCCASION WEBSITES →
+
+          </a>
+
+        </article>
+
+        <!-- PERSONAL WEBSITES -->
+
+        <article class="nb-service-card nb-service-personal"
+                 id="personal">
+
+          <span class="nb-service-kicker">
+            04 ◆ PERSONAL
+          </span>
+
+          <h3>Personal Websites</h3>
+
+          <p>
+
+            You don't need to own a company to deserve
+            a professional website.
+
+            Share your work, tell your story or create
+            something that is entirely yours.
+
+          </p>
+
+          <ul>
+
+            <li>Author and book websites</li>
+            <li>Artist and creative portfolios</li>
+            <li>Photography websites</li>
+            <li>Musicians and performers</li>
+            <li>Personal branding</li>
+            <li>Online CVs and professional portfolios</li>
+            <li>Blogs and personal projects</li>
+            <li>Hobby and interest websites</li>
+
+          </ul>
+
+          <a href="contact.html">
+
+            ENQUIRE ABOUT PERSONAL WEBSITES →
+
+          </a>
+
+        </article>
+
+        <!-- CHARITIES AND COMMUNITIES -->
+
+        <article class="nb-service-card nb-service-community"
+                 id="community">
+
+          <span class="nb-service-kicker">
+            05 ◆ COMMUNITY
+          </span>
+
+          <h3>Charities & Communities</h3>
+
+          <p>
+
+            Good organisations deserve good websites.
+
+            Accessible, welcoming and human websites
+            that help people find support, get involved
+            and understand the work you're doing.
+
+          </p>
+
+          <ul>
+
+            <li>Charities and nonprofit organisations</li>
+            <li>Community interest companies</li>
+            <li>Community and voluntary groups</li>
+            <li>Support organisations</li>
+            <li>Clubs and societies</li>
+            <li>Fundraising campaign websites</li>
+            <li>Gaming communities</li>
+            <li>Information and resource websites</li>
+
+          </ul>
+
+          <a href="contact.html">
+
+            ENQUIRE ABOUT COMMUNITY WEBSITES →
+
+          </a>
+
+        </article>
+
+        <!-- MEMORIAL WEBSITES -->
+
+        <article class="nb-service-card nb-service-memorial"
+                 id="memorial">
+
+          <span class="nb-service-kicker">
+            06 ◆ REMEMBRANCE
+          </span>
+
+          <h3>Memorial Websites</h3>
+
+          <p>
+
+            A thoughtful space to celebrate a life,
+            preserve memories and bring family and
+            friends together in remembrance.
+
+            Designed with care, sensitivity and respect.
+
+          </p>
+
+          <ul>
+
+            <li>Personal remembrance pages</li>
+            <li>Life stories and biographies</li>
+            <li>Photograph galleries</li>
+            <li>Family memories and tributes</li>
+            <li>Memorial event information</li>
+            <li>Charitable donation links</li>
+            <li>Options for private remembrance spaces</li>
+
+          </ul>
+
+          <a href="contact.html">
+
+            ENQUIRE ABOUT MEMORIAL WEBSITES →
+
+          </a>
+
+        </article>
+
+      </div>
+
+      <p class="nb-service-note">
+
+        Every project is different. Features, integrations,
+        hosting arrangements and any ongoing costs are
+        discussed and agreed before work begins.
+
+        You only pay for what your website actually needs.
+
+      </p>
+
+    </section>
+
+    <!-- SERVICE 01 — DESIGN -->
+
+    <section class="service-feature service-feature-light"
+             id="design">
 
       <div class="service-feature-number">
         01
       </div>
 
-
       <div class="service-feature-copy">
 
-
         <p class="service-kicker">
-          STARTING WITH THE ACTUAL BUSINESS
+
+          STARTING WITH THE ACTUAL PURPOSE
+
         </p>
 
-
         <h2>
+
           DESIGN
+
           <span>
             with a point.
           </span>
-        </h2>
 
+        </h2>
 
         <p>
 
-          Before anything gets built, the website needs to know
-          what the hell it is trying to say.
+          Before anything gets built, the website needs
+          to know what the hell it is trying to say.
 
-          That means understanding the business, the audience,
-          the personality and what someone should actually do
-          when they land on the site.
+          That means understanding the people behind it,
+          its purpose, its audience, its personality
+          and what someone should actually do when
+          they land on the site.
 
         </p>
 
-
         <div class="service-mini-grid">
 
-
           <div class="service-mini-card">
 
-            <strong>
-              VISUAL DIRECTION
-            </strong>
+            <strong>VISUAL DIRECTION</strong>
 
             <p>
-              Colours, typography, mood and personality that fit the business.
+
+              Colours, typography, mood and personality
+              that fit the project.
+
             </p>
 
           </div>
 
-
           <div class="service-mini-card">
 
-            <strong>
-              PAGE STRUCTURE
-            </strong>
+            <strong>PAGE STRUCTURE</strong>
 
             <p>
+
               What needs to exist, what goes where and why.
+
             </p>
 
           </div>
-
 
           <div class="service-mini-card">
 
-            <strong>
-              USER JOURNEY
-            </strong>
+            <strong>USER JOURNEY</strong>
 
             <p>
-              Making it obvious where people go next instead of making them guess.
+
+              Making it obvious where people go next
+              instead of making them guess.
+
             </p>
 
           </div>
-
 
           <div class="service-mini-card">
 
-            <strong>
-              BRAND FEEL
-            </strong>
+            <strong>PERSONALITY</strong>
 
             <p>
-              Making the website actually feel like the people behind it.
+
+              Making the website actually feel like
+              the people behind it.
+
             </p>
 
           </div>
-
 
         </div>
 
-
       </div>
-
 
     </section>
 
+    <!-- SERVICE 02 — BUILD -->
 
-
-
-    <!-- ======================================================
-         SERVICE 02 — BUILD
-         ====================================================== -->
-
-    <section class="service-feature service-feature-dark">
-
+    <section class="service-feature service-feature-dark"
+             id="build">
 
       <div class="service-feature-number">
         02
       </div>
 
-
       <div class="service-feature-copy">
 
-
         <p class="service-kicker">
+
           THEN WE MAKE THE THING WORK
+
         </p>
 
-
         <h2>
+
           BUILD
+
           <span>
             properly.
           </span>
-        </h2>
 
+        </h2>
 
         <p>
 
-          Once the design is sorted, I turn it into a working website
-          that behaves properly across desktop, tablet and mobile.
+          Once the design is sorted, I turn it into
+          a working website that behaves properly
+          across desktop, tablet and mobile.
 
-          Pretty is lovely. Pretty that actually works is better.
+          Pretty is lovely.
+          Pretty that actually works is better.
 
         </p>
 
-
         <div class="service-list-block">
 
-          <span>
-            RESPONSIVE LAYOUTS
-          </span>
+          <span>RESPONSIVE LAYOUTS</span>
 
-          <span>
-            WORKING NAVIGATION
-          </span>
+          <span>WORKING NAVIGATION</span>
 
-          <span>
-            CONTACT ROUTES
-          </span>
+          <span>CONTACT ROUTES</span>
 
-          <span>
-            PAGE STRUCTURE
-          </span>
+          <span>PAGE STRUCTURE</span>
 
-          <span>
-            BASIC SEO SETUP
-          </span>
+          <span>BASIC SEO SETUP</span>
 
-          <span>
-            LAUNCH SUPPORT
-          </span>
+          <span>ACCESSIBILITY CONSIDERATIONS</span>
+
+          <span>AGREED FUNCTIONALITY</span>
+
+          <span>LAUNCH SUPPORT</span>
 
         </div>
 
-
       </div>
-
 
       <div class="service-feature-quote">
 
         <p>
+
           “It should look good.
           It should work.
           Preferably at the same bloody time.”
+
         </p>
 
       </div>
 
-
     </section>
 
+    <!-- SERVICE 03 — RESCUE -->
 
-
-
-    <!-- ======================================================
-         SERVICE 03 — RESCUE
-         ====================================================== -->
-
-    <section class="service-feature service-feature-rescue">
-
+    <section class="service-feature service-feature-rescue"
+             id="rescue">
 
       <div class="service-feature-number">
         03
       </div>
 
-
       <div class="service-feature-copy">
 
-
         <p class="service-kicker">
+
           YOUR WEBSITE ISN'T DEAD
+
         </p>
 
-
         <h2>
+
           WEBSITE
+
           <span>
             rescue.
           </span>
-        </h2>
 
+        </h2>
 
         <p>
 
-          Sometimes the business is absolutely fine and the website
-          is the bit letting the side down.
+          Sometimes the business is absolutely fine
+          and the website is the bit letting the side down.
 
           Maybe it is outdated.
-          Maybe it was built years ago and nobody has touched it since.
-          Maybe it technically works but has the personality of a tax form.
+          Maybe it was built years ago and nobody
+          has touched it since.
+          Maybe it technically works but has the
+          personality of a tax form.
 
           That's fixable.
 
         </p>
 
+        <p>
+
+          And no, fixing your website doesn't always
+          mean throwing everything away and starting again.
+
+          If your existing website can be improved,
+          I'll discuss that option with you.
+
+        </p>
 
         <div class="rescue-before-after">
 
-
           <div class="rescue-box rescue-before">
 
-            <small>
-              BEFORE
-            </small>
+            <small>BEFORE</small>
 
-            <strong>
-              EXISTING SITE
-            </strong>
+            <strong>EXISTING SITE</strong>
 
             <p>
-              Cluttered, dated, confusing, generic or just not doing the business justice.
+
+              Cluttered, dated, confusing, generic
+              or just not doing you justice.
+
             </p>
 
           </div>
 
+          <div class="rescue-arrow"
+               aria-hidden="true">
 
-          <div class="rescue-arrow">
             →
-          </div>
 
+          </div>
 
           <div class="rescue-box rescue-after">
 
-            <small>
-              AFTER
-            </small>
+            <small>AFTER</small>
 
-            <strong>
-              SAME BUSINESS
-            </strong>
+            <strong>SAME PURPOSE</strong>
 
             <p>
-              Clearer structure, stronger identity and a website that finally fits.
+
+              Clearer structure, stronger identity
+              and a website that finally fits.
+
             </p>
 
           </div>
 
-
         </div>
-
 
       </div>
 
-
     </section>
 
+    <!-- SERVICE 04 — SUPPORT -->
 
-
-
-    <!-- ======================================================
-         SERVICE 04 — SUPPORT
-         ====================================================== -->
-
-    <section class="service-feature service-feature-support">
-
+    <section class="service-feature service-feature-support"
+             id="support">
 
       <div class="service-feature-number">
         04
       </div>
 
-
       <div class="service-feature-copy">
 
-
         <p class="service-kicker">
+
           BECAUSE LAUNCH ISN'T THE END
+
         </p>
 
-
         <h2>
+
           ONGOING
+
           <span>
             support.
           </span>
-        </h2>
 
+        </h2>
 
         <p>
 
-          Websites change because businesses change.
+          Websites change because life and businesses change.
 
           You might need wording updated, pages added,
-          images changed or help when something decides
-          to behave like an absolute dickhead for no obvious reason.
+          images changed, event details amended or help
+          when something decides to behave like an
+          absolute dickhead for no obvious reason.
 
         </p>
-
 
         <div class="support-stickers">
 
-          <span>
-            SMALL EDITS
-          </span>
+          <span>SMALL EDITS</span>
 
-          <span>
-            PAGE UPDATES
-          </span>
+          <span>PAGE UPDATES</span>
 
-          <span>
-            CONTENT CHANGES
-          </span>
+          <span>CONTENT CHANGES</span>
 
-          <span>
-            TROUBLESHOOTING
-          </span>
+          <span>EVENT UPDATES</span>
 
-          <span>
-            ONGOING HELP
-          </span>
+          <span>TROUBLESHOOTING</span>
+
+          <span>ONGOING HELP</span>
 
         </div>
 
-
       </div>
-
 
     </section>
 
+    <!-- WEBSITE AUDITS AND IMPROVEMENTS -->
 
+    <section class="nb-review-section"
+             id="website-audit">
 
+      <div class="nb-review-inner">
 
-    <!-- ======================================================
-         WHAT IS NOT INCLUDED
-         ====================================================== -->
+        <div class="nb-review-copy">
+
+          <span class="nb-service-kicker">
+
+            05 ◆ WEBSITE HEALTH & IMPROVEMENTS
+
+          </span>
+
+          <h2>
+
+            WHAT'S ACTUALLY
+
+            <span>wrong with your website?</span>
+
+          </h2>
+
+          <p>
+
+            You shouldn't have to commission an entirely
+            new website just to find out why your
+            existing one isn't working properly.
+
+          </p>
+
+          <p>
+
+            Website reviews can identify issues with
+            performance, mobile usability, search visibility,
+            accessibility, navigation and customer experience.
+
+          </p>
+
+          <p>
+
+            I can also review your existing hosting,
+            domain arrangements and ongoing website costs
+            using the information you provide.
+
+          </p>
+
+          <p>
+
+            Because paying for things you don't actually
+            need is nobody's idea of a good business strategy.
+
+          </p>
+
+          <a href="contact.html"
+             class="nb-review-link">
+
+            ENQUIRE ABOUT A WEBSITE REVIEW →
+
+          </a>
+
+        </div>
+
+        <div class="nb-review-options">
+
+          <article class="nb-review-card">
+
+            <span class="nb-review-label">
+
+              FREE ◆ COMING SOON
+
+            </span>
+
+            <h3>Website Health Check</h3>
+
+            <p>
+
+              An automated initial assessment highlighting
+              potential problems, website health scores
+              and general improvement opportunities.
+
+            </p>
+
+          </article>
+
+          <article class="nb-review-card">
+
+            <span class="nb-review-label">
+
+              PROFESSIONAL SERVICE
+
+            </span>
+
+            <h3>Detailed Website Audit</h3>
+
+            <p>
+
+              A more comprehensive personal review,
+              prioritised findings and tailored recommendations
+              explaining what needs improving and why.
+
+              Quoted according to the scope of the review.
+
+            </p>
+
+          </article>
+
+          <article class="nb-review-card">
+
+            <span class="nb-review-label">
+
+              PERSONALISED QUOTE
+
+            </span>
+
+            <h3>Let Me Fix It</h3>
+
+            <p>
+
+              Targeted improvements, technical fixes,
+              redesigns or a complete rebuild where needed.
+
+              No automatic assumption that you need
+              to replace everything.
+
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+      <p class="nb-service-note">
+
+        Website reviews identify improvement opportunities
+        within their agreed scope. They are not guarantees
+        of search rankings or formal security, accessibility
+        or legal compliance certification.
+
+      </p>
+
+    </section>
+
+    <!-- WHAT IS INCLUDED -->
 
     <section class="not-included-section">
 
-
       <div class="not-included-heading">
 
-
-        <p>
-          IMPORTANT BIT
-        </p>
-
+        <p>IMPORTANT BIT</p>
 
         <h2>
 
@@ -652,90 +1235,76 @@
 
         </h2>
 
-
       </div>
-
-
 
       <div class="not-included-grid">
 
-
         <div class="included-card">
 
-
-          <h3>
-            MY WORK
-          </h3>
-
+          <h3>MY WORK</h3>
 
           <p>
 
             Design, build, website rescue,
-            agreed revisions and support
-            according to the package or quote.
+            agreed revisions, functionality and support
+            according to your chosen package or quote.
+
+            Business websites, occasion websites and
+            personal projects have different requirements
+            and are priced accordingly.
 
           </p>
 
-
         </div>
-
-
 
         <div class="third-party-card">
 
-
-          <h3>
-            THIRD-PARTY COSTS
-          </h3>
-
+          <h3>THIRD-PARTY COSTS</h3>
 
           <p>
 
             Domains, hosting, premium apps,
             business email, ecommerce fees,
-            booking software and other subscriptions
-            are separate unless specifically agreed.
+            booking software, additional storage
+            and other subscriptions are separate
+            unless specifically agreed.
 
           </p>
 
+          <p>
+
+            Any included hosting period, renewal costs
+            or ongoing service charges will be made
+            clear before you commit.
+
+          </p>
 
         </div>
 
-
       </div>
-
-
 
       <p class="not-included-note">
 
         Wherever possible, third-party services should live in
 
         <strong>
+
           your own account and your own name.
+
         </strong>
 
-        Because nobody needs me becoming the reluctant middlewoman
-        for seventeen monthly subscriptions. 😂
+        Because nobody needs me becoming the reluctant
+        middlewoman for seventeen monthly subscriptions. 😂
 
       </p>
-
 
     </section>
 
-
-
-
-    <!-- ======================================================
-         CTA
-         ====================================================== -->
+    <!-- CTA -->
 
     <section class="services-bottom-cta">
 
-
-      <p>
-        GOT SOMETHING IN MIND?
-      </p>
-
+      <p>GOT SOMETHING IN MIND?</p>
 
       <h2>
 
@@ -747,176 +1316,157 @@
 
       </h2>
 
-
       <p>
 
-        New build, rebuild, rescue mission or something
-        you haven't quite worked out yet.
+        A new business, a wedding, a celebration,
+        a personal project, a rebuild, a rescue mission
+        or something you haven't quite worked out yet.
+
+        You don't need to have all the answers.
+        Tell me what you have in mind.
 
       </p>
 
+      <a href="contact.html"
+         class="btn btn-pink">
 
-      <a
-        href="contact.html"
-        class="btn btn-pink"
-      >
-        TELL ME WHAT YOU'RE BUILDING
+        TELL ME WHAT YOU'RE PLANNING
+
       </a>
-
 
     </section>
 
-
   </main>
 
-
-
-
-  <!-- ======================================================
-       FOOTER
-       ====================================================== -->
+  <!-- FOOTER -->
 
   <footer class="site-footer site-footer-expanded">
-
 
     <div class="footer-brand">
 
       <strong>
+
         NO BEIGE WEBSITES
+
       </strong>
 
       <span>
-        BESPOKE WEBSITES WITH PERSONALITY
+
+        FOR BUSINESS. FOR LIFE. WITH PERSONALITY.
+
       </span>
 
       <span>
-        © 2026 No Beige Websites
+
+        © <span id="footer-year">2026</span> No Beige Websites
+
       </span>
 
     </div>
 
+    <nav class="footer-nav"
+         aria-label="Footer navigation">
 
-    <nav
-      class="footer-nav"
-      aria-label="Footer navigation"
-    >
+      <a href="#business">BUSINESS WEBSITES</a>
 
-      <a href="services.html">
-        WHAT I DO
-      </a>
+      <a href="#weddings">WEDDING WEBSITES</a>
 
-      <a href="work.html">
-        THE WORK
-      </a>
+      <a href="#occasions">SPECIAL OCCASIONS</a>
 
-      <a href="pricing.html">
-        PRICING
-      </a>
+      <a href="#personal">PERSONAL WEBSITES</a>
 
-      <a href="about.html">
-        ABOUT
-      </a>
+      <a href="#community">CHARITIES & COMMUNITIES</a>
 
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
-      </a>
+      <a href="#memorial">MEMORIAL WEBSITES</a>
 
-      <a href="contact.html">
-        CONTACT
-      </a>
+      <a href="#website-audit">WEBSITE AUDITS</a>
+
+      <a href="work.html">THE WORK</a>
+
+      <a href="pricing.html">PRICING</a>
+
+      <a href="about.html">ABOUT</a>
+
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
+
+      <a href="contact.html">CONTACT</a>
 
     </nav>
 
+    <nav class="footer-legal"
+         aria-label="Legal navigation">
 
-    <nav
-      class="footer-legal"
-      aria-label="Legal navigation"
-    >
+      <a href="terms.html">TERMS & CONDITIONS</a>
 
-      <a href="terms.html">
-        TERMS & CONDITIONS
-      </a>
+      <a href="privacy.html">PRIVACY</a>
 
-      <a href="privacy.html">
-        PRIVACY
-      </a>
+      <a href="cookies.html">COOKIES</a>
 
-      <a href="cookies.html">
-        COOKIES
-      </a>
-
-      <a href="disclaimer.html">
-        DISCLAIMER
-      </a>
+      <a href="disclaimer.html">DISCLAIMER</a>
 
     </nav>
-
 
   </footer>
 
+  <!-- COOKIE CONSENT -->
 
-
-
-  <!-- ======================================================
-       COOKIE CONSENT
-       ====================================================== -->
-
-  <div
-    class="cookie-banner"
-    id="cookie-banner"
-    role="dialog"
-    aria-label="Cookie preferences"
-    aria-live="polite"
-    hidden
-  >
+  <div class="cookie-banner"
+       id="cookie-banner"
+       role="dialog"
+       aria-label="Cookie preferences"
+       aria-live="polite"
+       hidden>
 
     <div class="cookie-banner-copy">
 
       <strong>
+
         COOKIES. THE USEFUL KIND, NOT THE CHOCOLATE KIND. 🍪
+
       </strong>
 
       <p>
+
         I use analytics to see how people use No Beige Websites —
-        things like which pages get visited and how people found the site.
-        It helps me work out what's working and what's being completely ignored.
+        things like which pages get visited and how people
+        found the site.
+
+        It helps me work out what's working and what's
+        being completely ignored.
+
       </p>
 
       <a href="cookies.html">
+
         READ THE COOKIE POLICY
+
       </a>
 
     </div>
 
-
     <div class="cookie-banner-actions">
 
-      <button
-        type="button"
-        id="cookie-accept"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-accept"
+              class="cookie-btn">
+
         ACCEPT ANALYTICS
+
       </button>
 
-      <button
-        type="button"
-        id="cookie-reject"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-reject"
+              class="cookie-btn">
+
         NO THANKS
+
       </button>
 
     </div>
 
   </div>
 
-
-
-
-  <!-- ======================================================
-       MOBILE MENU
-       ====================================================== -->
+  <!-- MOBILE MENU -->
 
   <script>
 
@@ -926,30 +1476,76 @@
     const mobileMenu =
       document.querySelector('.mobile-menu');
 
-
     if (menuButton && mobileMenu) {
 
-      menuButton.addEventListener('click', () => {
+      function setMenuState(isOpen) {
 
-        const isOpen =
-          mobileMenu.classList.toggle('is-open');
+        mobileMenu.classList.toggle('is-open', isOpen);
 
-        menuButton.classList.toggle(
-          'is-open',
-          isOpen
-        );
+        menuButton.classList.toggle('is-open', isOpen);
 
         menuButton.setAttribute(
           'aria-expanded',
-          isOpen ? 'true' : 'false'
+          String(isOpen)
         );
+
+        menuButton.setAttribute(
+          'aria-label',
+          isOpen
+            ? 'Close navigation menu'
+            : 'Open navigation menu'
+        );
+
+      }
+
+      menuButton.addEventListener('click', () => {
+
+        setMenuState(
+          !mobileMenu.classList.contains('is-open')
+        );
+
+      });
+
+      mobileMenu.querySelectorAll('a').forEach(link => {
+
+        link.addEventListener('click', () => {
+
+          setMenuState(false);
+
+        });
+
+      });
+
+      document.addEventListener('keydown', event => {
+
+        if (
+          event.key === 'Escape' &&
+          mobileMenu.classList.contains('is-open')
+        ) {
+
+          setMenuState(false);
+
+          menuButton.focus();
+
+        }
 
       });
 
     }
 
-  </script>
+    // AUTOMATIC FOOTER YEAR
 
+    const footerYear =
+      document.getElementById('footer-year');
+
+    if (footerYear) {
+
+      footerYear.textContent =
+        new Date().getFullYear();
+
+    }
+
+  </script>
 
 </body>
 
