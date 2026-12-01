@@ -5,45 +5,126 @@
 
   <meta charset="UTF-8">
 
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-  <meta
-    name="description"
-    content="Contact No Beige Websites about a new website, redesign, website rescue or ongoing support."
-  >
+  <meta name="description"
+        content="Contact No Beige Websites about business websites, wedding websites, special occasions, personal projects, charities, memorial websites, website audits, redesigns and support.">
 
-  <title>
-    Contact | No Beige Websites
-  </title>
-
+  <title>Contact & Project Enquiries | No Beige Websites</title>
 
   <!-- GOOGLE FONTS -->
 
-  <link
-    rel="preconnect"
-    href="https://fonts.googleapis.com"
-  >
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
 
-  <link
-    rel="preconnect"
-    href="https://fonts.gstatic.com"
-    crossorigin
-  >
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
+        rel="stylesheet">
 
+  <link rel="stylesheet" href="style.css?v=11">
 
-  <link
-    rel="stylesheet"
-    href="style.css?v=11"
-  >
+  <!-- ADDITIONAL CONTACT STYLING -->
 
+  <style>
+
+    .nb-contact-field-note {
+      display: block;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 12px;
+      line-height: 1.6;
+      margin-top: 7px;
+      color: inherit;
+    }
+
+    .nb-contact-privacy {
+      padding: 18px;
+      margin: 10px 0 20px;
+      background: #fff8ed;
+      color: #242124;
+      border: 1px solid #242124;
+      font-size: 12px;
+      line-height: 1.7;
+    }
+
+    .nb-contact-privacy a {
+      color: #9e2353;
+      font-weight: 800;
+      text-decoration: underline;
+    }
+
+    .nb-contact-optional {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: .5px;
+    }
+
+    .nb-contact-category-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 25px 0;
+    }
+
+    .nb-contact-category-links a {
+      display: inline-block;
+      padding: 10px 14px;
+      background: #fff8ed;
+      color: #242124;
+      border: 2px solid #242124;
+      font-size: 11px;
+      font-weight: 900;
+      text-decoration: none;
+      letter-spacing: .5px;
+    }
+
+    .nb-contact-category-links a:hover {
+      background: #ffd3df;
+    }
+
+    .nb-contact-category-links a:focus-visible,
+    .nb-contact-privacy a:focus-visible {
+      outline: 3px solid currentColor;
+      outline-offset: 4px;
+    }
+
+    .nb-contact-sensitive-note {
+      margin-top: 30px;
+      padding: 20px;
+      background: #e9edf1;
+      color: #242124;
+      border-left: 4px solid #242124;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .nb-contact-sensitive-note strong {
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .nb-contact-sensitive-note p {
+      margin: 0;
+    }
+
+    .contact-field input[type="date"] {
+      width: 100%;
+      box-sizing: border-box;
+      min-width: 0;
+    }
+
+    #project-enquiry {
+      scroll-margin-top: 120px;
+    }
+
+    .contact-field[hidden] {
+      display: none !important;
+    }
+
+  </style>
 
   <!-- COOKIE CONSENT + GOOGLE ANALYTICS -->
 
@@ -51,680 +132,1306 @@
 
 </head>
 
-
-
 <body>
 
-
-  <!-- ======================================================
-       HEADER
-       ====================================================== -->
+  <!-- HEADER -->
 
   <header class="site-header">
 
+    <a href="index.html"
+       class="header-logo"
+       aria-label="No Beige Websites home">
 
-    <a
-      href="index.html"
-      class="header-logo"
-      aria-label="No Beige Websites home"
-    >
-
-      <img
-        src="images/logono.png"
-        alt="No Beige Websites"
-      >
+      <img src="images/logono.png"
+           alt="No Beige Websites">
 
     </a>
-
-
 
     <!-- DESKTOP NAVIGATION -->
 
-    <nav class="main-nav">
+    <nav class="main-nav"
+         aria-label="Main navigation">
 
-      <a href="index.html">
-        HOME
-      </a>
+      <a href="index.html">HOME</a>
 
-      <a href="services.html">
-        WHAT I DO
-      </a>
+      <a href="services.html">WHAT I DO</a>
 
-      <a href="work.html">
-        THE WORK
-      </a>
+      <a href="services.html#website-types">WHO IT'S FOR</a>
 
-      <a href="pricing.html">
-        PRICING
-      </a>
+      <a href="work.html">THE WORK</a>
 
-      <a href="about.html">
-        WHO THE HELL AM I?
-      </a>
+      <a href="pricing.html">PRICING</a>
 
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
-      </a>
+      <a href="about.html">ABOUT</a>
 
-      <a
-        href="contact.html"
-        class="active"
-      >
-        CONTACT
-      </a>
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
+
+      <a href="contact.html"
+         class="active"
+         aria-current="page">CONTACT</a>
 
     </nav>
-
-
 
     <!-- MOBILE MENU BUTTON -->
 
-    <button
-      class="mobile-menu-toggle"
-      type="button"
-      aria-label="Open navigation menu"
-      aria-expanded="false"
-      aria-controls="mobile-menu"
-    >
+    <button class="mobile-menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu">
+
       <span></span>
       <span></span>
       <span></span>
+
     </button>
-
-
 
     <!-- MOBILE NAVIGATION -->
 
-    <nav
-      class="mobile-menu"
-      id="mobile-menu"
-      aria-label="Mobile navigation"
-    >
+    <nav class="mobile-menu"
+         id="mobile-menu"
+         aria-label="Mobile navigation">
 
-      <a href="index.html">
-        HOME
-      </a>
+      <a href="index.html">HOME</a>
+      <a href="services.html">WHAT I DO</a>
+      <a href="services.html#website-types">WHO IT'S FOR</a>
+      <a href="services.html#weddings">WEDDING WEBSITES</a>
+      <a href="services.html#occasions">SPECIAL OCCASIONS</a>
+      <a href="services.html#personal">PERSONAL WEBSITES</a>
+      <a href="services.html#community">CHARITIES & COMMUNITIES</a>
+      <a href="services.html#memorial">MEMORIAL WEBSITES</a>
+      <a href="services.html#website-audit">WEBSITE AUDITS</a>
+      <a href="work.html">THE WORK</a>
+      <a href="pricing.html">PRICING</a>
+      <a href="about.html">WHO THE HELL AM I?</a>
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
 
-      <a href="services.html">
-        WHAT I DO
-      </a>
-
-      <a href="work.html">
-        THE WORK
-      </a>
-
-      <a href="pricing.html">
-        PRICING
-      </a>
-
-      <a href="about.html">
-        WHO THE HELL AM I?
-      </a>
-
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
-      </a>
-
-      <a
-        href="contact.html"
-        class="active"
-      >
-        CONTACT
-      </a>
+      <a href="contact.html"
+         class="active"
+         aria-current="page">CONTACT</a>
 
     </nav>
 
+    <a href="#project-enquiry"
+       class="header-cta">
 
-
-    <a
-      href="contact.html"
-      class="header-cta"
-    >
       LET'S TALK
       <span>→</span>
-    </a>
 
+    </a>
 
   </header>
 
-
-
-
   <main>
 
-
-    <!-- ======================================================
-         CONTACT HERO
-         ====================================================== -->
+    <!-- CONTACT HERO -->
 
     <section class="contact-page-hero">
 
-
       <div class="contact-hero-copy">
-
 
         <p class="contact-eyebrow">
 
-          NEW WEBSITE
+          BUSINESS
 
           <span>◆</span>
 
-          REDESIGN
+          LIFE
 
           <span>◆</span>
 
-          RESCUE MISSION
+          SOMETHING DIFFERENT
 
         </p>
-
-
 
         <h1>
 
           LET'S
 
-          <span>
-            TALK.
-          </span>
+          <span>TALK.</span>
 
         </h1>
-
-
 
         <p class="contact-intro">
 
           Tell me what you're building,
+          what you're celebrating,
           what you've already got,
-          or what is currently driving you absolutely mad.
+          or what is currently driving you
+          absolutely mad.
+
+          Whether it's a new business,
+          your wedding, a personal project,
+          a community organisation or a website
+          that needs rescuing, let's talk about it.
 
           You do not need a perfect brief.
           You just need somewhere to start.
 
         </p>
 
-
-
         <p class="contact-hand-note">
-          “I have no idea what I need” is a perfectly valid opening sentence. 😂
-        </p>
 
+          “I have no idea what I need”
+          is a perfectly valid opening sentence. 😂
+
+        </p>
 
       </div>
 
-
-
       <div class="contact-hero-art">
-
 
         <div class="contact-note-card">
 
-          <span>
-            START HERE:
-          </span>
+          <span>START HERE:</span>
 
           <strong>
-            WHAT ARE YOU TRYING TO FIX?
+
+            WHAT ARE WE MAKING?
+
           </strong>
 
           <em>
+
             We'll work out the rest.
+
           </em>
 
         </div>
 
-
       </div>
-
 
     </section>
 
+    <!-- CONTACT MAIN -->
 
-
-
-    <!-- ======================================================
-         CONTACT MAIN
-         ====================================================== -->
-
-    <section class="contact-main-section">
-
+    <section class="contact-main-section"
+             id="project-enquiry">
 
       <div class="contact-main-grid">
 
-
-        <!-- CONTACT INFO -->
+        <!-- CONTACT INFORMATION -->
 
         <div class="contact-info-panel">
 
-
           <p class="contact-section-kicker">
-            BEFORE YOU WRITE A NOVEL
-          </p>
 
+            BEFORE YOU WRITE A NOVEL
+
+          </p>
 
           <h2>
 
             JUST TELL ME
 
             <span>
+
               THE IMPORTANT BITS.
+
             </span>
 
           </h2>
-
 
           <p class="contact-info-intro">
 
             I don't need a 47-page project specification.
 
-            A rough idea of what you're trying to achieve,
-            where you're currently at and what you need help with
-            is enough to get the conversation started.
+            A rough idea of what you're trying
+            to achieve, where you're currently at
+            and what you need help with is enough
+            to get the conversation started.
 
           </p>
 
-
-
           <div class="contact-prompt-list">
 
-
             <article>
 
-              <span>
-                01
-              </span>
+              <span>01</span>
 
               <div>
 
                 <strong>
-                  WHAT'S THE BUSINESS?
+
+                  WHAT'S THE PROJECT?
+
                 </strong>
 
                 <p>
-                  Tell me what you actually do.
+
+                  A business, wedding, celebration,
+                  personal website, community project,
+                  remembrance website or something
+                  completely different?
+
                 </p>
 
               </div>
 
             </article>
 
-
-
             <article>
 
-              <span>
-                02
-              </span>
+              <span>02</span>
 
               <div>
 
                 <strong>
+
                   WHAT DO YOU NEED?
+
                 </strong>
 
                 <p>
-                  New website, redesign, rescue, support or “honestly, no idea”.
+
+                  A brand-new website, redesign,
+                  website audit, technical fixes,
+                  ongoing support or
+                  “honestly, no idea”.
+
                 </p>
 
               </div>
 
             </article>
 
-
-
             <article>
 
-              <span>
-                03
-              </span>
+              <span>03</span>
 
               <div>
 
                 <strong>
-                  WHAT'S WRONG NOW?
+
+                  WHAT ARE WE WORKING WITH?
+
                 </strong>
 
                 <p>
-                  If you already have a site, tell me what isn't working for you.
+
+                  Existing websites, photographs,
+                  ideas, colours, branding or
+                  absolutely nothing yet.
+
+                  Starting from scratch is fine too.
+
                 </p>
 
               </div>
 
             </article>
 
-
-
             <article>
 
-              <span>
-                04
-              </span>
+              <span>04</span>
 
               <div>
 
                 <strong>
+
                   ANYTHING ELSE?
+
                 </strong>
 
                 <p>
-                  Deadlines, weird requirements, functionality or anything you think matters.
+
+                  Wedding dates, launch deadlines,
+                  budgets, unusual requirements,
+                  functionality or anything else
+                  you think matters.
+
                 </p>
 
               </div>
 
             </article>
-
 
           </div>
 
+          <!-- QUICK CATEGORY LINKS -->
+
+          <div class="nb-contact-category-links">
+
+            <a href="services.html#business">
+              BUSINESS
+            </a>
+
+            <a href="services.html#weddings">
+              WEDDINGS
+            </a>
+
+            <a href="services.html#occasions">
+              OCCASIONS
+            </a>
+
+            <a href="services.html#personal">
+              PERSONAL
+            </a>
+
+            <a href="services.html#community">
+              COMMUNITY
+            </a>
+
+            <a href="services.html#memorial">
+              MEMORIALS
+            </a>
+
+            <a href="services.html#website-audit">
+              WEBSITE AUDITS
+            </a>
+
+          </div>
+
+          <!-- SENSITIVE PROJECTS -->
+
+          <div class="nb-contact-sensitive-note">
+
+            <strong>
+
+              SOME PROJECTS ARE MORE PERSONAL THAN OTHERS.
+
+            </strong>
+
+            <p>
+
+              If you're enquiring about a memorial
+              or remembrance website, there's no
+              expectation to share everything
+              straight away.
+
+              Tell me as much or as little as
+              you're comfortable with.
+
+              We can discuss the details at your pace.
+
+            </p>
+
+          </div>
 
         </div>
 
-
-
-
-        <!-- FORM -->
+        <!-- CONTACT FORM -->
 
         <div class="contact-form-wrap">
 
-
           <div class="contact-form-card">
 
-
             <p class="contact-form-kicker">
+
               PROJECT ENQUIRY
+
             </p>
 
+            <h2>SAY HELLO.</h2>
 
-            <h2>
-              SAY HELLO.
-            </h2>
+            <form class="contact-form"
+                  id="contact-form"
+                  action="https://formspree.io/f/xwlknjkp"
+                  method="post">
 
+              <!-- EMAIL SUBJECT -->
 
+              <input type="hidden"
+                     name="_subject"
+                     value="New No Beige Websites Enquiry">
 
-            <form
-              class="contact-form"
-              action="https://formspree.io/f/xwlknjkp"
-              method="post"
-            >
-
+              <!-- NAME -->
 
               <div class="contact-field">
 
                 <label for="name">
+
                   YOUR NAME
+
                 </label>
 
-                <input
-                  type="text"
-                  id="name"
-                  name="Name"
-                  required
-                >
+                <input type="text"
+                       id="name"
+                       name="Name"
+                       autocomplete="name"
+                       maxlength="150"
+                       required>
 
               </div>
 
-
+              <!-- EMAIL -->
 
               <div class="contact-field">
 
                 <label for="email">
+
                   EMAIL
+
                 </label>
 
-                <input
-                  type="email"
-                  id="email"
-                  name="Email"
-                  required
-                >
+                <input type="email"
+                       id="email"
+                       name="Email"
+                       autocomplete="email"
+                       maxlength="254"
+                       required>
 
               </div>
 
+              <!-- PROJECT CATEGORY -->
 
+              <div class="contact-field">
+
+                <label for="category">
+
+                  WHAT KIND OF PROJECT IS IT?
+
+                </label>
+
+                <select id="category"
+                        name="Website Category"
+                        required>
+
+                  <option value="">
+
+                    Choose your project type
+
+                  </option>
+
+                  <optgroup label="Business">
+
+                    <option value="Startup or new business">
+                      Startup / new business
+                    </option>
+
+                    <option value="Existing business">
+                      Existing business
+                    </option>
+
+                    <option value="Sole trader or freelancer">
+                      Sole trader / freelancer
+                    </option>
+
+                    <option value="Ecommerce">
+                      Ecommerce / online shop
+                    </option>
+
+                  </optgroup>
+
+                  <optgroup label="Weddings and occasions">
+
+                    <option value="Wedding website">
+                      Wedding website
+                    </option>
+
+                    <option value="Birthday website">
+                      Birthday celebration
+                    </option>
+
+                    <option value="Anniversary website">
+                      Anniversary celebration
+                    </option>
+
+                    <option value="Baby shower">
+                      Baby shower
+                    </option>
+
+                    <option value="Christening or naming ceremony">
+                      Christening / naming ceremony
+                    </option>
+
+                    <option value="Engagement celebration">
+                      Engagement celebration
+                    </option>
+
+                    <option value="Family reunion">
+                      Family reunion
+                    </option>
+
+                    <option value="Graduation or retirement">
+                      Graduation / retirement
+                    </option>
+
+                    <option value="Other special occasion">
+                      Other special occasion
+                    </option>
+
+                  </optgroup>
+
+                  <optgroup label="Personal and creative">
+
+                    <option value="Personal website">
+                      Personal website
+                    </option>
+
+                    <option value="Author or book website">
+                      Author / book website
+                    </option>
+
+                    <option value="Creative portfolio">
+                      Creative portfolio
+                    </option>
+
+                    <option value="Photography website">
+                      Photography website
+                    </option>
+
+                    <option value="Music or performer website">
+                      Music / performer website
+                    </option>
+
+                    <option value="Online CV">
+                      Online CV / professional portfolio
+                    </option>
+
+                    <option value="Blog or hobby website">
+                      Blog / hobby website
+                    </option>
+
+                  </optgroup>
+
+                  <optgroup label="Charities and communities">
+
+                    <option value="Charity or nonprofit">
+                      Charity / nonprofit
+                    </option>
+
+                    <option value="Community interest company">
+                      Community interest company
+                    </option>
+
+                    <option value="Community group">
+                      Community group
+                    </option>
+
+                    <option value="Club or society">
+                      Club / society
+                    </option>
+
+                    <option value="Gaming community">
+                      Gaming community
+                    </option>
+
+                    <option value="Fundraising project">
+                      Fundraising project
+                    </option>
+
+                    <option value="Make Good Loud">
+                      Make Good Loud enquiry
+                    </option>
+
+                  </optgroup>
+
+                  <optgroup label="Remembrance">
+
+                    <option value="Memorial website">
+                      Memorial / remembrance website
+                    </option>
+
+                  </optgroup>
+
+                  <optgroup label="Existing website services">
+
+                    <option value="Free website health check interest">
+                      Free website health check — coming soon
+                    </option>
+
+                    <option value="Professional website audit">
+                      Professional website audit
+                    </option>
+
+                    <option value="Website cost review">
+                      Hosting and website cost review
+                    </option>
+
+                    <option value="Website rescue">
+                      Website rescue
+                    </option>
+
+                    <option value="Website support">
+                      Website support
+                    </option>
+
+                  </optgroup>
+
+                  <optgroup label="Something different">
+
+                    <option value="Custom project">
+                      Something completely different
+                    </option>
+
+                    <option value="Not sure">
+                      Not sure yet
+                    </option>
+
+                  </optgroup>
+
+                </select>
+
+              </div>
+
+              <!-- BUSINESS OR PROJECT NAME -->
 
               <div class="contact-field">
 
                 <label for="business">
-                  BUSINESS / PROJECT
+
+                  BUSINESS / PROJECT / EVENT NAME
+
+                  <span class="nb-contact-optional">
+                    (OPTIONAL)
+                  </span>
+
                 </label>
 
-                <input
-                  type="text"
-                  id="business"
-                  name="Business"
-                >
+                <input type="text"
+                       id="business"
+                       name="Business"
+                       maxlength="200"
+                       placeholder="Your business, project or event">
 
               </div>
 
-
+              <!-- SERVICE REQUIRED -->
 
               <div class="contact-field">
 
                 <label for="help">
+
                   WHAT DO YOU NEED HELP WITH?
+
                 </label>
 
-                <select
-                  id="help"
-                  name="Project Type"
-                >
+                <select id="help"
+                        name="Project Type">
 
                   <option value="">
+
                     Pick one if you know
+
                   </option>
 
                   <option value="New website">
+
                     New website
+
                   </option>
 
                   <option value="Website redesign">
+
                     Website redesign
+
                   </option>
 
                   <option value="Website rescue">
+
                     Website rescue
+
+                  </option>
+
+                  <option value="Professional website audit">
+
+                    Professional website audit
+
+                  </option>
+
+                  <option value="Free health check interest">
+
+                    Free health check — register interest
+
+                  </option>
+
+                  <option value="Hosting and domain review">
+
+                    Hosting and domain review
+
+                  </option>
+
+                  <option value="Website improvements">
+
+                    Website improvements
+
+                  </option>
+
+                  <option value="Technical fixes">
+
+                    Technical fixes
+
                   </option>
 
                   <option value="Ongoing support">
+
                     Ongoing support
+
+                  </option>
+
+                  <option value="Additional functionality">
+
+                    Additional functionality
+
+                  </option>
+
+                  <option value="General enquiry">
+
+                    General enquiry
+
                   </option>
 
                   <option value="Not sure">
+
                     Not sure yet
+
                   </option>
 
                 </select>
 
               </div>
 
+              <!-- PACKAGE INTEREST -->
 
+              <div class="contact-field"
+                   id="package-field">
 
-              <div class="contact-field">
+                <label for="package">
 
-                <label for="website">
-                  CURRENT WEBSITE
+                  PACKAGE YOU'RE INTERESTED IN
+
+                  <span class="nb-contact-optional">
+                    (OPTIONAL)
+                  </span>
+
                 </label>
 
-                <input
-                  type="url"
-                  id="website"
-                  name="Current Website"
-                  placeholder="https://"
-                >
+                <select id="package"
+                        name="Package Interest">
+
+                  <option value="">
+
+                    Not decided yet
+
+                  </option>
+
+                  <optgroup label="Business packages">
+
+                    <option value="The One">
+                      The One
+                    </option>
+
+                    <option value="The Business">
+                      The Business
+                    </option>
+
+                    <option value="The Bigger Beast">
+                      The Bigger Beast
+                    </option>
+
+                  </optgroup>
+
+                  <optgroup label="Wedding packages - coming soon">
+
+                    <option value="Wedding Essential">
+                      Wedding — The Essential
+                    </option>
+
+                    <option value="Wedding Signature">
+                      Wedding — The Signature
+                    </option>
+
+                    <option value="Wedding Luxe">
+                      Wedding — The Luxe
+                    </option>
+
+                  </optgroup>
+
+                  <optgroup label="Occasion packages">
+
+                    <option value="The Celebration">
+                      The Celebration
+                    </option>
+
+                    <option value="The Gathering">
+                      The Gathering
+                    </option>
+
+                    <option value="The Memories">
+                      The Memories
+                    </option>
+
+                  </optgroup>
+
+                  <optgroup label="Personal packages">
+
+                    <option value="The Personal">
+                      The Personal
+                    </option>
+
+                    <option value="The Portfolio">
+                      The Portfolio
+                    </option>
+
+                    <option value="The Creator">
+                      The Creator
+                    </option>
+
+                  </optgroup>
+
+                  <optgroup label="Other services">
+
+                    <option value="Community and Nonprofit">
+                      Community & Nonprofit
+                    </option>
+
+                    <option value="Make Good Loud">
+                      Make Good Loud
+                    </option>
+
+                    <option value="In Loving Memory">
+                      In Loving Memory
+                    </option>
+
+                    <option value="Website Health Check">
+                      Free Website Health Check — coming soon
+                    </option>
+
+                    <option value="Detailed Website Audit">
+                      Detailed Website Audit
+                    </option>
+
+                    <option value="Let Me Fix It">
+                      Let Me Fix It
+                    </option>
+
+                    <option value="Website Rescue">
+                      Website Rescue
+                    </option>
+
+                    <option value="Ongoing Support">
+                      Ongoing Support
+                    </option>
+
+                    <option value="Custom Quote">
+                      Custom quote
+                    </option>
+
+                  </optgroup>
+
+                </select>
+
+                <small class="nb-contact-field-note">
+
+                  Not sure which package suits you?
+
+                  <a href="pricing.html">
+                    Have a look at the options here.
+                  </a>
+
+                </small>
 
               </div>
 
+              <!-- EXISTING WEBSITE -->
 
+              <div class="contact-field"
+                   id="website-field">
+
+                <label for="website">
+
+                  CURRENT WEBSITE
+
+                  <span class="nb-contact-optional">
+                    (IF YOU HAVE ONE)
+                  </span>
+
+                </label>
+
+                <input type="url"
+                       id="website"
+                       name="Current Website"
+                       maxlength="2048"
+                       placeholder="https://">
+
+              </div>
+
+              <!-- EVENT DATE -->
+
+              <div class="contact-field"
+                   id="event-date-field">
+
+                <label for="event-date">
+
+                  WEDDING OR EVENT DATE
+
+                  <span class="nb-contact-optional">
+                    (IF APPLICABLE)
+                  </span>
+
+                </label>
+
+                <input type="date"
+                       id="event-date"
+                       name="Event Date">
+
+                <small class="nb-contact-field-note">
+
+                  Only needed if your website is
+                  connected to a particular event.
+
+                </small>
+
+              </div>
+
+              <!-- REQUIRED LAUNCH DATE -->
+
+              <div class="contact-field">
+
+                <label for="deadline">
+
+                  IDEAL WEBSITE LAUNCH DATE
+
+                  <span class="nb-contact-optional">
+                    (OPTIONAL)
+                  </span>
+
+                </label>
+
+                <input type="date"
+                       id="deadline"
+                       name="Preferred Launch Date">
+
+                <small class="nb-contact-field-note">
+
+                  This helps me understand your
+                  timescale. Availability and
+                  delivery dates will be confirmed
+                  separately.
+
+                </small>
+
+              </div>
+
+              <!-- BUDGET -->
+
+              <div class="contact-field">
+
+                <label for="budget">
+
+                  ROUGH BUDGET
+
+                  <span class="nb-contact-optional">
+                    (OPTIONAL)
+                  </span>
+
+                </label>
+
+                <select id="budget"
+                        name="Estimated Budget">
+
+                  <option value="">
+
+                    Prefer not to say / not sure
+
+                  </option>
+
+                  <option value="Under £100">
+                    Under £100
+                  </option>
+
+                  <option value="£100 - £249">
+                    £100 – £249
+                  </option>
+
+                  <option value="£250 - £499">
+                    £250 – £499
+                  </option>
+
+                  <option value="£500 - £999">
+                    £500 – £999
+                  </option>
+
+                  <option value="£1000 - £1499">
+                    £1,000 – £1,499
+                  </option>
+
+                  <option value="£1500 - £2499">
+                    £1,500 – £2,499
+                  </option>
+
+                  <option value="£2500 - £4999">
+                    £2,500 – £4,999
+                  </option>
+
+                  <option value="£5000 or more">
+                    £5,000 or more
+                  </option>
+
+                  <option value="Flexible budget">
+                    Flexible — depends on the project
+                  </option>
+
+                  <option value="Need advice">
+                    I need advice on costs
+                  </option>
+
+                </select>
+
+                <small class="nb-contact-field-note">
+
+                  This isn't an invitation for me
+                  to magically charge your entire budget.
+
+                  It helps me recommend a realistic
+                  project scope.
+
+                </small>
+
+              </div>
+
+              <!-- MESSAGE -->
 
               <div class="contact-field">
 
                 <label for="message">
-                  TELL ME WHAT'S GOING ON
+
+                  TELL ME WHAT YOU HAVE IN MIND
+
                 </label>
 
-                <textarea
-                  id="message"
-                  name="Message"
-                  rows="8"
-                  required
-                  placeholder="New site, old site, disaster site... tell me what you're dealing with."
-                ></textarea>
+                <textarea id="message"
+                          name="Message"
+                          rows="8"
+                          maxlength="10000"
+                          required
+                          placeholder="Tell me a little about your business, wedding, celebration, personal project or existing website. What would you love it to do?"></textarea>
+
+                <small class="nb-contact-field-note">
+
+                  Please don't include passwords,
+                  payment details, guest lists,
+                  medical information or other
+                  confidential personal information
+                  in your initial enquiry.
+
+                </small>
 
               </div>
 
+              <!-- REFERRAL SOURCE -->
 
+              <div class="contact-field">
 
-              <button
-                type="submit"
-                class="contact-submit"
-              >
+                <label for="source">
+
+                  HOW DID YOU FIND ME?
+
+                  <span class="nb-contact-optional">
+                    (OPTIONAL)
+                  </span>
+
+                </label>
+
+                <select id="source"
+                        name="Referral Source">
+
+                  <option value="">
+                    Select if you remember
+                  </option>
+
+                  <option value="Google">
+                    Google / search engine
+                  </option>
+
+                  <option value="Facebook">
+                    Facebook
+                  </option>
+
+                  <option value="Instagram">
+                    Instagram
+                  </option>
+
+                  <option value="Pinterest">
+                    Pinterest
+                  </option>
+
+                  <option value="LinkedIn">
+                    LinkedIn
+                  </option>
+
+                  <option value="Wedding group or directory">
+                    Wedding group / directory
+                  </option>
+
+                  <option value="Recommendation">
+                    Personal recommendation
+                  </option>
+
+                  <option value="Existing client website">
+                    Another website built by No Beige
+                  </option>
+
+                  <option value="Other">
+                    Somewhere else
+                  </option>
+
+                </select>
+
+              </div>
+
+              <!-- PRIVACY INFORMATION -->
+
+              <div class="nb-contact-privacy">
+
+                <strong>
+
+                  A QUICK WORD ABOUT YOUR INFORMATION.
+
+                </strong>
+
+                <p>
+
+                  The information you provide is used
+                  to respond to your enquiry, discuss
+                  your requirements and prepare a quote
+                  where appropriate.
+
+                  This form is processed through
+                  Formspree.
+
+                  Your enquiry does not automatically
+                  subscribe you to marketing emails.
+
+                </p>
+
+                <p>
+
+                  For information about how your
+                  personal data is handled, please read
+                  the
+
+                  <a href="privacy.html">
+                    Privacy Policy.
+                  </a>
+
+                </p>
+
+              </div>
+
+              <!-- SUBMIT -->
+
+              <button type="submit"
+                      class="contact-submit">
+
                 SEND THE THING →
-              </button>
 
+              </button>
 
             </form>
 
+            <!-- ALTERNATIVE CONTACT -->
 
             <p class="contact-form-small">
 
               Prefer email?
 
               <a href="mailto:nobeigewebsites@gmail.com">
+
                 nobeigewebsites@gmail.com
+
               </a>
 
               <br><br>
 
-              No Beige Websites is owned and operated by Shelley Gottfried.
+              No Beige Websites is owned and
+              operated by Shelley Gottfried.
 
             </p>
 
-
           </div>
-
 
         </div>
 
-
       </div>
-
 
     </section>
 
-
-
-
-    <!-- ======================================================
-         WHAT HAPPENS NEXT
-         ====================================================== -->
+    <!-- WHAT HAPPENS NEXT -->
 
     <section class="contact-next-section">
 
-
       <div class="contact-section-heading">
 
-
-        <p>
-          THEN WHAT?
-        </p>
-
+        <p>THEN WHAT?</p>
 
         <h2>
 
           WHAT HAPPENS
 
-          <span>
-            NEXT.
-          </span>
+          <span>NEXT.</span>
 
         </h2>
 
-
       </div>
-
-
 
       <div class="contact-next-grid">
 
-
         <article>
 
-          <span>
-            01
-          </span>
+          <span>01</span>
 
-          <h3>
-            I READ YOUR MESSAGE
-          </h3>
+          <h3>I READ YOUR MESSAGE</h3>
 
           <p>
 
             Radical concept, I know.
 
-            I look at what you're asking for and whether it's something I can help with.
+            I look at what you're asking for,
+            what you're trying to achieve and
+            whether it's something I can help with.
 
           </p>
 
         </article>
 
-
-
         <article>
 
-          <span>
-            02
-          </span>
+          <span>02</span>
 
-          <h3>
-            WE TALK IT THROUGH
-          </h3>
+          <h3>WE TALK IT THROUGH</h3>
 
           <p>
 
             If I need more information, I'll ask.
 
-            No expectation that you arrive knowing every technical detail.
+            No expectation that you arrive
+            knowing every technical detail.
 
           </p>
 
         </article>
 
-
-
         <article>
 
-          <span>
-            03
-          </span>
+          <span>03</span>
 
-          <h3>
-            YOU GET A QUOTE
-          </h3>
+          <h3>YOU GET A QUOTE</h3>
 
           <p>
 
-            Once the scope is clear, you get a proper price
-            and explanation of what's included.
+            Once the scope is clear, you get
+            a proper price and explanation
+            of what's included, any additional
+            costs and the proposed timescale.
 
           </p>
 
         </article>
 
-
-
         <article>
 
-          <span>
-            04
-          </span>
+          <span>04</span>
 
-          <h3>
-            WE DECIDE IF IT'S A FIT
-          </h3>
+          <h3>WE DECIDE IF IT'S A FIT</h3>
 
           <p>
 
             No weird pressure tactics.
+
+            No obligation just because
+            you've asked for a quote.
 
             If we're both happy, we move forward.
 
@@ -732,307 +1439,342 @@
 
         </article>
 
-
       </div>
-
 
     </section>
 
-
-
-
-    <!-- ======================================================
-         CONTACT OPTIONS
-         ====================================================== -->
+    <!-- CONTACT OPTIONS -->
 
     <section class="contact-options-section">
 
-
       <div class="contact-options-copy">
 
-
-        <p>
-          OTHER USEFUL STUFF
-        </p>
-
+        <p>OTHER USEFUL STUFF</p>
 
         <h2>
 
           NOT READY TO
 
-          <span>
-            EMAIL YET?
-          </span>
+          <span>EMAIL YET?</span>
 
         </h2>
 
-
       </div>
-
-
 
       <div class="contact-options-grid">
 
+        <a href="services.html"
+           class="contact-option-card">
 
-        <a
-          href="services.html"
-          class="contact-option-card"
-        >
-
-          <span>
-            →
-          </span>
+          <span>→</span>
 
           <strong>
+
             SEE WHAT I DO
+
           </strong>
 
           <p>
-            Design, build, rescue and support.
+
+            Websites for businesses, life,
+            creativity and communities.
+
           </p>
 
         </a>
 
+        <a href="work.html"
+           class="contact-option-card">
 
-
-        <a
-          href="work.html"
-          class="contact-option-card"
-        >
-
-          <span>
-            →
-          </span>
+          <span>→</span>
 
           <strong>
+
             SEE THE WORK
+
           </strong>
 
           <p>
-            Different businesses. Different websites.
+
+            Different projects.
+            Different personalities.
+            Different websites.
+
           </p>
 
         </a>
 
+        <a href="pricing.html"
+           class="contact-option-card">
 
-
-        <a
-          href="pricing.html"
-          class="contact-option-card"
-        >
-
-          <span>
-            →
-          </span>
+          <span>→</span>
 
           <strong>
+
             CHECK PRICING
+
           </strong>
 
           <p>
-            Starting points, payment and what costs extra.
+
+            Packages, starting prices,
+            payment and what costs extra.
+
           </p>
 
         </a>
 
+        <a href="services.html#website-audit"
+           class="contact-option-card">
+
+          <span>→</span>
+
+          <strong>
+
+            WEBSITE HEALTH
+
+          </strong>
+
+          <p>
+
+            Find out about website audits,
+            improvements and running-cost reviews.
+
+          </p>
+
+        </a>
+
+        <a href="services.html#weddings"
+           class="contact-option-card">
+
+          <span>→</span>
+
+          <strong>
+
+            GETTING MARRIED?
+
+          </strong>
+
+          <p>
+
+            Explore personalised wedding
+            websites and planned packages.
+
+          </p>
+
+        </a>
+
+        <a href="make-good-loud.html"
+           class="contact-option-card">
+
+          <span>→</span>
+
+          <strong>
+
+            MAKE GOOD LOUD
+
+          </strong>
+
+          <p>
+
+            Discover the No Beige initiative
+            supporting selected charity projects.
+
+          </p>
+
+        </a>
 
       </div>
 
-
     </section>
 
-
-
-
-    <!-- ======================================================
-         CONTACT BOTTOM
-         ====================================================== -->
+    <!-- CONTACT BOTTOM -->
 
     <section class="contact-bottom-section">
 
-
-      <p>
-        WORST CASE?
-      </p>
-
+      <p>GOT SOMETHING IN MIND?</p>
 
       <h2>
 
-        YOU SEND AN EMAIL.
+        EVERY GOOD WEBSITE
 
         <span>
-          TERRIFYING.
+
+          STARTS SOMEWHERE.
+
         </span>
 
       </h2>
 
-
       <p>
-        Best case, your website stops annoying you.
+
+        A business taking its first steps.
+        A wedding worth celebrating.
+        A story worth sharing.
+        A life worth remembering.
+
+        Whatever you're creating,
+        let's make something that feels right.
+
       </p>
 
+      <a href="mailto:nobeigewebsites@gmail.com"
+         class="btn btn-pink">
 
-      <a
-        href="mailto:nobeigewebsites@gmail.com"
-        class="btn btn-pink"
-      >
         EMAIL ME
-      </a>
 
+      </a>
 
     </section>
 
-
   </main>
 
-
-
-
-  <!-- ======================================================
-       FOOTER
-       ====================================================== -->
+  <!-- FOOTER -->
 
   <footer class="site-footer site-footer-expanded">
-
 
     <div class="footer-brand">
 
       <strong>
+
         NO BEIGE WEBSITES
+
       </strong>
 
       <span>
-        BESPOKE WEBSITES WITH PERSONALITY
+
+        FOR BUSINESS. FOR LIFE. WITH PERSONALITY.
+
       </span>
 
       <span>
-        © 2026 No Beige Websites
+
+        © <span id="footer-year">2026</span>
+        No Beige Websites
+
       </span>
 
     </div>
 
+    <nav class="footer-nav"
+         aria-label="Footer navigation">
 
-    <nav
-      class="footer-nav"
-      aria-label="Footer navigation"
-    >
-
-      <a href="services.html">
-        WHAT I DO
+      <a href="services.html#business">
+        BUSINESS WEBSITES
       </a>
 
-      <a href="work.html">
-        THE WORK
+      <a href="services.html#weddings">
+        WEDDING WEBSITES
       </a>
 
-      <a href="pricing.html">
-        PRICING
+      <a href="services.html#occasions">
+        SPECIAL OCCASIONS
       </a>
 
-      <a href="about.html">
-        ABOUT
+      <a href="services.html#personal">
+        PERSONAL WEBSITES
       </a>
+
+      <a href="services.html#community">
+        CHARITIES & COMMUNITIES
+      </a>
+
+      <a href="services.html#memorial">
+        MEMORIAL WEBSITES
+      </a>
+
+      <a href="services.html#website-audit">
+        WEBSITE AUDITS
+      </a>
+
+      <a href="work.html">THE WORK</a>
+
+      <a href="pricing.html">PRICING</a>
+
+      <a href="about.html">ABOUT</a>
 
       <a href="make-good-loud.html">
         MAKE GOOD LOUD
       </a>
 
-      <a href="contact.html">
-        CONTACT
-      </a>
+      <a href="contact.html">CONTACT</a>
 
     </nav>
 
+    <nav class="footer-legal"
+         aria-label="Legal navigation">
 
-    <nav
-      class="footer-legal"
-      aria-label="Legal navigation"
-    >
+      <a href="terms.html">TERMS & CONDITIONS</a>
 
-      <a href="terms.html">
-        TERMS & CONDITIONS
-      </a>
+      <a href="privacy.html">PRIVACY</a>
 
-      <a href="privacy.html">
-        PRIVACY
-      </a>
+      <a href="cookies.html">COOKIES</a>
 
-      <a href="cookies.html">
-        COOKIES
-      </a>
-
-      <a href="disclaimer.html">
-        DISCLAIMER
-      </a>
+      <a href="disclaimer.html">DISCLAIMER</a>
 
     </nav>
-
 
   </footer>
 
+  <!-- COOKIE CONSENT -->
 
-
-
-  <!-- ======================================================
-       COOKIE CONSENT
-       ====================================================== -->
-
-  <div
-    class="cookie-banner"
-    id="cookie-banner"
-    role="dialog"
-    aria-label="Cookie preferences"
-    aria-live="polite"
-    hidden
-  >
+  <div class="cookie-banner"
+       id="cookie-banner"
+       role="dialog"
+       aria-label="Cookie preferences"
+       aria-live="polite"
+       hidden>
 
     <div class="cookie-banner-copy">
 
       <strong>
+
         COOKIES. THE USEFUL KIND, NOT THE CHOCOLATE KIND. 🍪
+
       </strong>
 
       <p>
-        I use analytics to see how people use No Beige Websites —
-        things like which pages get visited and how people found the site.
-        It helps me work out what's working and what's being completely ignored.
+
+        I use analytics to see how people use
+        No Beige Websites — things like which pages
+        get visited and how people found the site.
+
+        It helps me work out what's working
+        and what's being completely ignored.
+
       </p>
 
       <a href="cookies.html">
+
         READ THE COOKIE POLICY
+
       </a>
 
     </div>
 
-
     <div class="cookie-banner-actions">
 
-      <button
-        type="button"
-        id="cookie-accept"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-accept"
+              class="cookie-btn">
+
         ACCEPT ANALYTICS
+
       </button>
 
-      <button
-        type="button"
-        id="cookie-reject"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-reject"
+              class="cookie-btn">
+
         NO THANKS
+
       </button>
 
     </div>
 
   </div>
 
-
-
-
-  <!-- ======================================================
-       MOBILE MENU
-       ====================================================== -->
+  <!-- MOBILE MENU -->
 
   <script>
 
@@ -1042,30 +1784,201 @@
     const mobileMenu =
       document.querySelector('.mobile-menu');
 
-
     if (menuButton && mobileMenu) {
 
-      menuButton.addEventListener('click', () => {
+      function setMenuState(isOpen) {
 
-        const isOpen =
-          mobileMenu.classList.toggle('is-open');
+        mobileMenu.classList.toggle('is-open', isOpen);
 
-        menuButton.classList.toggle(
-          'is-open',
-          isOpen
-        );
+        menuButton.classList.toggle('is-open', isOpen);
 
         menuButton.setAttribute(
           'aria-expanded',
-          isOpen ? 'true' : 'false'
+          String(isOpen)
         );
+
+        menuButton.setAttribute(
+          'aria-label',
+          isOpen
+            ? 'Close navigation menu'
+            : 'Open navigation menu'
+        );
+
+      }
+
+      menuButton.addEventListener('click', () => {
+
+        setMenuState(
+          !mobileMenu.classList.contains('is-open')
+        );
+
+      });
+
+      mobileMenu.querySelectorAll('a').forEach(link => {
+
+        link.addEventListener('click', () => {
+
+          setMenuState(false);
+
+        });
+
+      });
+
+      document.addEventListener('keydown', event => {
+
+        if (
+          event.key === 'Escape' &&
+          mobileMenu.classList.contains('is-open')
+        ) {
+
+          setMenuState(false);
+
+          menuButton.focus();
+
+        }
 
       });
 
     }
 
-  </script>
+    // AUTOMATIC FOOTER YEAR
 
+    const footerYear =
+      document.getElementById('footer-year');
+
+    if (footerYear) {
+
+      footerYear.textContent =
+        new Date().getFullYear();
+
+    }
+
+    // PROJECT CATEGORY HANDLING
+
+    const categorySelect =
+      document.getElementById('category');
+
+    const helpSelect =
+      document.getElementById('help');
+
+    const packageSelect =
+      document.getElementById('package');
+
+    const eventDateField =
+      document.getElementById('event-date-field');
+
+    const eventDateInput =
+      document.getElementById('event-date');
+
+    const eventCategories = [
+
+      'Wedding website',
+      'Birthday website',
+      'Anniversary website',
+      'Baby shower',
+      'Christening or naming ceremony',
+      'Engagement celebration',
+      'Family reunion',
+      'Graduation or retirement',
+      'Other special occasion'
+
+    ];
+
+    function updateProjectFields() {
+
+      if (
+        !categorySelect ||
+        !eventDateField ||
+        !eventDateInput
+      ) {
+
+        return;
+
+      }
+
+      const selectedCategory =
+        categorySelect.value;
+
+      const showEventDate =
+        selectedCategory === '' ||
+        selectedCategory === 'Not sure' ||
+        selectedCategory === 'Custom project' ||
+        eventCategories.includes(selectedCategory);
+
+      eventDateField.hidden =
+        !showEventDate;
+
+      eventDateInput.disabled =
+        !showEventDate;
+
+      if (!showEventDate) {
+
+        eventDateInput.value = '';
+
+      }
+
+    }
+
+    // PRESELECT ENQUIRY FROM OTHER PAGES
+
+    function applySelectValue(select, value) {
+
+      if (!select || !value) {
+
+        return;
+
+      }
+
+      const validOption =
+        Array.from(select.options).some(option => {
+
+          return option.value === value;
+
+        });
+
+      if (validOption) {
+
+        select.value = value;
+
+      }
+
+    }
+
+    const enquiryParameters =
+      new URLSearchParams(window.location.search);
+
+    applySelectValue(
+      categorySelect,
+      enquiryParameters.get('category')
+    );
+
+    applySelectValue(
+      helpSelect,
+      enquiryParameters.get('service')
+    );
+
+    applySelectValue(
+      packageSelect,
+      enquiryParameters.get('package')
+    );
+
+    if (categorySelect) {
+
+      categorySelect.addEventListener(
+        'change',
+        updateProjectFields
+      );
+
+    }
+
+    updateProjectFields();
+
+    window.addEventListener(
+      'pageshow',
+      updateProjectFields
+    );
+
+  </script>
 
 </body>
 
