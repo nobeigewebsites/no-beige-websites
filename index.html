@@ -5,45 +5,293 @@
 
   <meta charset="UTF-8">
 
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-  <meta
-    name="description"
-    content="No Beige Websites creates bold bespoke websites with actual personality. Design, build, website rescue and ongoing support."
-  >
+  <meta name="description"
+        content="No Beige Websites creates bespoke websites for businesses, startups, weddings, special occasions, individuals and communities. Website design, redesigns, audits and ongoing support.">
 
-  <title>
-    No Beige Websites | Besoke Websites With Personality
-  </title>
-
+  <title>No Beige Websites | Websites With Personality. For Business. For Life.</title>
 
   <!-- GOOGLE FONTS -->
 
-  <link
-    rel="preconnect"
-    href="https://fonts.googleapis.com"
-  >
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
 
-  <link
-    rel="preconnect"
-    href="https://fonts.gstatic.com"
-    crossorigin
-  >
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
+        rel="stylesheet">
 
+  <link rel="stylesheet" href="style.css?v=11">
 
-  <link
-    rel="stylesheet"
-    href="style.css?v=11"
-  >
+  <!-- HOMEPAGE ADDITIONS -->
 
+  <style>
+
+    .nb-audience-section {
+      padding: clamp(60px, 8vw, 110px) 6%;
+      background: #fff8ed;
+      color: #242124;
+    }
+
+    .nb-audience-heading {
+      max-width: 850px;
+      margin: 0 auto 45px;
+      text-align: center;
+    }
+
+    .nb-kicker {
+      display: block;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .nb-audience-heading h2,
+    .nb-audit-copy h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(32px, 5vw, 62px);
+      line-height: 1.1;
+      margin: 0 0 20px;
+    }
+
+    .nb-audience-heading h2 span,
+    .nb-audit-copy h2 span {
+      display: block;
+      font-family: 'Caveat', cursive;
+      color: #c52d68;
+      font-size: 1.15em;
+    }
+
+    .nb-audience-heading p {
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    .nb-audience-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+
+    .nb-audience-card {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 32px;
+      border: 2px solid #242124;
+      border-radius: 5px;
+      color: #242124;
+      text-decoration: none;
+      box-shadow: 5px 5px 0 #242124;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .nb-audience-card:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: 8px 8px 0 #242124;
+    }
+
+    .nb-audience-card:focus-visible,
+    .nb-audit-link:focus-visible {
+      outline: 3px solid #242124;
+      outline-offset: 5px;
+    }
+
+    .nb-card-business {
+      background: #ffd3df;
+    }
+
+    .nb-card-weddings {
+      background: #f9e1e7;
+    }
+
+    .nb-card-occasions {
+      background: #ffe5a8;
+    }
+
+    .nb-card-personal {
+      background: #dcd3f7;
+    }
+
+    .nb-card-community {
+      background: #cdebdc;
+    }
+
+    .nb-card-memorial {
+      background: #e6e9ed;
+    }
+
+    .nb-card-number {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      margin-bottom: 24px;
+    }
+
+    .nb-audience-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(25px, 3vw, 34px);
+      line-height: 1.15;
+      margin: 0 0 16px;
+    }
+
+    .nb-audience-card p {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      margin: 0 0 25px;
+      flex-grow: 1;
+    }
+
+    .nb-card-link {
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .nb-audit-section {
+      padding: clamp(60px, 8vw, 100px) 6%;
+      background: #f5d0df;
+      color: #242124;
+    }
+
+    .nb-audit-inner {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      align-items: center;
+      gap: 50px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .nb-audit-copy p {
+      font-size: 17px;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .nb-audit-preview {
+      background: #fff8ed;
+      padding: 30px;
+      border: 2px solid #242124;
+      box-shadow: 7px 7px 0 #242124;
+    }
+
+    .nb-audit-preview h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      margin: 0 0 20px;
+    }
+
+    .nb-audit-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      padding: 14px 0;
+      border-bottom: 1px solid #d8cfc7;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .nb-audit-item:last-of-type {
+      border-bottom: 0;
+    }
+
+    .nb-audit-item span:last-child {
+      color: #9e2353;
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .nb-audit-note {
+      display: block;
+      font-size: 12px;
+      line-height: 1.6;
+      margin-top: 20px;
+    }
+
+    .nb-audit-link {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 16px 24px;
+      background: #242124;
+      color: #fff;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    .nb-audit-link:hover {
+      background: #a92558;
+    }
+
+    .nb-occasion-pricing {
+      margin: 25px auto 0;
+      max-width: 700px;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .nb-occasion-pricing a {
+      color: inherit;
+      font-weight: 800;
+      text-decoration: underline;
+    }
+
+    @media (max-width: 950px) {
+
+      .nb-audience-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .nb-audit-inner {
+        grid-template-columns: 1fr;
+      }
+
+    }
+
+    @media (max-width: 600px) {
+
+      .nb-audience-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nb-audience-card {
+        padding: 26px;
+      }
+
+      .nb-audit-preview {
+        padding: 22px;
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .nb-audience-card {
+        transition: none;
+      }
+
+      .nb-audience-card:hover {
+        transform: none;
+      }
+
+    }
+
+  </style>
 
   <!-- COOKIE CONSENT + GOOGLE ANALYTICS -->
 
@@ -51,96 +299,75 @@
 
 </head>
 
-
 <body>
 
-
-  <!-- ======================================================
-       HEADER
-       ====================================================== -->
+  <!-- HEADER -->
 
   <header class="site-header">
 
+    <a href="index.html"
+       class="header-logo"
+       aria-label="No Beige Websites home">
 
-    <!-- LOGO -->
-
-    <a
-      href="index.html"
-      class="header-logo"
-      aria-label="No Beige Websites home"
-    >
-
-      <img
-        src="images/logono.png"
-        alt="No Beige Websites"
-      >
+      <img src="images/logono.png"
+           alt="No Beige Websites">
 
     </a>
 
-
     <!-- DESKTOP NAVIGATION -->
 
-    <nav class="main-nav">
+    <nav class="main-nav"
+         aria-label="Main navigation">
 
-      <a
-        href="index.html"
-        class="active"
-      >
-        HOME
-      </a>
+      <a href="index.html"
+         class="active"
+         aria-current="page">HOME</a>
 
-      <a href="services.html">
-        WHAT I DO
-      </a>
+      <a href="services.html">WHAT I DO</a>
 
-      <a href="work.html">
-        THE WORK
-      </a>
+      <a href="#website-types">WHO IT'S FOR</a>
 
-      <a href="pricing.html">
-        PRICING
-      </a>
+      <a href="work.html">THE WORK</a>
 
-      <a href="about.html">
-        WHO THE HELL AM I?
-      </a>
+      <a href="pricing.html">PRICING</a>
 
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
-      </a>
+      <a href="about.html">ABOUT</a>
 
-      <a href="contact.html">
-        CONTACT
-      </a>
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
+
+      <a href="contact.html">CONTACT</a>
 
     </nav>
 
-
     <!-- MOBILE MENU BUTTON -->
 
-    <button
-      class="mobile-menu-toggle"
-      type="button"
-      aria-label="Open navigation menu"
-      aria-expanded="false"
-      aria-controls="mobile-menu"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
+    <button class="mobile-menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu">
 
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </button>
 
     <!-- MOBILE NAVIGATION -->
 
-    <nav
-      class="mobile-menu"
-      id="mobile-menu"
-      aria-label="Mobile navigation"
-    >
+    <nav class="mobile-menu"
+         id="mobile-menu"
+         aria-label="Mobile navigation">
 
-      <a href="index.html">HOME</a>
+      <a href="index.html" aria-current="page">HOME</a>
       <a href="services.html">WHAT I DO</a>
+      <a href="#website-types">WHO IT'S FOR</a>
+      <a href="#weddings">WEDDING WEBSITES</a>
+      <a href="#occasions">SPECIAL OCCASIONS</a>
+      <a href="#personal">PERSONAL WEBSITES</a>
+      <a href="#community">CHARITIES & COMMUNITIES</a>
+      <a href="#memorial">MEMORIAL WEBSITES</a>
+      <a href="#website-audit">WEBSITE AUDITS</a>
       <a href="work.html">THE WORK</a>
       <a href="pricing.html">PRICING</a>
       <a href="about.html">WHO THE HELL AM I?</a>
@@ -149,76 +376,51 @@
 
     </nav>
 
-
-    <!-- CTA -->
-
-    <a
-      href="contact.html"
-      class="header-cta"
-    >
+    <a href="contact.html" class="header-cta">
       LET'S TALK
       <span>→</span>
     </a>
 
-
   </header>
-
-
 
   <main>
 
-
-    <!-- ======================================================
-         HERO
-         ====================================================== -->
+    <!-- HERO -->
 
     <section class="hero">
 
-
-      <!-- HERO LEFT -->
-
       <div class="hero-copy-wrap">
-
 
         <p class="hero-eyebrow">
 
-          BESPOKE WEBSITES
+          FOR BUSINESS
 
           <span>◆</span>
 
-          REAL BUSINESSES
+          FOR LIFE
 
           <span>◆</span>
 
-          MORE PERSONALITY
+          WITH PERSONALITY
 
         </p>
 
-
         <h1 class="hero-title">
-
 
           <span class="hero-serif">
             YOUR
           </span>
 
           <span class="hero-serif">
-            BUSINESS
+            WORLD
           </span>
-
-
-          <!-- PERSONALITY SIGN -->
 
           <span class="personality-strip">
 
-
-            <img
-              src="images/peeking-final.png"
-              alt=""
-              class="personality-flamingo"
-              aria-hidden="true"
-            >
-
+            <img src="images/peeking-final.png"
+                 alt=""
+                 class="personality-flamingo"
+                 aria-hidden="true">
 
             <span class="flamingo-whisper">
 
@@ -230,14 +432,11 @@
 
             </span>
 
-
             <span class="personality-text">
               has personality.
             </span>
 
-
           </span>
-
 
           <span class="hero-serif hero-website">
             YOUR
@@ -247,137 +446,90 @@
             WEBSITE
           </span>
 
-
           <span class="hero-should">
             should too.
           </span>
 
-
         </h1>
-
 
         <p class="hero-punchline">
           Otherwise... what's the bloody point?
         </p>
 
-
         <p class="hero-description">
 
-          Websites designed around your business,
-          your audience and your personality.
+          From bold business websites to beautiful wedding
+          websites, personal projects and life's biggest moments.
 
-          No squeezing you into whatever template
-          happens to be fashionable this week.
+          Designed around you, not whatever template happens
+          to be fashionable this week.
 
         </p>
 
-
         <div class="hero-buttons">
 
+          <a href="#website-types"
+             class="btn btn-pink">
 
-          <a
-            href="contact.html"
-            class="btn btn-pink"
-          >
-            LET'S CREATE SOMETHING DIFFERENT
+            FIND YOUR KIND OF WEBSITE
+
           </a>
 
+          <a href="work.html"
+             class="btn btn-outline">
 
-          <a
-            href="work.html"
-            class="btn btn-outline"
-          >
             SEE THE WORK
-          </a>
 
+          </a>
 
         </div>
 
-
       </div>
 
-
-
-      <!-- HERO RIGHT -->
+      <!-- HERO ART -->
 
       <div class="hero-art">
 
+        <img src="images/paint-outer-final.png"
+             alt=""
+             class="hero-splash hero-splash-outer"
+             aria-hidden="true">
 
-        <!-- BIG OUTER PAINT EXPLOSION -->
+        <img src="images/paint-inner-final.png"
+             alt=""
+             class="hero-splash hero-splash-inner"
+             aria-hidden="true">
 
-        <img
-          src="images/paint-outer-final.png"
-          alt=""
-          class="hero-splash hero-splash-outer"
-          aria-hidden="true"
-        >
-
-
-        <!-- INNER PAINT EXPLOSION -->
-
-        <img
-          src="images/paint-inner-final.png"
-          alt=""
-          class="hero-splash hero-splash-inner"
-          aria-hidden="true"
-        >
-
-
-        <!-- CREAM / GOLD BADGE -->
-
-        <div
-          class="hero-badge"
-          aria-hidden="true"
-        >
+        <div class="hero-badge" aria-hidden="true">
 
           <div class="hero-badge-inner"></div>
 
         </div>
 
-
-        <!-- MAIN FLAMINGO -->
-
-        <img
-          src="images/flamingo-final.png"
-          alt=""
-          class="hero-main-flamingo"
-          aria-hidden="true"
-        >
-
-
-        <!-- NO -->
+        <img src="images/flamingo-final.png"
+             alt=""
+             class="hero-main-flamingo"
+             aria-hidden="true">
 
         <span class="hero-logo-no">
           No
         </span>
 
-
-        <!-- BEIGE -->
-
-        <img
-          src="images/beige-word-final.png"
-          alt="Beige"
-          class="hero-beige-word"
-        >
-
-
-        <!-- WEBSITES -->
+        <img src="images/beige-word-final.png"
+             alt="Beige"
+             class="hero-beige-word">
 
         <span class="hero-logo-websites">
-          Websites<span class="hero-logo-dot">.</span>
-        </span>
 
+          Websites<span class="hero-logo-dot">.</span>
+
+        </span>
 
       </div>
 
-
     </section>
 
-
-
-    <!-- ======================================================
-         BRAND STRIP
-         ====================================================== -->
+    <!-- BRAND STRIP -->
 
     <section class="brand-strip">
 
@@ -385,8 +537,11 @@
 
         NO BORING TEMPLATES ◆
         NO BEIGE THINKING ◆
-        DIFFERENT BUSINESSES ◆
-        DIFFERENT WEBSITES ◆
+        BUSINESS ◆
+        WEDDINGS ◆
+        OCCASIONS ◆
+        PERSONAL ◆
+        COMMUNITY ◆
         DESIGN ◆
         BUILD ◆
         RESCUE ◆
@@ -394,8 +549,11 @@
 
         NO BORING TEMPLATES ◆
         NO BEIGE THINKING ◆
-        DIFFERENT BUSINESSES ◆
-        DIFFERENT WEBSITES ◆
+        BUSINESS ◆
+        WEDDINGS ◆
+        OCCASIONS ◆
+        PERSONAL ◆
+        COMMUNITY ◆
         DESIGN ◆
         BUILD ◆
         RESCUE ◆
@@ -405,36 +563,228 @@
 
     </section>
 
+    <!-- WHO IT'S FOR -->
 
+    <section class="nb-audience-section"
+             id="website-types">
 
-    <!-- ======================================================
-         PORTFOLIO
-         ====================================================== -->
+      <div class="nb-audience-heading">
 
-    <section
-      class="work-section"
-      id="work"
-    >
+        <span class="nb-kicker">
+          MORE THAN BUSINESS WEBSITES
+        </span>
 
+        <h2>
+
+          DIFFERENT PEOPLE.
+          DIFFERENT PURPOSES.
+
+          <span>Never the same boring website.</span>
+
+        </h2>
+
+        <p>
+
+          Not every website needs to sell something.
+
+          Some celebrate love. Some tell stories.
+          Some bring people together. Some keep memories alive.
+
+          Whatever your reason for being online,
+          let's make it something worth visiting.
+
+        </p>
+
+      </div>
+
+      <div class="nb-audience-grid">
+
+        <!-- BUSINESS -->
+
+        <a href="services.html"
+           class="nb-audience-card nb-card-business"
+           id="business">
+
+          <span class="nb-card-number">01 ◆ BUSINESS</span>
+
+          <h3>Business Websites</h3>
+
+          <p>
+
+            Starting something new or taking an established
+            business in a better direction?
+
+            Professional websites for startups, sole traders,
+            independent businesses and growing organisations.
+
+          </p>
+
+          <span class="nb-card-link">
+            EXPLORE BUSINESS WEBSITES →
+          </span>
+
+        </a>
+
+        <!-- WEDDINGS -->
+
+        <a href="contact.html"
+           class="nb-audience-card nb-card-weddings"
+           id="weddings">
+
+          <span class="nb-card-number">02 ◆ WEDDINGS</span>
+
+          <h3>Wedding Websites</h3>
+
+          <p>
+
+            Your love story deserves more than a generic
+            wedding template.
+
+            Beautiful personalised wedding websites,
+            countdowns, venue information and options
+            for online RSVPs and digital invitations.
+
+            Without the ridiculous wedding price tag.
+
+          </p>
+
+          <span class="nb-card-link">
+            ENQUIRE ABOUT WEDDING WEBSITES →
+          </span>
+
+        </a>
+
+        <!-- OCCASIONS -->
+
+        <a href="contact.html"
+           class="nb-audience-card nb-card-occasions"
+           id="occasions">
+
+          <span class="nb-card-number">03 ◆ CELEBRATIONS</span>
+
+          <h3>Special Occasions</h3>
+
+          <p>
+
+            Big birthdays, anniversaries, baby showers,
+            christenings, reunions and celebrations.
+
+            Bring your guests, event information,
+            invitations and memories together in one
+            beautiful online space.
+
+          </p>
+
+          <span class="nb-card-link">
+            ENQUIRE ABOUT OCCASION WEBSITES →
+          </span>
+
+        </a>
+
+        <!-- PERSONAL -->
+
+        <a href="contact.html"
+           class="nb-audience-card nb-card-personal"
+           id="personal">
+
+          <span class="nb-card-number">04 ◆ PERSONAL</span>
+
+          <h3>Personal Websites</h3>
+
+          <p>
+
+            Authors, artists, photographers, freelancers,
+            creators and people with something to share.
+
+            Your own little corner of the internet,
+            built around your work, your story and
+            everything that makes you different.
+
+          </p>
+
+          <span class="nb-card-link">
+            ENQUIRE ABOUT PERSONAL WEBSITES →
+          </span>
+
+        </a>
+
+        <!-- CHARITIES AND COMMUNITIES -->
+
+        <a href="contact.html"
+           class="nb-audience-card nb-card-community"
+           id="community">
+
+          <span class="nb-card-number">05 ◆ COMMUNITY</span>
+
+          <h3>Charities & Communities</h3>
+
+          <p>
+
+            Websites for charities, CICs, voluntary groups,
+            community projects, clubs and organisations
+            making a difference.
+
+            Human, accessible and built around the
+            people who actually need them.
+
+          </p>
+
+          <span class="nb-card-link">
+            ENQUIRE ABOUT COMMUNITY WEBSITES →
+          </span>
+
+        </a>
+
+        <!-- MEMORIALS -->
+
+        <a href="contact.html"
+           class="nb-audience-card nb-card-memorial"
+           id="memorial">
+
+          <span class="nb-card-number">06 ◆ REMEMBRANCE</span>
+
+          <h3>Memorial Websites</h3>
+
+          <p>
+
+            A thoughtful, personal space to remember
+            someone special.
+
+            Bring together photographs, stories,
+            memories and tributes in a lasting
+            online celebration of their life.
+
+          </p>
+
+          <span class="nb-card-link">
+            ENQUIRE ABOUT MEMORIAL WEBSITES →
+          </span>
+
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- PORTFOLIO -->
+
+    <section class="work-section" id="work">
 
       <div class="work-heading">
-
 
         <span class="pink-note">
           SAME SKILL.
         </span>
 
-
         <h2>
 
-          DIFFERENT BUSINESSES.
+          DIFFERENT PEOPLE.
 
           <span>
             Different websites.
           </span>
 
         </h2>
-
 
         <p>
 
@@ -448,28 +798,21 @@
 
         </p>
 
-
       </div>
-
-
 
       <div class="work-grid">
 
-
         <!-- ROTATING CHAOS -->
 
-        <a
-          href="work.html"
-          class="work-card"
-          aria-label="See Rotating Chaos project"
-        >
+        <a href="work.html"
+           class="work-card"
+           aria-label="See Rotating Chaos project">
 
           <div class="work-card-image-wrap">
 
-            <img
-              src="images/rotating-chaos.png"
-              alt="Rotating Chaos gaming website"
-            >
+            <img src="images/rotating-chaos.png"
+                 alt="Rotating Chaos gaming website"
+                 loading="lazy">
 
             <span>
               GAMING ◆ COMMUNITY
@@ -477,12 +820,9 @@
 
           </div>
 
-
           <div class="work-card-copy">
 
-            <h3>
-              Rotating Chaos
-            </h3>
+            <h3>Rotating Chaos</h3>
 
             <p>
 
@@ -500,22 +840,17 @@
 
         </a>
 
+        <!-- HOLDAWAY FINANCIAL SERVICES -->
 
-
-        <!-- HFS -->
-
-        <a
-          href="work.html"
-          class="work-card work-card-drop"
-          aria-label="See Holdaway Financial Services project"
-        >
+        <a href="work.html"
+           class="work-card work-card-drop"
+           aria-label="See Holdaway Financial Services project">
 
           <div class="work-card-image-wrap">
 
-            <img
-              src="images/holdaway-financial-services.png"
-              alt="Holdaway Financial Services redesigned website"
-            >
+            <img src="images/holdaway-financial-services.png"
+                 alt="Holdaway Financial Services redesigned website"
+                 loading="lazy">
 
             <span>
               FINANCIAL SERVICES ◆ WEBSITE RESCUE
@@ -523,12 +858,9 @@
 
           </div>
 
-
           <div class="work-card-copy">
 
-            <h3>
-              Holdaway Financial Services
-            </h3>
+            <h3>Holdaway Financial Services</h3>
 
             <p>
 
@@ -548,22 +880,17 @@
 
         </a>
 
-
-
         <!-- FLAMINGO RISE -->
 
-        <a
-          href="work.html"
-          class="work-card"
-          aria-label="See Flamingo Rise project"
-        >
+        <a href="work.html"
+           class="work-card"
+           aria-label="See Flamingo Rise project">
 
           <div class="work-card-image-wrap">
 
-            <img
-              src="images/flamingo-rise.png"
-              alt="Flamingo Rise life coaching website"
-            >
+            <img src="images/flamingo-rise.png"
+                 alt="Flamingo Rise life coaching website"
+                 loading="lazy">
 
             <span>
               LIFE COACHING ◆ PERSONAL BRAND
@@ -571,12 +898,9 @@
 
           </div>
 
-
           <div class="work-card-copy">
 
-            <h3>
-              Flamingo Rise
-            </h3>
+            <h3>Flamingo Rise</h3>
 
             <p>
 
@@ -594,22 +918,17 @@
 
         </a>
 
-
-
         <!-- VETERANS BACKBONE -->
 
-        <a
-          href="work.html"
-          class="work-card work-card-drop"
-          aria-label="See Veterans Backbone project"
-        >
+        <a href="work.html"
+           class="work-card work-card-drop"
+           aria-label="See Veterans Backbone project">
 
           <div class="work-card-image-wrap">
 
-            <img
-              src="images/veterans-backbone.png"
-              alt="Veterans Backbone support website"
-            >
+            <img src="images/veterans-backbone.png"
+                 alt="Veterans Backbone support website"
+                 loading="lazy">
 
             <span>
               VETERANS SUPPORT ◆ ORGANISATION
@@ -617,12 +936,9 @@
 
           </div>
 
-
           <div class="work-card-copy">
 
-            <h3>
-              Veterans Backbone
-            </h3>
+            <h3>Veterans Backbone</h3>
 
             <p>
 
@@ -640,96 +956,65 @@
 
         </a>
 
-
       </div>
-
-
-      <!-- WORK PAGE LINK -->
 
       <div class="home-section-link-wrap">
 
-        <a
-          href="work.html"
-          class="home-section-link"
-        >
+        <a href="work.html"
+           class="home-section-link">
+
           SEE ALL THE WORK →
+
         </a>
 
       </div>
 
-
     </section>
 
-
-
-    <!-- ======================================================
-         WHAT I DO
-         ====================================================== -->
+    <!-- WHAT I DO -->
 
     <section class="services-section">
 
-
       <div class="services-heading">
 
-        <p>
-          WHAT I DO
-        </p>
+        <p>WHAT I DO</p>
 
         <h2>
 
           MORE THAN JUST
 
-          <span>
-            pretty pages.
-          </span>
+          <span>pretty pages.</span>
 
         </h2>
 
       </div>
 
-
       <div class="services-grid">
 
+        <a href="services.html"
+           class="service-card">
 
-        <a
-          href="services.html"
-          class="service-card"
-        >
+          <span class="service-number">01</span>
 
-          <span class="service-number">
-            01
-          </span>
-
-          <h3>
-            Design
-          </h3>
+          <h3>Design</h3>
 
           <p>
 
-            Built around your business,
+            Built around your purpose,
             your audience and your personality.
 
           </p>
 
-          <small>
-            WITH PURPOSE
-          </small>
+          <small>WITH PURPOSE</small>
 
         </a>
 
+        <a href="services.html"
+           class="service-card">
 
-        <a
-          href="services.html"
-          class="service-card"
-        >
+          <span class="service-number">02</span>
 
-          <span class="service-number">
-            02
-          </span>
-
-          <h3>
-            Build
-          </h3>
+          <h3>Build</h3>
 
           <p>
 
@@ -738,25 +1023,16 @@
 
           </p>
 
-          <small>
-            BUILT TO LAST
-          </small>
+          <small>BUILT TO LAST</small>
 
         </a>
 
+        <a href="services.html"
+           class="service-card">
 
-        <a
-          href="services.html"
-          class="service-card"
-        >
+          <span class="service-number">03</span>
 
-          <span class="service-number">
-            03
-          </span>
-
-          <h3>
-            Rescue
-          </h3>
+          <h3>Rescue</h3>
 
           <p>
 
@@ -765,25 +1041,16 @@
 
           </p>
 
-          <small>
-            WEBSITE CPR
-          </small>
+          <small>WEBSITE CPR</small>
 
         </a>
 
+        <a href="services.html"
+           class="service-card">
 
-        <a
-          href="services.html"
-          class="service-card"
-        >
+          <span class="service-number">04</span>
 
-          <span class="service-number">
-            04
-          </span>
-
-          <h3>
-            Support
-          </h3>
+          <h3>Support</h3>
 
           <p>
 
@@ -792,56 +1059,177 @@
 
           </p>
 
-          <small>
-            AFTER LAUNCH
-          </small>
+          <small>AFTER LAUNCH</small>
 
         </a>
 
-
       </div>
-
-
-      <!-- SERVICES PAGE LINK -->
 
       <div class="home-section-link-wrap home-section-link-dark">
 
-        <a
-          href="services.html"
-          class="home-section-link"
-        >
+        <a href="services.html"
+           class="home-section-link">
+
           SEE WHAT I ACTUALLY DO →
+
         </a>
 
       </div>
 
+    </section>
+
+    <!-- WEBSITE AUDIT -->
+
+    <section class="nb-audit-section"
+             id="website-audit">
+
+      <div class="nb-audit-inner">
+
+        <div class="nb-audit-copy">
+
+          <span class="nb-kicker">
+
+            THE NO BEIGE BUSINESS TOOLKIT ◆ COMING SOON
+
+          </span>
+
+          <h2>
+
+            IS YOUR WEBSITE
+
+            <span>actually doing its job?</span>
+
+          </h2>
+
+          <p>
+
+            A website can look perfectly lovely and still
+            be costing you customers, visibility and money.
+
+          </p>
+
+          <p>
+
+            The upcoming No Beige Website Audit will help
+            you understand what's working, what isn't
+            and where your website could improve.
+
+          </p>
+
+          <p>
+
+            No confusing technical jargon.
+            No pressure to commission a complete rebuild.
+            Just useful information and clear recommendations.
+
+          </p>
+
+          <p>
+
+            Free automated checks, with optional professional
+            assessments and improvement services.
+
+          </p>
+
+          <a href="contact.html"
+             class="nb-audit-link">
+
+            ENQUIRE ABOUT WEBSITE REVIEWS →
+
+          </a>
+
+        </div>
+
+        <div class="nb-audit-preview">
+
+          <span class="nb-kicker">
+            WEBSITE HEALTH CHECK
+          </span>
+
+          <h3>What we'll look at.</h3>
+
+          <div class="nb-audit-item">
+
+            <span>Website performance</span>
+
+            <span>SPEED</span>
+
+          </div>
+
+          <div class="nb-audit-item">
+
+            <span>Mobile experience</span>
+
+            <span>USABILITY</span>
+
+          </div>
+
+          <div class="nb-audit-item">
+
+            <span>Search visibility</span>
+
+            <span>SEO</span>
+
+          </div>
+
+          <div class="nb-audit-item">
+
+            <span>Accessibility</span>
+
+            <span>INCLUSION</span>
+
+          </div>
+
+          <div class="nb-audit-item">
+
+            <span>Public security checks</span>
+
+            <span>SECURITY</span>
+
+          </div>
+
+          <div class="nb-audit-item">
+
+            <span>Website improvements</span>
+
+            <span>PRIORITIES</span>
+
+          </div>
+
+          <small class="nb-audit-note">
+
+            Automated checks provide an initial assessment,
+            not a complete security, accessibility or legal
+            compliance certification.
+
+            Detailed reviews and running-cost assessments
+            are available by enquiry.
+
+          </small>
+
+        </div>
+
+      </div>
 
     </section>
 
-
-
-    <!-- ======================================================
-         PRICING TEASER
-         ====================================================== -->
+    <!-- PRICING TEASER -->
 
     <section class="home-pricing-teaser">
 
-
       <p>
-        CLEAR PRICING ◆ NO MYSTERY NONSENSE
-      </p>
 
+        CLEAR PRICING ◆ NO MYSTERY NONSENSE
+
+      </p>
 
       <h2>
 
-        WEBSITES FROM
+        BUSINESS WEBSITES FROM
 
-        <span>
-          £495.
-        </span>
+        <span>£495.</span>
 
       </h2>
-
 
       <p class="home-pricing-copy">
 
@@ -854,46 +1242,50 @@
 
       </p>
 
+      <a href="pricing.html"
+         class="btn btn-pink">
 
-      <a
-        href="pricing.html"
-        class="btn btn-pink"
-      >
-        SEE PRICING
+        SEE BUSINESS PRICING
+
       </a>
 
+      <p class="nb-occasion-pricing">
+
+        Planning a wedding, celebration or personal project?
+
+        These websites have their own affordable pricing,
+        based on what you actually need.
+
+        <a href="contact.html">
+
+          Ask about occasion and personal website packages.
+
+        </a>
+
+      </p>
 
     </section>
 
-
-
-    <!-- ======================================================
-         MAKE GOOD LOUD
-         ====================================================== -->
+    <!-- MAKE GOOD LOUD -->
 
     <section class="home-mgl">
 
+      <div class="home-mgl-echo"
+           aria-hidden="true">
 
-      <!-- BACKGROUND ECHO -->
-
-      <div
-        class="home-mgl-echo"
-        aria-hidden="true"
-      >
         GOOD GOOD GOOD
-      </div>
 
+      </div>
 
       <div class="home-mgl-inner">
 
-
         <div class="home-mgl-heading">
 
-
           <p class="home-mgl-eyebrow">
-            THE NO BEIGE GIVEBACK
-          </p>
 
+            THE NO BEIGE GIVEBACK
+
+          </p>
 
           <h2>
 
@@ -911,17 +1303,15 @@
 
           </h2>
 
-
         </div>
-
 
         <div class="home-mgl-copy">
 
-
           <p class="home-mgl-script">
-            Good work shouldn't whisper.
-          </p>
 
+            Good work shouldn't whisper.
+
+          </p>
 
           <p>
 
@@ -931,11 +1321,11 @@
 
           </p>
 
-
           <p class="home-mgl-on-us">
-            On us.
-          </p>
 
+            On us.
+
+          </p>
 
           <p>
 
@@ -946,217 +1336,184 @@
 
           </p>
 
+          <a href="make-good-loud.html"
+             class="home-mgl-link">
 
-          <a
-            href="make-good-loud.html"
-            class="home-mgl-link"
-          >
             DISCOVER MAKE GOOD LOUD
-            <span>→</span>
-          </a>
 
+            <span>→</span>
+
+          </a>
 
         </div>
 
-
       </div>
-
 
     </section>
 
-
-
-    <!-- ======================================================
-         FINAL CTA
-         ====================================================== -->
+    <!-- FINAL CTA -->
 
     <section class="home-cta">
 
-
-      <p>
-        YOUR TURN.
-      </p>
-
+      <p>YOUR TURN.</p>
 
       <h2>
 
         READY TO DITCH
 
-        <span>
-          THE BEIGE?
-        </span>
+        <span>THE BEIGE?</span>
 
       </h2>
-
 
       <p class="home-cta-copy">
 
         Tell me what you're building,
-        rebuilding or rescuing.
+        rebuilding, celebrating or remembering.
 
-        Let's make something that actually feels like you.
+        Whether it's your business, your wedding,
+        your passion or something deeply personal,
+        let's make something that actually feels like you.
 
       </p>
 
+      <a href="contact.html"
+         class="btn btn-pink">
 
-      <a
-        href="contact.html"
-        class="btn btn-pink"
-      >
         LET'S TALK
-      </a>
 
+      </a>
 
     </section>
 
-
   </main>
 
-
-
-  <!-- ======================================================
-       FOOTER
-       ====================================================== -->
+  <!-- FOOTER -->
 
   <footer class="site-footer site-footer-expanded">
-
 
     <div class="footer-brand">
 
       <strong>
+
         NO BEIGE WEBSITES
+
       </strong>
 
       <span>
-        BESPOKE WEBSITES WITH PERSONALITY
+
+        FOR BUSINESS. FOR LIFE. WITH PERSONALITY.
+
       </span>
 
       <span>
-        © 2026 No Beige Websites
+
+        © <span id="footer-year">2026</span> No Beige Websites
+
       </span>
 
     </div>
 
+    <nav class="footer-nav"
+         aria-label="Footer navigation">
 
-    <nav
-      class="footer-nav"
-      aria-label="Footer navigation"
-    >
+      <a href="services.html">BUSINESS WEBSITES</a>
 
-      <a href="services.html">
-        WHAT I DO
-      </a>
+      <a href="#weddings">WEDDING WEBSITES</a>
 
-      <a href="work.html">
-        THE WORK
-      </a>
+      <a href="#occasions">SPECIAL OCCASIONS</a>
 
-      <a href="pricing.html">
-        PRICING
-      </a>
+      <a href="#personal">PERSONAL WEBSITES</a>
 
-      <a href="about.html">
-        ABOUT
-      </a>
+      <a href="#community">CHARITIES & COMMUNITIES</a>
 
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
-      </a>
+      <a href="#memorial">MEMORIAL WEBSITES</a>
 
-      <a href="contact.html">
-        CONTACT
-      </a>
+      <a href="#website-audit">WEBSITE AUDITS</a>
+
+      <a href="work.html">THE WORK</a>
+
+      <a href="pricing.html">PRICING</a>
+
+      <a href="about.html">ABOUT</a>
+
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
+
+      <a href="contact.html">CONTACT</a>
 
     </nav>
 
+    <nav class="footer-legal"
+         aria-label="Legal navigation">
 
-    <nav
-      class="footer-legal"
-      aria-label="Legal navigation"
-    >
+      <a href="terms.html">TERMS & CONDITIONS</a>
 
-      <a href="terms.html">
-        TERMS & CONDITIONS
-      </a>
+      <a href="privacy.html">PRIVACY</a>
 
-      <a href="privacy.html">
-        PRIVACY
-      </a>
+      <a href="cookies.html">COOKIES</a>
 
-      <a href="cookies.html">
-        COOKIES
-      </a>
-
-      <a href="disclaimer.html">
-        DISCLAIMER
-      </a>
+      <a href="disclaimer.html">DISCLAIMER</a>
 
     </nav>
-
 
   </footer>
 
+  <!-- COOKIE CONSENT -->
 
-
-  <!-- ======================================================
-       COOKIE CONSENT
-       ====================================================== -->
-
-  <div
-    class="cookie-banner"
-    id="cookie-banner"
-    role="dialog"
-    aria-label="Cookie preferences"
-    aria-live="polite"
-    hidden
-  >
+  <div class="cookie-banner"
+       id="cookie-banner"
+       role="dialog"
+       aria-label="Cookie preferences"
+       aria-live="polite"
+       hidden>
 
     <div class="cookie-banner-copy">
 
       <strong>
+
         COOKIES. THE USEFUL KIND, NOT THE CHOCOLATE KIND. 🍪
+
       </strong>
 
       <p>
+
         I use analytics to see how people use No Beige Websites —
         things like which pages get visited and how people found the site.
+
         It helps me work out what's working and what's being completely ignored.
+
       </p>
 
       <a href="cookies.html">
+
         READ THE COOKIE POLICY
+
       </a>
 
     </div>
 
-
     <div class="cookie-banner-actions">
 
-      <button
-        type="button"
-        id="cookie-accept"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-accept"
+              class="cookie-btn">
+
         ACCEPT ANALYTICS
+
       </button>
 
-      <button
-        type="button"
-        id="cookie-reject"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-reject"
+              class="cookie-btn">
+
         NO THANKS
+
       </button>
 
     </div>
 
   </div>
 
-
-
-  <!-- ======================================================
-       MOBILE MENU
-       ====================================================== -->
+  <!-- MOBILE MENU -->
 
   <script>
 
@@ -1166,30 +1523,76 @@
     const mobileMenu =
       document.querySelector('.mobile-menu');
 
-
     if (menuButton && mobileMenu) {
 
-      menuButton.addEventListener('click', () => {
+      function setMenuState(isOpen) {
 
-        const isOpen =
-          mobileMenu.classList.toggle('is-open');
+        mobileMenu.classList.toggle('is-open', isOpen);
 
-        menuButton.classList.toggle(
-          'is-open',
-          isOpen
-        );
+        menuButton.classList.toggle('is-open', isOpen);
 
         menuButton.setAttribute(
           'aria-expanded',
-          isOpen ? 'true' : 'false'
+          String(isOpen)
         );
+
+        menuButton.setAttribute(
+          'aria-label',
+          isOpen
+            ? 'Close navigation menu'
+            : 'Open navigation menu'
+        );
+
+      }
+
+      menuButton.addEventListener('click', () => {
+
+        setMenuState(
+          !mobileMenu.classList.contains('is-open')
+        );
+
+      });
+
+      mobileMenu.querySelectorAll('a').forEach(link => {
+
+        link.addEventListener('click', () => {
+
+          setMenuState(false);
+
+        });
+
+      });
+
+      document.addEventListener('keydown', event => {
+
+        if (
+          event.key === 'Escape' &&
+          mobileMenu.classList.contains('is-open')
+        ) {
+
+          setMenuState(false);
+
+          menuButton.focus();
+
+        }
 
       });
 
     }
 
-  </script>
+    // AUTOMATIC FOOTER YEAR
 
+    const footerYear =
+      document.getElementById('footer-year');
+
+    if (footerYear) {
+
+      footerYear.textContent =
+        new Date().getFullYear();
+
+    }
+
+  </script>
 
 </body>
 
