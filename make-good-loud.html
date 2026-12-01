@@ -5,45 +5,252 @@
 
   <meta charset="UTF-8">
 
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-  <meta
-    name="description"
-    content="Make Good Loud is the No Beige Giveback. Every so often, No Beige Websites gives one small independent charity a complete custom website redesign free of design and build charges."
-  >
+  <meta name="description"
+        content="Make Good Loud is the No Beige Giveback, supporting selected small independent charities and not-for-profit organisations with custom website design and development, free of agreed design and build charges.">
 
-  <title>
-    Make Good Loud | The No Beige Giveback
-  </title>
-
+  <title>Make Good Loud | The No Beige Giveback</title>
 
   <!-- GOOGLE FONTS -->
 
-  <link
-    rel="preconnect"
-    href="https://fonts.googleapis.com"
-  >
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
 
-  <link
-    rel="preconnect"
-    href="https://fonts.gstatic.com"
-    crossorigin
-  >
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
+        rel="stylesheet">
 
+  <link rel="stylesheet" href="style.css?v=11">
 
-  <link
-    rel="stylesheet"
-    href="style.css?v=11"
-  >
+  <!-- ADDITIONAL STYLING -->
 
+  <style>
+
+    #nominate {
+      scroll-margin-top: 120px;
+    }
+
+    .nb-mgl-extra-section {
+      padding: clamp(60px, 8vw, 100px) 6%;
+      background: #fff0c8;
+      color: #242124;
+    }
+
+    .nb-mgl-extra-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .nb-mgl-extra-heading {
+      max-width: 850px;
+      margin: 0 auto 40px;
+      text-align: center;
+    }
+
+    .nb-mgl-extra-heading h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(34px, 5vw, 65px);
+      line-height: 1.1;
+      margin: 15px 0 25px;
+    }
+
+    .nb-mgl-extra-heading h2 span {
+      display: block;
+      font-family: 'Caveat', cursive;
+      color: #9e2353;
+      font-size: 1.15em;
+    }
+
+    .nb-mgl-extra-heading p {
+      line-height: 1.8;
+    }
+
+    .nb-mgl-process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .nb-mgl-process-card {
+      padding: 25px;
+      background: #fffaf4;
+      border: 2px solid #242124;
+      box-shadow: 4px 4px 0 #242124;
+    }
+
+    .nb-mgl-process-card > span {
+      display: block;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+    }
+
+    .nb-mgl-process-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 24px;
+      margin: 0 0 15px;
+    }
+
+    .nb-mgl-process-card p {
+      font-size: 14px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .nb-mgl-eligibility-note {
+      margin-top: 25px;
+      padding: 20px;
+      border: 2px solid currentColor;
+      line-height: 1.7;
+    }
+
+    .nb-mgl-eligibility-note strong {
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    .nb-mgl-nomination-options {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin: 25px 0;
+    }
+
+    .nb-mgl-nomination-options .btn {
+      text-align: center;
+    }
+
+    .nb-mgl-secondary-button {
+      display: inline-block;
+      padding: 15px 22px;
+      background: #fffaf4;
+      color: #242124;
+      border: 2px solid #242124;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 900;
+      box-shadow: 4px 4px 0 #242124;
+    }
+
+    .nb-mgl-secondary-button:hover {
+      background: #ffd3df;
+    }
+
+    .nb-mgl-secondary-button:focus-visible {
+      outline: 3px solid currentColor;
+      outline-offset: 5px;
+    }
+
+    .nb-mgl-privacy-note {
+      max-width: 700px;
+      margin: 20px auto 0;
+      font-size: 13px;
+      line-height: 1.7;
+      text-align: center;
+    }
+
+    .nb-mgl-privacy-note a {
+      color: inherit;
+      font-weight: 800;
+      text-decoration: underline;
+    }
+
+    .nb-mgl-community-section {
+      padding: clamp(60px, 8vw, 100px) 6%;
+      background: #dcefe5;
+      color: #242124;
+    }
+
+    .nb-mgl-community-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .nb-mgl-community-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .nb-mgl-community-card {
+      display: flex;
+      flex-direction: column;
+      padding: 28px;
+      background: #fffaf4;
+      border: 2px solid #242124;
+      box-shadow: 4px 4px 0 #242124;
+    }
+
+    .nb-mgl-community-card > span {
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    .nb-mgl-community-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 27px;
+      margin: 15px 0;
+    }
+
+    .nb-mgl-community-card p {
+      font-size: 15px;
+      line-height: 1.7;
+      margin: 0 0 20px;
+    }
+
+    .nb-mgl-community-card a {
+      margin-top: auto;
+      color: #9e2353;
+      font-size: 12px;
+      font-weight: 900;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    @media (max-width: 1000px) {
+
+      .nb-mgl-process-grid,
+      .nb-mgl-community-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+    }
+
+    @media (max-width: 600px) {
+
+      .nb-mgl-process-grid,
+      .nb-mgl-community-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nb-mgl-nomination-options {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .nb-mgl-secondary-button {
+        text-align: center;
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .mgl-strip-track {
+        animation: none !important;
+      }
+
+    }
+
+  </style>
 
   <!-- COOKIE CONSENT + GOOGLE ANALYTICS -->
 
@@ -51,212 +258,161 @@
 
 </head>
 
-
 <body class="make-good-loud-page">
 
-
-  <!-- ======================================================
-       HEADER
-       ====================================================== -->
+  <!-- HEADER -->
 
   <header class="site-header">
 
+    <a href="index.html"
+       class="header-logo"
+       aria-label="No Beige Websites home">
 
-    <!-- LOGO -->
-
-    <a
-      href="index.html"
-      class="header-logo"
-      aria-label="No Beige Websites home"
-    >
-
-      <img
-        src="images/logono.png"
-        alt="No Beige Websites"
-      >
+      <img src="images/logono.png"
+           alt="No Beige Websites">
 
     </a>
-
 
     <!-- DESKTOP NAVIGATION -->
 
-    <nav class="main-nav">
+    <nav class="main-nav"
+         aria-label="Main navigation">
 
-      <a href="index.html">
-        HOME
-      </a>
+      <a href="index.html">HOME</a>
 
-      <a href="services.html">
-        WHAT I DO
-      </a>
+      <a href="services.html">WHAT I DO</a>
 
-      <a href="work.html">
-        THE WORK
-      </a>
+      <a href="services.html#website-types">WHO IT'S FOR</a>
 
-      <a href="pricing.html">
-        PRICING
-      </a>
+      <a href="work.html">THE WORK</a>
 
-      <a href="about.html">
-        WHO THE HELL AM I?
-      </a>
+      <a href="pricing.html">PRICING</a>
 
-      <a
-        href="make-good-loud.html"
-        class="active"
-      >
+      <a href="about.html">ABOUT</a>
+
+      <a href="make-good-loud.html"
+         class="active"
+         aria-current="page">
+
         MAKE GOOD LOUD
+
       </a>
 
-      <a href="contact.html">
-        CONTACT
-      </a>
+      <a href="contact.html">CONTACT</a>
 
     </nav>
-
 
     <!-- MOBILE MENU BUTTON -->
 
-    <button
-      class="mobile-menu-toggle"
-      type="button"
-      aria-label="Open navigation menu"
-      aria-expanded="false"
-      aria-controls="mobile-menu"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
+    <button class="mobile-menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu">
 
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </button>
 
     <!-- MOBILE NAVIGATION -->
 
-    <nav
-      class="mobile-menu"
-      id="mobile-menu"
-      aria-label="Mobile navigation"
-    >
+    <nav class="mobile-menu"
+         id="mobile-menu"
+         aria-label="Mobile navigation">
 
-      <a href="index.html">
-        HOME
-      </a>
+      <a href="index.html">HOME</a>
+      <a href="services.html">WHAT I DO</a>
+      <a href="services.html#website-types">WHO IT'S FOR</a>
+      <a href="services.html#weddings">WEDDING WEBSITES</a>
+      <a href="services.html#occasions">SPECIAL OCCASIONS</a>
+      <a href="services.html#personal">PERSONAL WEBSITES</a>
+      <a href="services.html#community">CHARITIES & COMMUNITIES</a>
+      <a href="services.html#memorial">MEMORIAL WEBSITES</a>
+      <a href="services.html#website-audit">WEBSITE AUDITS</a>
+      <a href="work.html">THE WORK</a>
+      <a href="pricing.html">PRICING</a>
+      <a href="about.html">WHO THE HELL AM I?</a>
 
-      <a href="services.html">
-        WHAT I DO
-      </a>
+      <a href="make-good-loud.html"
+         class="active"
+         aria-current="page">
 
-      <a href="work.html">
-        THE WORK
-      </a>
-
-      <a href="pricing.html">
-        PRICING
-      </a>
-
-      <a href="about.html">
-        WHO THE HELL AM I?
-      </a>
-
-      <a
-        href="make-good-loud.html"
-        class="active"
-      >
         MAKE GOOD LOUD
+
       </a>
 
-      <a href="contact.html">
-        CONTACT
-      </a>
+      <a href="contact.html">CONTACT</a>
 
     </nav>
 
+    <a href="contact.html"
+       class="header-cta">
 
-    <!-- CTA -->
-
-    <a
-      href="contact.html"
-      class="header-cta"
-    >
       LET'S TALK
       <span>→</span>
-    </a>
 
+    </a>
 
   </header>
 
-
-
   <main>
 
-
-    <!-- ======================================================
-         MAKE GOOD LOUD HERO
-         ====================================================== -->
+    <!-- MAKE GOOD LOUD HERO -->
 
     <section class="mgl-hero">
 
       <div class="mgl-hero-inner">
 
-
         <p class="mgl-eyebrow">
-          THE NO BEIGE GIVEBACK
-        </p>
 
+          THE NO BEIGE GIVEBACK
+
+        </p>
 
         <h1 class="mgl-title">
 
-          <span class="mgl-make">
-            MAKE
-          </span>
+          <span class="mgl-make">MAKE</span>
 
-          <span class="mgl-good">
-            GOOD
-          </span>
+          <span class="mgl-good">GOOD</span>
 
-          <span class="mgl-loud">
-            LOUD.
-          </span>
+          <span class="mgl-loud">LOUD.</span>
 
         </h1>
 
-
         <p class="mgl-hero-line">
-          Big hearts deserve bigger voices.
-        </p>
 
+          Big hearts deserve bigger voices.
+
+        </p>
 
         <p class="mgl-hero-copy">
 
           Every so often, No Beige Websites chooses
-          one small independent charity and gives
-          their website a complete redesign.
+          one small independent charity or
+          not-for-profit organisation and gives
+          their website a complete custom redesign.
 
           <strong>
-            Free of charge.
+
+            No design or build charges.
+
           </strong>
 
         </p>
 
+        <a href="#nominate"
+           class="btn btn-pink mgl-hero-button">
 
-        <a
-          href="#nominate"
-          class="btn btn-pink mgl-hero-button"
-        >
-          NOMINATE A CHARITY
+          NOMINATE AN ORGANISATION
+
         </a>
 
-
       </div>
 
-
-      <!-- DECORATIVE AMPLIFYING WORDS -->
-
-      <div
-        class="mgl-echo"
-        aria-hidden="true"
-      >
+      <div class="mgl-echo"
+           aria-hidden="true">
 
         <span>GOOD</span>
         <span>GOOD</span>
@@ -264,15 +420,10 @@
         <span>GOOD</span>
 
       </div>
-
 
     </section>
 
-
-
-    <!-- ======================================================
-         STATEMENT STRIP
-         ====================================================== -->
+    <!-- STATEMENT STRIP -->
 
     <section class="mgl-strip">
 
@@ -292,229 +443,249 @@
 
     </section>
 
-
-
-    <!-- ======================================================
-         WHY MAKE GOOD LOUD?
-         ====================================================== -->
+    <!-- WHY MAKE GOOD LOUD -->
 
     <section class="mgl-why">
 
       <div class="mgl-section-heading">
 
         <p class="mgl-small-heading">
+
           WHY WE'RE DOING IT
+
         </p>
 
-
         <h2>
+
           DOING GOOD SHOULDN'T
-          <span>
-            mean blending in.
-          </span>
+
+          <span>mean blending in.</span>
+
         </h2>
 
       </div>
 
-
       <div class="mgl-why-grid">
-
 
         <div class="mgl-why-big">
 
           <p>
+
             Small independent charities do some
             bloody incredible work.
+
           </p>
 
         </div>
-
 
         <div class="mgl-why-copy">
 
           <p>
+
             They also don't usually have the budgets,
             teams or resources of the massive organisations.
+
           </p>
 
           <p>
+
             Which means the website can become the thing
             that gets pushed to the bottom of the list.
+
           </p>
 
           <p>
+
             And that's a problem.
+
           </p>
 
           <p>
-            Because a website isn't just there to look pretty.
-            It can help people discover a charity, understand
-            what it does, ask for help, volunteer, donate,
-            support a campaign or simply realise that
-            somebody out there gives a damn.
+
+            Because a website isn't just there
+            to look pretty.
+
+            It can help people discover an organisation,
+            understand what it does, ask for help,
+            volunteer, donate, support a campaign
+            or simply realise that somebody
+            out there gives a damn.
+
           </p>
 
           <p>
+
+            A small budget shouldn't mean
+            an organisation has to settle for
+            a website that doesn't properly
+            represent its work.
+
+          </p>
+
+          <p>
+
             <strong>
+
               Brilliant work shouldn't have to whisper
               just because the budget is small.
+
             </strong>
+
           </p>
 
         </div>
 
-
       </div>
 
     </section>
 
-
-
-    <!-- ======================================================
-         THE PROMISE
-         ====================================================== -->
+    <!-- THE PROMISE -->
 
     <section class="mgl-promise">
 
-
       <p class="mgl-small-heading">
+
         WHAT DOES FREE ACTUALLY MEAN?
+
       </p>
 
-
       <h2>
-        A PROPER WEBSITE.
-        <span>
-          NOT A FREEBIE WEBSITE.
-        </span>
-      </h2>
 
+        A PROPER WEBSITE.
+
+        <span>NOT A FREEBIE WEBSITE.</span>
+
+      </h2>
 
       <div class="mgl-promise-grid">
 
-
         <article class="mgl-promise-card">
 
-          <span class="mgl-card-number">
-            01
-          </span>
+          <span class="mgl-card-number">01</span>
 
           <h3>
+
             NO CUT-DOWN VERSION.
+
           </h3>
 
           <p>
-            Being chosen for Make Good Loud doesn't mean
-            getting the watered-down version of what
-            paying clients receive.
+
+            Being chosen for Make Good Loud
+            doesn't mean getting a watered-down
+            version of the care and attention
+            that paying clients receive.
+
+            The website will be built around
+            the organisation's agreed requirements.
+
           </p>
 
         </article>
 
-
         <article class="mgl-promise-card">
 
-          <span class="mgl-card-number">
-            02
-          </span>
+          <span class="mgl-card-number">02</span>
 
           <h3>
+
             NO SAD LITTLE TEMPLATE.
+
           </h3>
 
           <p>
-            The website will be designed around the charity,
-            its work, its personality and the people
+
+            The website will be designed around
+            the organisation, its work,
+            its personality and the people
             it needs to reach.
+
           </p>
 
         </article>
 
-
         <article class="mgl-promise-card">
 
-          <span class="mgl-card-number">
-            03
-          </span>
+          <span class="mgl-card-number">03</span>
 
           <h3>
+
             NO SNEAKY UPSELL.
+
           </h3>
 
           <p>
+
             This isn't "here's your free homepage,
             now pay us for everything else."
+
             The agreed design and build is free.
+
+            Any optional extras or third-party costs
+            will be explained before work begins.
+
           </p>
 
         </article>
-
 
       </div>
 
-
       <div class="mgl-promise-statement">
 
-        <span>
-          THEY GET
-        </span>
+        <span>THEY GET</span>
 
         <strong>
+
           THE FULL NO BEIGE TREATMENT.
+
         </strong>
 
       </div>
 
-
     </section>
 
-
-
-    <!-- ======================================================
-         WHAT THEY GET
-         ====================================================== -->
+    <!-- WHAT THEY GET -->
 
     <section class="mgl-get">
-
 
       <div class="mgl-section-heading">
 
         <p class="mgl-small-heading">
+
           THE GOOD STUFF
+
         </p>
 
         <h2>
+
           WHAT DO THEY
-          <span>
-            actually get?
-          </span>
+
+          <span>actually get?</span>
+
         </h2>
 
       </div>
 
-
       <div class="mgl-get-grid">
 
-
         <div class="mgl-get-item">
 
           <span>◆</span>
 
           <div>
 
-            <h3>
-              CUSTOM DESIGN
-            </h3>
+            <h3>CUSTOM DESIGN</h3>
 
             <p>
-              Designed for the charity rather than
+
+              Designed for the organisation rather than
               squeezed into somebody else's template.
+
             </p>
 
           </div>
 
         </div>
-
 
         <div class="mgl-get-item">
 
@@ -522,19 +693,18 @@
 
           <div>
 
-            <h3>
-              RESPONSIVE BUILD
-            </h3>
+            <h3>RESPONSIVE BUILD</h3>
 
             <p>
-              Built to work properly across desktop,
-              tablet and mobile.
+
+              Built to work properly across
+              desktop, tablet and mobile.
+
             </p>
 
           </div>
 
         </div>
-
 
         <div class="mgl-get-item">
 
@@ -542,19 +712,18 @@
 
           <div>
 
-            <h3>
-              THEIR ACTUAL PERSONALITY
-            </h3>
+            <h3>THEIR ACTUAL PERSONALITY</h3>
 
             <p>
+
               Because charities aren't interchangeable
               and their websites shouldn't be either.
+
             </p>
 
           </div>
 
         </div>
-
 
         <div class="mgl-get-item">
 
@@ -562,486 +731,930 @@
 
           <div>
 
-            <h3>
-              A WEBSITE WITH A JOB TO DO
-            </h3>
+            <h3>A WEBSITE WITH A JOB TO DO</h3>
 
             <p>
-              Built around what matters to them —
+
+              Built around what matters to them,
               whether that's reaching people,
               attracting volunteers, raising awareness
               or encouraging support.
+
             </p>
 
           </div>
 
         </div>
 
+        <div class="mgl-get-item">
+
+          <span>◆</span>
+
+          <div>
+
+            <h3>CLEAR INFORMATION</h3>
+
+            <p>
+
+              Thoughtful navigation,
+              readable content and a structure
+              that helps visitors find
+              the information they need.
+
+            </p>
+
+          </div>
+
+        </div>
+
+        <div class="mgl-get-item">
+
+          <span>◆</span>
+
+          <div>
+
+            <h3>ACCESSIBILITY CONSIDERATIONS</h3>
+
+            <p>
+
+              Attention to readable typography,
+              colour contrast, keyboard navigation,
+              descriptive image text and mobile usability.
+
+            </p>
+
+          </div>
+
+        </div>
+
+        <div class="mgl-get-item">
+
+          <span>◆</span>
+
+          <div>
+
+            <h3>SEARCH ENGINE FOUNDATIONS</h3>
+
+            <p>
+
+              Appropriate page titles,
+              descriptions and content structure
+              to help search engines understand
+              the website.
+
+            </p>
+
+          </div>
+
+        </div>
+
+        <div class="mgl-get-item">
+
+          <span>◆</span>
+
+          <div>
+
+            <h3>CLEAR HANDOVER</h3>
+
+            <p>
+
+              An explanation of the website,
+              its hosting arrangements,
+              any ongoing costs and the agreed
+              ownership and access arrangements.
+
+            </p>
+
+          </div>
+
+        </div>
 
       </div>
 
-
     </section>
 
-
-
-    <!-- ======================================================
-         WHO CAN BE NOMINATED?
-         ====================================================== -->
+    <!-- WHO CAN BE NOMINATED -->
 
     <section class="mgl-who">
 
-
       <div class="mgl-who-inner">
-
 
         <div class="mgl-who-heading">
 
           <p class="mgl-small-heading">
+
             WHO ARE WE LOOKING FOR?
+
           </p>
 
           <h2>
+
             SMALL.
-            <span>
-              INDEPENDENT.
-            </span>
+
+            <span>INDEPENDENT.</span>
+
             DOING SOMETHING GOOD.
+
           </h2>
 
         </div>
 
-
         <div class="mgl-who-copy">
 
           <p>
+
             Make Good Loud is for small independent
             charities and not-for-profit organisations
-            that could genuinely benefit from a stronger
-            online presence.
+            that could genuinely benefit from
+            a stronger online presence.
+
           </p>
 
           <p>
+
             Maybe they're doing incredible work locally.
+
             Maybe they're run by a tiny team.
-            Maybe most of their money quite rightly goes
-            into helping people rather than making
-            their website look fancy.
+
+            Maybe most of their money quite rightly
+            goes into helping people rather than
+            making their website look fancy.
+
           </p>
 
           <p>
+
             They don't need to have the worst website
             on the internet to qualify.
+
+            They might not even have a website yet.
+
           </p>
 
           <p>
+
             <strong>
+
               What they're doing matters more than
               how ugly their current homepage is.
+
             </strong>
+
           </p>
 
           <p class="mgl-self-nominate">
-            And yes — charities can nominate themselves.
+
+            And yes — organisations can nominate themselves.
+
             No imaginary friend called Susan required.
+
+          </p>
+
+          <div class="nb-mgl-eligibility-note">
+
+            <strong>
+
+              A LITTLE BIT OF CLARITY.
+
+            </strong>
+
+            <p>
+
+              Make Good Loud is a discretionary
+              giveback initiative operated by
+              No Beige Websites.
+
+              Nominations are considered individually
+              and selection depends on the organisation's
+              circumstances, project requirements
+              and available capacity.
+
+              A nomination does not guarantee
+              a free website.
+
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- HOW SELECTION WORKS -->
+
+    <section class="nb-mgl-extra-section">
+
+      <div class="nb-mgl-extra-inner">
+
+        <div class="nb-mgl-extra-heading">
+
+          <p class="mgl-small-heading">
+
+            HOW IT ACTUALLY WORKS
+
+          </p>
+
+          <h2>
+
+            GOOD PEOPLE.
+
+            <span>A straightforward process.</span>
+
+          </h2>
+
+          <p>
+
+            No complicated competition,
+            no entry fee and no popularity contest.
+
+            Just an opportunity to help
+            an organisation doing something worthwhile.
+
           </p>
 
         </div>
 
+        <div class="nb-mgl-process-grid">
+
+          <article class="nb-mgl-process-card">
+
+            <span>01 ◆ NOMINATE</span>
+
+            <h3>Tell us about them.</h3>
+
+            <p>
+
+              Nominate an organisation you know
+              or nominate your own organisation.
+
+              Tell us what they do and why
+              a new website could help.
+
+            </p>
+
+          </article>
+
+          <article class="nb-mgl-process-card">
+
+            <span>02 ◆ REVIEW</span>
+
+            <h3>We consider the nominations.</h3>
+
+            <p>
+
+              When capacity becomes available,
+              nominations are reviewed based on
+              need, potential benefit and
+              the feasibility of the project.
+
+            </p>
+
+          </article>
+
+          <article class="nb-mgl-process-card">
+
+            <span>03 ◆ AGREE</span>
+
+            <h3>We work out the details.</h3>
+
+            <p>
+
+              The selected organisation is contacted
+              to discuss its requirements,
+              website content, project scope,
+              timescale and any third-party costs.
+
+            </p>
+
+          </article>
+
+          <article class="nb-mgl-process-card">
+
+            <span>04 ◆ BUILD</span>
+
+            <h3>We make good louder.</h3>
+
+            <p>
+
+              The agreed website is designed,
+              built and prepared for launch
+              with no charges for the agreed
+              design and development work.
+
+            </p>
+
+          </article>
+
+        </div>
 
       </div>
 
-
     </section>
 
-
-
-    <!-- ======================================================
-         THE CATCH
-         ====================================================== -->
+    <!-- THE CATCH -->
 
     <section class="mgl-catch">
 
-
       <p class="mgl-small-heading">
-        SO... WHAT'S THE CATCH?
-      </p>
 
+        SO... WHAT'S THE CATCH?
+
+      </p>
 
       <h2>
+
         THERE
-        <span>
-          ISN'T ONE.
-        </span>
+
+        <span>ISN'T ONE.</span>
+
       </h2>
 
-
       <p class="mgl-catch-lead">
+
         No competition entry fee.
+
         No design fee.
+
         No "free website" that suddenly costs
         £900 once somebody reads the small print.
+
       </p>
 
-
       <p>
-        When No Beige has the capacity, we'll choose
-        a nominated charity and offer them a custom
+
+        When No Beige has the capacity,
+        we'll choose a nominated organisation
+        and offer them an agreed custom
         website design and build for free.
-      </p>
 
+      </p>
 
       <p>
-        The only costs that may remain are unavoidable
+
+        The only costs that may remain are
         third-party costs such as a domain name,
-        paid services or anything else the charity
-        chooses to add that isn't part of the agreed build.
-        We'll always make that clear before anything starts.
+        hosting where required, paid services
+        or optional functionality outside
+        the agreed project scope.
+
+        We'll always make those clear
+        before anything starts.
+
       </p>
 
+      <p>
+
+        Ongoing maintenance, future changes,
+        additional functionality and third-party
+        subscriptions are not automatically included.
+
+        Any arrangements for these will be
+        discussed separately.
+
+      </p>
+
+      <p>
+
+        There is no requirement to purchase
+        an ongoing No Beige maintenance package
+        simply because an organisation
+        has been selected.
+
+      </p>
 
       <p class="mgl-catch-final">
-        That's it.
-        <strong>
-          Good people doing good things.
-          We make them louder.
-        </strong>
-      </p>
 
+        That's it.
+
+        <strong>
+
+          Good people doing good things.
+
+          We make them louder.
+
+        </strong>
+
+      </p>
 
     </section>
 
+    <!-- NOMINATION -->
 
-
-    <!-- ======================================================
-         NOMINATION
-         ====================================================== -->
-
-    <section
-      class="mgl-nominate"
-      id="nominate"
-    >
-
+    <section class="mgl-nominate"
+             id="nominate">
 
       <div class="mgl-nominate-inner">
 
-
         <p class="mgl-small-heading">
-          KNOW SOME GOOD?
-        </p>
 
+          KNOW SOME GOOD?
+
+        </p>
 
         <h2>
+
           TELL US
-          <span>
-            ABOUT THEM.
-          </span>
+
+          <span>ABOUT THEM.</span>
+
         </h2>
 
-
         <p class="mgl-nominate-intro">
-          Know a small independent charity that deserves
-          a louder online voice?
+
+          Know a small independent charity
+          or not-for-profit organisation
+          that deserves a louder online voice?
+
           Nominate them for Make Good Loud.
+
         </p>
 
-
         <div class="mgl-nomination-details">
-
 
           <div class="mgl-nomination-detail">
 
             <span>01</span>
 
             <p>
+
               <strong>WHO ARE THEY?</strong><br>
-              Tell us the charity's name.
+
+              Tell us the organisation's name
+              and a little about what it does.
+
             </p>
 
           </div>
-
 
           <div class="mgl-nomination-detail">
 
             <span>02</span>
 
             <p>
+
               <strong>WHERE ARE THEY ONLINE?</strong><br>
-              Send us a link to their current website,
+
+              Send us a link to their current website
+              or public social media page,
               if they have one.
+
             </p>
 
           </div>
-
 
           <div class="mgl-nomination-detail">
 
             <span>03</span>
 
             <p>
+
               <strong>WHY THEM?</strong><br>
-              Tell us why you think they deserve
-              a Make Good Loud website.
+
+              Tell us how a Make Good Loud website
+              could help their organisation
+              and the people they support.
+
             </p>
 
           </div>
-
 
           <div class="mgl-nomination-detail">
 
             <span>04</span>
 
             <p>
+
               <strong>WHO ARE YOU?</strong><br>
+
               Tell us your name and, if relevant,
-              how you know the charity.
+              how you know the organisation.
+
             </p>
 
           </div>
 
+        </div>
+
+        <div class="nb-mgl-nomination-options">
+
+          <a href="mailto:nobeigewebsites@gmail.com?subject=Make%20Good%20Loud%20-%20Nomination&body=ORGANISATION%20NAME%3A%0D%0A%0D%0AWHAT%20DO%20THEY%20DO%3F%0D%0A%0D%0AWEBSITE%20OR%20SOCIAL%20MEDIA%20LINK%3A%0D%0A%0D%0AHOW%20COULD%20A%20NEW%20WEBSITE%20HELP%20THEM%3F%0D%0A%0D%0AYOUR%20NAME%3A%0D%0A%0D%0AHOW%20DO%20YOU%20KNOW%20THE%20ORGANISATION%3F%20%28OPTIONAL%29%3A%0D%0A%0D%0AANYTHING%20ELSE%20WE%20SHOULD%20KNOW%3F%0D%0A"
+             class="btn btn-pink mgl-nominate-button">
+
+            NOMINATE BY EMAIL →
+
+          </a>
+
+          <a href="contact.html?category=Make%20Good%20Loud&amp;package=Make%20Good%20Loud"
+             class="nb-mgl-secondary-button">
+
+            USE THE ONLINE FORM →
+
+          </a>
 
         </div>
 
-
-        <a
-          href="mailto:nobeigewebsites@gmail.com?subject=Make%20Good%20Loud%20-%20Charity%20Nomination&body=CHARITY%20NAME%3A%0D%0A%0D%0ACHARITY%20WEBSITE%3A%0D%0A%0D%0AWHY%20DO%20YOU%20THINK%20THEY%20DESERVE%20A%20MAKE%20GOOD%20LOUD%20WEBSITE%3F%0D%0A%0D%0AYOUR%20NAME%3A%0D%0A%0D%0AHOW%20DO%20YOU%20KNOW%20THE%20CHARITY%3F%20%28OPTIONAL%29%3A%0D%0A%0D%0AANYTHING%20ELSE%20WE%20SHOULD%20KNOW%3F%0D%0A"
-          class="btn btn-pink mgl-nominate-button"
-        >
-          NOMINATE A CHARITY →
-        </a>
-
-
         <p class="mgl-nominate-note">
-          Clicking the button opens an email with
-          everything you need to fill in.
+
+          The email option opens a prepared message
+          with everything you need to fill in.
+
+          Alternatively, use the online enquiry form
+          and tell us about your nomination.
+
           Nice and easy.
+
         </p>
 
+        <p class="nb-mgl-privacy-note">
+
+          Please only provide publicly available
+          organisation information and your own
+          contact details.
+
+          Do not include confidential information
+          about beneficiaries, service users
+          or vulnerable individuals.
+
+          Read the
+
+          <a href="privacy.html">Privacy Policy</a>
+
+          for information about how enquiries
+          and nominations are handled.
+
+        </p>
 
       </div>
 
-
     </section>
 
-
-
-    <!-- ======================================================
-         FUTURE PROJECTS
-         ====================================================== -->
+    <!-- FUTURE PROJECTS -->
 
     <section class="mgl-projects">
 
-
       <p class="mgl-small-heading">
-        MAKE GOOD LOUD PROJECTS
-      </p>
 
+        MAKE GOOD LOUD PROJECTS
+
+      </p>
 
       <h2>
+
         WATCH THIS
-        <span>
-          space.
-        </span>
+
+        <span>space.</span>
+
       </h2>
 
-
       <p>
-        When our first Make Good Loud website
-        goes live, you'll find it here.
-      </p>
 
+        When our first Make Good Loud website
+        goes live, you'll find it here,
+        subject to the organisation's permission.
+
+      </p>
 
       <div class="mgl-project-placeholder">
 
         <span>
+
           GOOD THINGS COMING.
+
         </span>
 
       </div>
 
+    </section>
+
+    <!-- OTHER COMMUNITY WEBSITE SERVICES -->
+
+    <section class="nb-mgl-community-section">
+
+      <div class="nb-mgl-community-inner">
+
+        <div class="nb-mgl-extra-heading">
+
+          <p class="mgl-small-heading">
+
+            GOOD WORK DOESN'T HAVE TO WAIT
+
+          </p>
+
+          <h2>
+
+            MORE WAYS TO HELP.
+
+            <span>Because every organisation is different.</span>
+
+          </h2>
+
+          <p>
+
+            Make Good Loud is a separate giveback initiative
+            with limited availability.
+
+            If your organisation needs a website sooner,
+            No Beige also offers paid website services
+            for charities, community groups,
+            clubs and not-for-profit organisations.
+
+          </p>
+
+        </div>
+
+        <div class="nb-mgl-community-grid">
+
+          <article class="nb-mgl-community-card">
+
+            <span>BUILD</span>
+
+            <h3>
+
+              Charity & Community Websites
+
+            </h3>
+
+            <p>
+
+              Custom websites for charities,
+              CICs, community groups,
+              clubs, societies and organisations
+              doing something worthwhile.
+
+              Built around your actual needs
+              and available budget.
+
+            </p>
+
+            <a href="services.html#community">
+
+              EXPLORE COMMUNITY WEBSITES →
+
+            </a>
+
+          </article>
+
+          <article class="nb-mgl-community-card">
+
+            <span>IMPROVE</span>
+
+            <h3>
+
+              Website Audits & Improvements
+
+            </h3>
+
+            <p>
+
+              Already have a website?
+
+              Explore website audits,
+              accessibility considerations,
+              navigation improvements,
+              redesigns and technical fixes.
+
+              Not everything needs replacing.
+
+            </p>
+
+            <a href="services.html#website-audit">
+
+              EXPLORE WEBSITE HEALTH →
+
+            </a>
+
+          </article>
+
+          <article class="nb-mgl-community-card">
+
+            <span>SAVE</span>
+
+            <h3>
+
+              Website Running-Cost Reviews
+
+            </h3>
+
+            <p>
+
+              Find out whether your organisation
+              could reduce unnecessary domain,
+              hosting or website-related costs.
+
+              More money available for the work
+              that actually matters.
+
+            </p>
+
+            <a href="contact.html?category=Website%20cost%20review&amp;service=Hosting%20and%20domain%20review">
+
+              ASK ABOUT A COST REVIEW →
+
+            </a>
+
+          </article>
+
+        </div>
+
+      </div>
 
     </section>
 
-
-
-    <!-- ======================================================
-         FINAL CTA
-         ====================================================== -->
+    <!-- FINAL CTA -->
 
     <section class="mgl-final">
 
-
       <p>
+
         GOOD WORK SHOULDN'T WHISPER.
+
       </p>
 
-
       <h2>
+
         LET'S MAKE
-        <span>
-          GOOD LOUD.
-        </span>
+
+        <span>GOOD LOUD.</span>
+
       </h2>
 
+      <a href="#nominate"
+         class="btn btn-pink">
 
-      <a
-        href="#nominate"
-        class="btn btn-pink"
-      >
-        NOMINATE A CHARITY
+        NOMINATE AN ORGANISATION
+
       </a>
-
 
     </section>
 
-
   </main>
 
-
-
-  <!-- ======================================================
-       FOOTER
-       ====================================================== -->
+  <!-- FOOTER -->
 
   <footer class="site-footer site-footer-expanded">
-
 
     <div class="footer-brand">
 
       <strong>
+
         NO BEIGE WEBSITES
+
       </strong>
 
       <span>
-        BESPOKE WEBSITES WITH PERSONALITY
+
+        FOR BUSINESS. FOR LIFE. WITH PERSONALITY.
+
       </span>
 
       <span>
-        © 2026 No Beige Websites
+
+        © <span id="footer-year">2026</span>
+        No Beige Websites
+
       </span>
 
     </div>
 
+    <nav class="footer-nav"
+         aria-label="Footer navigation">
 
-    <nav
-      class="footer-nav"
-      aria-label="Footer navigation"
-    >
+      <a href="services.html#business">
 
-      <a href="services.html">
-        WHAT I DO
+        BUSINESS WEBSITES
+
       </a>
 
-      <a href="work.html">
-        THE WORK
+      <a href="services.html#weddings">
+
+        WEDDING WEBSITES
+
       </a>
 
-      <a href="pricing.html">
-        PRICING
+      <a href="services.html#occasions">
+
+        SPECIAL OCCASIONS
+
       </a>
 
-      <a href="about.html">
-        ABOUT
+      <a href="services.html#personal">
+
+        PERSONAL WEBSITES
+
       </a>
+
+      <a href="services.html#community">
+
+        CHARITIES & COMMUNITIES
+
+      </a>
+
+      <a href="services.html#memorial">
+
+        MEMORIAL WEBSITES
+
+      </a>
+
+      <a href="services.html#website-audit">
+
+        WEBSITE AUDITS
+
+      </a>
+
+      <a href="services.html">WHAT I DO</a>
+
+      <a href="work.html">THE WORK</a>
+
+      <a href="pricing.html">PRICING</a>
+
+      <a href="about.html">ABOUT</a>
 
       <a href="make-good-loud.html">
+
         MAKE GOOD LOUD
+
       </a>
 
-      <a href="contact.html">
-        CONTACT
-      </a>
+      <a href="contact.html">CONTACT</a>
 
     </nav>
 
+    <nav class="footer-legal"
+         aria-label="Legal navigation">
 
-    <nav
-      class="footer-legal"
-      aria-label="Legal navigation"
-    >
+      <a href="terms.html">TERMS & CONDITIONS</a>
 
-      <a href="terms.html">
-        TERMS & CONDITIONS
-      </a>
+      <a href="privacy.html">PRIVACY</a>
 
-      <a href="privacy.html">
-        PRIVACY
-      </a>
+      <a href="cookies.html">COOKIES</a>
 
-      <a href="cookies.html">
-        COOKIES
-      </a>
-
-      <a href="disclaimer.html">
-        DISCLAIMER
-      </a>
+      <a href="disclaimer.html">DISCLAIMER</a>
 
     </nav>
-
 
   </footer>
 
+  <!-- COOKIE CONSENT -->
 
-
-  <!-- ======================================================
-       COOKIE CONSENT
-       ====================================================== -->
-
-  <div
-    class="cookie-banner"
-    id="cookie-banner"
-    role="dialog"
-    aria-label="Cookie preferences"
-    aria-live="polite"
-    hidden
-  >
+  <div class="cookie-banner"
+       id="cookie-banner"
+       role="dialog"
+       aria-label="Cookie preferences"
+       aria-live="polite"
+       hidden>
 
     <div class="cookie-banner-copy">
 
       <strong>
+
         COOKIES. THE USEFUL KIND, NOT THE CHOCOLATE KIND. 🍪
+
       </strong>
 
       <p>
-        I use analytics to see how people use No Beige Websites —
-        things like which pages get visited and how people found the site.
-        It helps me work out what's working and what's being completely ignored.
+
+        I use analytics to see how people use
+        No Beige Websites — things like which pages
+        get visited and how people found the site.
+
+        It helps me work out what's working
+        and what's being completely ignored.
+
       </p>
 
       <a href="cookies.html">
+
         READ THE COOKIE POLICY
+
       </a>
 
     </div>
 
-
     <div class="cookie-banner-actions">
 
-      <button
-        type="button"
-        id="cookie-accept"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-accept"
+              class="cookie-btn">
+
         ACCEPT ANALYTICS
+
       </button>
 
-      <button
-        type="button"
-        id="cookie-reject"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-reject"
+              class="cookie-btn">
+
         NO THANKS
+
       </button>
 
     </div>
 
   </div>
 
-
-
-  <!-- ======================================================
-       MOBILE MENU
-       ====================================================== -->
+  <!-- MOBILE MENU -->
 
   <script>
 
@@ -1051,30 +1664,76 @@
     const mobileMenu =
       document.querySelector('.mobile-menu');
 
-
     if (menuButton && mobileMenu) {
 
-      menuButton.addEventListener('click', () => {
+      function setMenuState(isOpen) {
 
-        const isOpen =
-          mobileMenu.classList.toggle('is-open');
+        mobileMenu.classList.toggle('is-open', isOpen);
 
-        menuButton.classList.toggle(
-          'is-open',
-          isOpen
-        );
+        menuButton.classList.toggle('is-open', isOpen);
 
         menuButton.setAttribute(
           'aria-expanded',
-          isOpen ? 'true' : 'false'
+          String(isOpen)
         );
+
+        menuButton.setAttribute(
+          'aria-label',
+          isOpen
+            ? 'Close navigation menu'
+            : 'Open navigation menu'
+        );
+
+      }
+
+      menuButton.addEventListener('click', () => {
+
+        setMenuState(
+          !mobileMenu.classList.contains('is-open')
+        );
+
+      });
+
+      mobileMenu.querySelectorAll('a').forEach(link => {
+
+        link.addEventListener('click', () => {
+
+          setMenuState(false);
+
+        });
+
+      });
+
+      document.addEventListener('keydown', event => {
+
+        if (
+          event.key === 'Escape' &&
+          mobileMenu.classList.contains('is-open')
+        ) {
+
+          setMenuState(false);
+
+          menuButton.focus();
+
+        }
 
       });
 
     }
 
-  </script>
+    // AUTOMATIC FOOTER YEAR
 
+    const footerYear =
+      document.getElementById('footer-year');
+
+    if (footerYear) {
+
+      footerYear.textContent =
+        new Date().getFullYear();
+
+    }
+
+  </script>
 
 </body>
 
