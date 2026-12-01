@@ -5,138 +5,147 @@
 
   <meta charset="UTF-8">
 
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
 
-  <meta
-    name="description"
-    content="Terms and Conditions for No Beige Websites, including website use and client terms for web design, development, website rescue and support services."
-  >
+  <meta name="description"
+        content="Terms and Conditions for No Beige Websites, covering business websites, wedding websites, special occasions, personal websites, memorial websites, website audits, hosting and ongoing support.">
 
-  <title>
-    Terms & Conditions | No Beige Websites
-  </title>
+  <title>Terms & Conditions | No Beige Websites</title>
 
+  <link rel="preconnect"
+        href="https://fonts.googleapis.com">
 
-  <link
-    rel="preconnect"
-    href="https://fonts.googleapis.com"
-  >
+  <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
 
-  <link
-    rel="preconnect"
-    href="https://fonts.gstatic.com"
-    crossorigin
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
+        rel="stylesheet">
 
-  <link
-    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@600;700;800;900&display=swap"
-    rel="stylesheet"
-  >
+  <link rel="stylesheet" href="style.css?v=11">
 
-  <link
-    rel="stylesheet"
-    href="style.css?v=11"
-  >
+  <style>
 
+    .nb-legal-navigation {
+      margin: 0 0 35px;
+      padding: 25px;
+      background: #fff0c8;
+      color: #242124;
+      border: 2px solid #242124;
+      box-shadow: 4px 4px 0 #242124;
+    }
 
-  <!-- COOKIE CONSENT + GOOGLE ANALYTICS -->
+    .nb-legal-navigation strong {
+      display: block;
+      margin-bottom: 18px;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    .nb-legal-navigation a {
+      display: block;
+      margin: 12px 0;
+      color: #842044;
+      font-size: 14px;
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .nb-legal-navigation a:focus-visible {
+      outline: 3px solid currentColor;
+      outline-offset: 4px;
+    }
+
+    .legal-block[id] {
+      scroll-margin-top: 120px;
+    }
+
+    .nb-legal-important {
+      margin: 20px 0;
+      padding: 20px;
+      background: #fff8ed;
+      color: #242124;
+      border-left: 5px solid #9e2353;
+    }
+
+    .nb-legal-important p:last-child {
+      margin-bottom: 0;
+    }
+
+    .legal-copy li {
+      margin-bottom: 10px;
+      line-height: 1.7;
+    }
+
+    .legal-copy a:not(.btn) {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
+    }
+
+  </style>
 
   <script src="cookies.js"></script>
 
 </head>
 
-
-
 <body>
 
-
-  <!-- ======================================================
-       HEADER
-       ====================================================== -->
+  <!-- HEADER -->
 
   <header class="site-header">
 
+    <a href="index.html"
+       class="header-logo"
+       aria-label="No Beige Websites home">
 
-    <a
-      href="index.html"
-      class="header-logo"
-      aria-label="No Beige Websites home"
-    >
-
-      <img
-        src="images/logono.png"
-        alt="No Beige Websites"
-      >
+      <img src="images/logono.png"
+           alt="No Beige Websites">
 
     </a>
 
-
-
-    <!-- DESKTOP NAVIGATION -->
-
-    <nav class="main-nav">
-
-      <a href="index.html">
-        HOME
-      </a>
-
-      <a href="services.html">
-        WHAT I DO
-      </a>
-
-      <a href="work.html">
-        THE WORK
-      </a>
-
-      <a href="pricing.html">
-        PRICING
-      </a>
-
-      <a href="about.html">
-        WHO THE HELL AM I?
-      </a>
-
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
-      </a>
-
-      <a href="contact.html">
-        CONTACT
-      </a>
-
-    </nav>
-
-
-
-    <!-- MOBILE MENU BUTTON -->
-
-    <button
-      class="mobile-menu-toggle"
-      type="button"
-      aria-label="Open navigation menu"
-      aria-expanded="false"
-      aria-controls="mobile-menu"
-    >
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
-
-
-
-    <!-- MOBILE NAVIGATION -->
-
-    <nav
-      class="mobile-menu"
-      id="mobile-menu"
-      aria-label="Mobile navigation"
-    >
+    <nav class="main-nav"
+         aria-label="Main navigation">
 
       <a href="index.html">HOME</a>
       <a href="services.html">WHAT I DO</a>
+      <a href="services.html#website-types">WHO IT'S FOR</a>
+      <a href="work.html">THE WORK</a>
+      <a href="pricing.html">PRICING</a>
+      <a href="about.html">ABOUT</a>
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
+      <a href="contact.html">CONTACT</a>
+
+    </nav>
+
+    <button class="mobile-menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu">
+
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </button>
+
+    <nav class="mobile-menu"
+         id="mobile-menu"
+         aria-label="Mobile navigation">
+
+      <a href="index.html">HOME</a>
+      <a href="services.html">WHAT I DO</a>
+      <a href="services.html#website-types">WHO IT'S FOR</a>
+      <a href="services.html#weddings">WEDDING WEBSITES</a>
+      <a href="services.html#occasions">SPECIAL OCCASIONS</a>
+      <a href="services.html#personal">PERSONAL WEBSITES</a>
+      <a href="services.html#community">CHARITIES & COMMUNITIES</a>
+      <a href="services.html#memorial">MEMORIAL WEBSITES</a>
+      <a href="services.html#website-audit">WEBSITE AUDITS</a>
       <a href="work.html">THE WORK</a>
       <a href="pricing.html">PRICING</a>
       <a href="about.html">WHO THE HELL AM I?</a>
@@ -145,599 +154,1049 @@
 
     </nav>
 
+    <a href="contact.html"
+       class="header-cta">
 
-
-    <a
-      href="contact.html"
-      class="header-cta"
-    >
       LET'S TALK
       <span>→</span>
-    </a>
 
+    </a>
 
   </header>
 
-
-
-
   <main>
 
-
-    <!-- ======================================================
-         TERMS HERO
-         ====================================================== -->
+    <!-- TERMS HERO -->
 
     <section class="legal-page-hero">
 
-
       <div class="legal-hero-copy">
 
-
         <p class="legal-eyebrow">
-          BORING BUT IMPORTANT
-        </p>
 
+          BORING BUT IMPORTANT
+
+        </p>
 
         <h1>
 
           TERMS &
 
-          <span>
-            CONDITIONS.
-          </span>
+          <span>CONDITIONS.</span>
 
         </h1>
 
-
         <p class="legal-intro">
 
-          These Terms and Conditions are split into three parts.
+          Whether you're building a business,
+          planning a wedding, celebrating something special
+          or improving an existing website,
+          these terms explain how No Beige Websites works.
 
-          Part A covers general use of the No Beige Websites website.
-
-          Part B applies when you hire No Beige Websites
-          for design, development, website rescue or support services.
-
-          Part C contains the general legal terms that apply to both.
+          What you can expect from us,
+          what we need from you,
+          what is included and how everything is handled.
 
         </p>
-
 
         <p class="legal-hand-note">
+
           Clear expectations. Fewer headaches.
+
         </p>
 
-
       </div>
-
-
 
       <div class="legal-hero-card">
 
-        <strong>
-          PLAIN ENGLISH.
-        </strong>
+        <strong>PLAIN ENGLISH.</strong>
 
-        <span>
-          PROPER TERMS.
-        </span>
+        <span>PROPER TERMS.</span>
 
-        <em>
-          No mystery nonsense.
-        </em>
+        <em>No mystery nonsense.</em>
 
       </div>
 
-
     </section>
 
-
-
-
-    <!-- ======================================================
-         TERMS CONTENT
-         ====================================================== -->
+    <!-- TERMS CONTENT -->
 
     <section class="legal-content-section">
 
-
       <div class="legal-content-wrap">
-
-
-        <!-- SIDEBAR -->
 
         <aside class="legal-side-note">
 
-          <span>
-            LAST UPDATED
-          </span>
+          <span>LAST UPDATED</span>
 
-          <strong>
-            16 SEPTEMBER 2026
-          </strong>
+          <strong>1 DECEMBER 2026</strong>
 
           <p>
-            These Terms apply to No Beige Websites and
-            nobeigewebsites.co.uk
+
+            These Terms apply to No Beige Websites
+            and nobeigewebsites.co.uk.
+
           </p>
 
         </aside>
 
-
-
-
-        <!-- MAIN COPY -->
-
         <div class="legal-copy">
 
+          <!-- QUICK NAVIGATION -->
+
+          <nav class="nb-legal-navigation"
+               aria-label="Terms and conditions sections">
+
+            <strong>FIND THE BIT YOU NEED</strong>
+
+            <a href="#introduction">Introduction</a>
+
+            <a href="#website-use">
+              Part A — Website Use
+            </a>
+
+            <a href="#client-terms">
+              Part B — General Client Terms
+            </a>
+
+            <a href="#consumer-rights">
+              Part C — Consumer Rights
+            </a>
+
+            <a href="#occasion-websites">
+              Part D — Wedding, Occasion & Personal Websites
+            </a>
+
+            <a href="#hosting">
+              Part E — Hosting, Renewals & Guest Data
+            </a>
+
+            <a href="#website-audits">
+              Part F — Website Audits & Improvements
+            </a>
+
+            <a href="#make-good-loud">
+              Part G — Make Good Loud
+            </a>
+
+            <a href="#general-legal">
+              Part H — General Legal Terms
+            </a>
+
+            <a href="#our-details">Contact Details</a>
+
+          </nav>
 
           <!-- INTRODUCTION -->
 
-          <article class="legal-block">
+          <article class="legal-block"
+                   id="introduction">
 
-            <span class="legal-number">
-              INTRO
-            </span>
+            <span class="legal-number">INTRO</span>
 
-            <h2>
-              WELCOME TO NO BEIGE WEBSITES
-            </h2>
+            <h2>WELCOME TO NO BEIGE WEBSITES</h2>
 
             <p>
 
               Welcome to No Beige Websites
-              (nobeigewebsites.co.uk)
-              ("we", "our", "us").
+              (nobeigewebsites.co.uk),
+              referred to in these Terms as
+              "No Beige Websites", "we", "our" or "us".
 
             </p>
 
             <p>
 
-              These Terms and Conditions cover general use
-              of our Website and the services
-              we provide to clients.
+              These Terms cover use of our public website
+              and the services we provide to businesses,
+              organisations and private individuals.
 
             </p>
 
             <p>
 
-              By accessing this Website or hiring us for services,
-              you agree to these Terms and Conditions in full.
+              Our services may include business websites,
+              website redesigns, wedding websites,
+              special occasion websites, personal websites,
+              memorial websites, charity and community websites,
+              website audits, hosting arrangements,
+              technical improvements and ongoing support.
+
+            </p>
+
+            <p>
+
+              The specific services purchased,
+              project deliverables, fees,
+              timescales and hosting arrangements
+              will be confirmed in your individual
+              quote, proposal or order confirmation.
+
+            </p>
+
+            <p>
+
+              These Terms will be made available
+              before you enter into a service agreement.
+
+              A service agreement is formed when
+              the relevant proposal or order is accepted
+              and any agreed booking requirements are met.
+
+            </p>
+
+            <p>
+
+              Where an individual written agreement
+              contains specific arrangements that differ
+              from these general Terms,
+              those specific arrangements will take priority,
+              subject to applicable law.
+
+            </p>
+
+            <div class="nb-legal-important">
+
+              <strong>YOUR STATUTORY RIGHTS</strong>
+
+              <p>
+
+                Nothing in these Terms removes,
+                restricts or overrides any statutory rights
+                that cannot lawfully be excluded,
+                including applicable consumer rights.
+
+              </p>
+
+            </div>
+
+          </article>
+
+          <!-- PART A -->
+
+          <article class="legal-block legal-part-heading"
+                   id="website-use">
+
+            <span class="legal-number">PART A</span>
+
+            <h2>WEBSITE USE TERMS</h2>
+
+            <p>
+
+              These provisions apply to visitors using
+              the No Beige Websites public website,
+              demonstrations and available online tools.
 
             </p>
 
           </article>
-
-
-
-
-          <!-- ==================================================
-               PART A
-               ================================================== -->
-
-          <article class="legal-block legal-part-heading">
-
-            <span class="legal-number">
-              PART A
-            </span>
-
-            <h2>
-              WEBSITE USE TERMS
-            </h2>
-
-            <p>
-              These terms apply to all visitors using this Website.
-            </p>
-
-          </article>
-
-
-
 
           <!-- 1 -->
 
           <article class="legal-block">
 
-            <span class="legal-number">
-              01
-            </span>
+            <span class="legal-number">01</span>
 
-            <h2>
-              INTELLECTUAL PROPERTY RIGHTS
-            </h2>
+            <h2>INTELLECTUAL PROPERTY RIGHTS</h2>
 
             <p>
 
               <strong>1.1</strong>
-              Unless otherwise stated, No Beige Websites owns the
-              intellectual property rights for all material on this Website,
-              including text, logos, graphics, case studies,
-              portfolio showcases, images and design layouts.
+
+              Unless otherwise stated,
+              material on this Website is owned by
+              or licensed to No Beige Websites.
+
+              This includes text, logos, graphics,
+              original design concepts, demonstration websites,
+              software, portfolio presentations and layouts.
 
             </p>
 
             <p>
 
               <strong>1.2</strong>
-              You may view and print pages from the Website
-              for your own personal use.
 
-              You must not republish, sell, rent or duplicate
-              any material from this Website without our
-              express written consent.
+              Third-party brands, photographs,
+              software and client-owned materials
+              remain the property of their respective owners.
+
+            </p>
+
+            <p>
+
+              <strong>1.3</strong>
+
+              You may view and print pages
+              for personal use or for considering
+              our services.
+
+            </p>
+
+            <p>
+
+              You must not reproduce, resell,
+              redistribute or commercially exploit
+              our protected material without permission,
+              except where permitted by law
+              or an applicable licence.
+
+            </p>
+
+            <p>
+
+              <strong>1.4</strong>
+
+              Demonstration websites and design previews
+              are provided for illustrative purposes.
+
+              Viewing a demonstration does not grant
+              ownership of its design, source code,
+              imagery or reusable components.
 
             </p>
 
           </article>
 
-
-
-
           <!-- 2 -->
 
           <article class="legal-block">
 
-            <span class="legal-number">
-              02
-            </span>
+            <span class="legal-number">02</span>
 
-            <h2>
-              ACCEPTABLE USE
-            </h2>
+            <h2>ACCEPTABLE USE</h2>
 
             <p>
 
               <strong>2.1</strong>
-              You must not use this Website in any way that causes,
-              or may cause, damage to the Website or impairment
-              of its availability or accessibility.
+
+              You must not use our Website,
+              hosted services or online tools
+              in a manner that causes damage,
+              disrupts availability or interferes
+              with another person's lawful use.
 
             </p>
 
             <p>
 
               <strong>2.2</strong>
-              You must not use our Website to copy, store,
-              host, transmit or distribute any material which
-              consists of or is linked to spyware,
-              a computer virus or other malicious software.
+
+              You must not upload, transmit
+              or distribute malicious software,
+              unlawful material, fraudulent information
+              or content that infringes another person's rights.
 
             </p>
-
-          </article>
-
-
-
-
-          <!-- ==================================================
-               PART B
-               ================================================== -->
-
-          <article class="legal-block legal-part-heading">
-
-            <span class="legal-number">
-              PART B
-            </span>
-
-            <h2>
-              CLIENT TERMS & CONDITIONS
-            </h2>
 
             <p>
 
-              These terms apply to clients who engage
-              No Beige Websites for design, development,
-              website rescue or support services.
+              <strong>2.3</strong>
+
+              You must not attempt to gain
+              unauthorised access to accounts,
+              databases, private guest information,
+              administrative systems or restricted content.
+
+            </p>
+
+            <p>
+
+              <strong>2.4</strong>
+
+              Automated tools must not be abused
+              through excessive requests,
+              attempts to bypass usage restrictions
+              or unauthorised security testing.
+
+            </p>
+
+            <p>
+
+              <strong>2.5</strong>
+
+              We may restrict access where reasonably
+              necessary to protect our services,
+              clients, visitors or third parties.
 
             </p>
 
           </article>
 
+          <!-- PART B -->
 
+          <article class="legal-block legal-part-heading"
+                   id="client-terms">
 
+            <span class="legal-number">PART B</span>
+
+            <h2>GENERAL CLIENT TERMS</h2>
+
+            <p>
+
+              These provisions apply to paid client services
+              unless a more specific provision or
+              written project agreement states otherwise.
+
+            </p>
+
+          </article>
 
           <!-- 3 -->
 
           <article class="legal-block">
 
-            <span class="legal-number">
-              03
-            </span>
+            <span class="legal-number">03</span>
 
-            <h2>
-              SCOPE OF WORK, REVISIONS & SIGN-OFF
-            </h2>
+            <h2>SCOPE OF WORK, REVISIONS & SIGN-OFF</h2>
 
             <p>
 
               <strong>3.1</strong>
-              The specific project deliverables,
-              timelines and fees will be outlined
-              in a separate project proposal, quote or brief.
+
+              Project deliverables, functionality,
+              fees and anticipated timescales
+              will be outlined in a separate
+              proposal, quote or order confirmation.
 
             </p>
 
             <p>
 
               <strong>3.2</strong>
-              Unless otherwise specified in writing,
-              custom web design projects include up to
-              two (2) rounds of design revisions.
 
-              Any additional changes, structural modifications
-              or feature additions requested outside the agreed
-              scope will be charged at our standard hourly rate
+              Unless otherwise specified in writing,
+              bespoke web design projects include
+              up to two rounds of design revisions.
+
+            </p>
+
+            <p>
+
+              Additional revisions, structural changes
+              or features outside the agreed scope
+              may be charged at our standard rate
               of <strong>£45 per hour</strong>,
-              unless another price is agreed in advance.
+              or another price agreed in advance.
+
+            </p>
+
+            <p>
+
+              Additional paid work will not be undertaken
+              without the Client's agreement.
 
             </p>
 
             <p>
 
               <strong>3.3</strong>
-              The website will be built and tested for compatibility
-              with current major web browsers including Chrome,
-              Safari, Edge and Firefox.
 
-              We are not responsible for rendering issues
-              on outdated or retired browser versions.
+              Personalised website packages,
+              including wedding and occasion websites,
+              may have their own revision allowances
+              and included features.
+
+              These will be confirmed before purchase.
+
+            </p>
+
+            <p>
+
+              <strong>3.4</strong>
+
+              Websites will be designed and tested
+              for compatibility with current major browsers,
+              including Chrome, Safari, Edge and Firefox,
+              where relevant to the agreed project.
+
+            </p>
+
+            <p>
+
+              Compatibility with outdated browsers,
+              discontinued devices or future browser changes
+              is not guaranteed.
+
+            </p>
+
+            <p>
+
+              <strong>3.5</strong>
+
+              Clients are responsible for reviewing
+              and approving the website content,
+              design and agreed functionality before launch.
+
+              Approval does not remove any applicable
+              rights relating to defective or incomplete work.
 
             </p>
 
           </article>
 
-
-
-
           <!-- 4 -->
 
           <article class="legal-block">
 
-            <span class="legal-number">
-              04
-            </span>
+            <span class="legal-number">04</span>
 
-            <h2>
-              FEES, DEPOSITS & PAYMENT TERMS
-            </h2>
+            <h2>FEES, DEPOSITS & PAYMENT TERMS</h2>
 
             <p>
 
               <strong>4.1</strong>
+
               Unless otherwise agreed in writing,
-              a non-refundable booking payment of
-              <strong>40%</strong>
-              of the agreed project price is required
-              before design, development or website rescue work begins.
+              bespoke design, development
+              and website rescue projects use
+              the following payment structure:
 
             </p>
+
+            <ul>
+
+              <li>
+
+                <strong>40%</strong> booking payment
+                before work begins.
+
+              </li>
+
+              <li>
+
+                <strong>30%</strong> following approval
+                of the main design direction.
+
+              </li>
+
+              <li>
+
+                <strong>30%</strong> before final launch,
+                transfer or handover.
+
+              </li>
+
+            </ul>
 
             <p>
 
               <strong>4.2</strong>
-              A further <strong>30%</strong>
-              of the agreed project price becomes due
-              once the main design direction has been approved.
+
+              Wedding websites, occasion websites,
+              personalised packages, website audits
+              and smaller fixed-price services
+              may use a different payment structure,
+              including payment in advance.
+
+              The applicable arrangements will be
+              confirmed before purchase.
 
             </p>
 
             <p>
 
               <strong>4.3</strong>
-              The final <strong>30%</strong>
-              is due before the completed website is launched,
-              transferred, handed over or final access credentials
-              are released.
+
+              Booking payments form part
+              of the agreed project price.
+
+              Whether any payment may be retained
+              following cancellation will depend
+              on the applicable cancellation rights,
+              work completed, reasonable costs incurred
+              and the circumstances of cancellation.
 
             </p>
 
             <p>
 
               <strong>4.4</strong>
+
               Unless otherwise stated on the invoice,
-              all invoices must be paid within
-              <strong>7 days</strong>
-              of issue.
+              invoices must be paid within
+              <strong>7 days</strong> of issue.
 
             </p>
 
             <p>
 
               <strong>4.5</strong>
-              In accordance with the UK Late Payment of Commercial
-              Debts (Interest) Act 1998,
-              we reserve the right to charge late-payment interest
-              and fixed compensation fees on overdue balances
-              where the legislation applies.
+
+              Where the Late Payment of Commercial
+              Debts (Interest) Act 1998 applies,
+              we may charge statutory late-payment
+              interest and applicable compensation
+              on overdue commercial invoices.
+
+              This provision does not apply
+              to consumer transactions.
+
+            </p>
+
+            <p>
+
+              <strong>4.6</strong>
+
+              Prices described as "from" prices
+              represent the starting price for
+              the relevant service.
+
+              The final price depends on
+              the agreed requirements.
+
+            </p>
+
+            <p>
+
+              <strong>4.7</strong>
+
+              The total agreed price,
+              including applicable taxes
+              and mandatory charges payable to us,
+              will be confirmed before purchase.
+
+            </p>
+
+            <p>
+
+              Optional extras and additional services
+              will be separately identified.
 
             </p>
 
           </article>
 
-
-
-
           <!-- 5 -->
 
           <article class="legal-block">
 
-            <span class="legal-number">
-              05
-            </span>
+            <span class="legal-number">05</span>
 
-            <h2>
-              CLIENT RESPONSIBILITIES & DELAYS
-            </h2>
+            <h2>CLIENT RESPONSIBILITIES & DELAYS</h2>
 
             <p>
 
               <strong>5.1</strong>
-              The Client agrees to provide all required text copy,
-              high-resolution imagery, brand assets,
-              access credentials and other information required
-              for the project within 14 days of project kickoff,
-              unless otherwise agreed.
+
+              Clients agree to provide the content,
+              photographs, branding, information,
+              approvals and necessary access
+              required for their project.
+
+            </p>
+
+            <p>
+
+              Unless otherwise agreed,
+              required initial materials should
+              be supplied within 14 days
+              of project commencement.
 
             </p>
 
             <p>
 
               <strong>5.2</strong>
-              If a project is delayed by more than 30 days
-              because the Client has not provided required content,
-              feedback, access or sign-off,
-              No Beige Websites reserves the right
-              to pause the project.
 
-            </p>
-
-            <p>
-
-              Any work completed up to the date the project is paused
-              may be invoiced in accordance with the agreed project price
-              and work completed.
+              Clients must ensure that information
+              supplied to us is accurate,
+              lawful and suitable for publication.
 
             </p>
 
             <p>
 
               <strong>5.3</strong>
-              A <strong>£100 reactivation fee</strong>
-              may be charged before a paused project
-              is scheduled back into the active workload.
+
+              Clients must have the necessary rights
+              and permissions to use any photographs,
+              logos, music, text, video or other materials
+              supplied for their website.
+
+            </p>
+
+            <p>
+
+              <strong>5.4</strong>
+
+              Where a project is delayed
+              by more than 30 days because required
+              information, feedback, access
+              or approvals have not been provided,
+              we may pause the project after
+              giving reasonable written notice.
+
+            </p>
+
+            <p>
+
+              Work completed may be invoiced
+              in accordance with the agreed project terms,
+              taking account of payments already received.
+
+            </p>
+
+            <p>
+
+              <strong>5.5</strong>
+
+              A reactivation fee of up to
+              <strong>£100</strong> may apply
+              where restarting a paused bespoke project
+              creates additional scheduling
+              or administrative work.
+
+            </p>
+
+            <p>
+
+              Any such fee must be reasonable,
+              proportionate and explained in advance.
+
+              It will not apply where the delay
+              was caused by No Beige Websites.
+
+            </p>
+
+            <p>
+
+              <strong>5.6</strong>
+
+              Client delays may affect
+              the anticipated completion date.
+
+              Where a website is required for
+              a specific event or deadline,
+              the relevant date should be
+              communicated before booking.
 
             </p>
 
           </article>
 
-
-
-
           <!-- 6 -->
 
           <article class="legal-block">
 
-            <span class="legal-number">
-              06
-            </span>
+            <span class="legal-number">06</span>
 
-            <h2>
-              INTELLECTUAL PROPERTY OWNERSHIP
-            </h2>
+            <h2>INTELLECTUAL PROPERTY & OWNERSHIP</h2>
 
             <p>
 
               <strong>6.1</strong>
-              All intellectual property rights,
-              source files, custom code and graphic concepts
-              created by No Beige Websites remain the property
-              of No Beige Websites until all outstanding invoices
-              relating to the project are paid in full.
+
+              Original project-specific materials
+              created by No Beige Websites
+              remain our property until the
+              applicable project fees are paid in full,
+              subject to the agreed project terms
+              and applicable law.
 
             </p>
 
             <p>
 
               <strong>6.2</strong>
-              Upon receipt of final payment,
-              ownership of the agreed final website design
-              and project deliverables transfers to the Client,
-              subject to any third-party licences or services.
+
+              For bespoke website projects,
+              ownership of the agreed final
+              project-specific deliverables
+              will be transferred to the Client
+              following final payment,
+              where ownership transfer is included
+              in the project agreement.
+
+            </p>
+
+            <p>
+
+              Any required intellectual property assignment
+              will be documented in writing
+              and signed where legally necessary.
 
             </p>
 
             <p>
 
               <strong>6.3</strong>
-              No Beige Websites retains the right to display
-              the completed project, design elements
-              and case studies in our professional portfolio,
-              website and marketing materials,
-              unless otherwise agreed in writing.
+
+              Pre-existing software, reusable code,
+              development frameworks, shared components,
+              design systems and general-purpose tools
+              remain the property of No Beige Websites
+              or their respective licensors.
+
+            </p>
+
+            <p>
+
+              Clients receive the licence necessary
+              to use those components as part of
+              their agreed website deliverables.
+
+              The applicable duration and scope
+              of that licence will be confirmed
+              in the project agreement.
+
+            </p>
+
+            <p>
+
+              <strong>6.4</strong>
+
+              Personalised wedding, occasion,
+              memorial and other managed website packages
+              may be based on reusable designs
+              and shared website infrastructure.
+
+            </p>
+
+            <p>
+
+              Purchasing such a package does not
+              automatically transfer ownership
+              of the underlying template,
+              shared source code or management platform.
+
+            </p>
+
+            <p>
+
+              <strong>6.5</strong>
+
+              Clients retain ownership
+              of their own original content,
+              photographs, branding and materials.
+
+              Clients grant us permission to use
+              those materials as necessary
+              to deliver the agreed services.
+
+            </p>
+
+            <p>
+
+              <strong>6.6</strong>
+
+              Third-party software, photographs,
+              fonts and other licensed assets
+              remain subject to their respective
+              licence conditions.
 
             </p>
 
           </article>
 
-
-
-
           <!-- 7 -->
 
           <article class="legal-block">
 
-            <span class="legal-number">
-              07
-            </span>
+            <span class="legal-number">07</span>
 
-            <h2>
-              CANCELLATION & TERMINATION
-            </h2>
+            <h2>PORTFOLIO & MARKETING PERMISSIONS</h2>
 
             <p>
 
               <strong>7.1</strong>
-              Either party may terminate a project agreement
-              by providing written notice.
+
+              Unless otherwise agreed in writing,
+              publicly available business websites
+              may be referenced in our professional
+              portfolio and case studies.
+
+            </p>
+
+            <p>
+
+              This does not permit publication
+              of confidential client information,
+              private account information
+              or personal data without an appropriate
+              lawful basis.
 
             </p>
 
             <p>
 
               <strong>7.2</strong>
-              If the Client cancels the project before completion,
-              the initial 40% booking payment is non-refundable.
+
+              Private wedding websites,
+              personal celebrations, memorial websites,
+              guest information and private photographs
+              will not be used in our portfolio
+              or marketing without appropriate
+              separate permission.
 
             </p>
 
             <p>
 
-              The Client may also be invoiced
-              for additional work completed beyond the value
-              already covered by payments received,
-              calculated where appropriate at the standard rate
-              of <strong>£45 per hour</strong>.
+              <strong>7.3</strong>
+
+              Demonstration websites may use
+              fictional names, sample information
+              and appropriately licensed imagery.
+
+            </p>
+
+            <p>
+
+              Demonstrations will not be represented
+              as completed client projects
+              where they are not.
 
             </p>
 
           </article>
 
-
-
-
           <!-- 8 -->
 
           <article class="legal-block">
 
-            <span class="legal-number">
-              08
-            </span>
+            <span class="legal-number">08</span>
 
-            <h2>
-              ONGOING SUPPORT & MONTHLY PLANS
-            </h2>
+            <h2>CANCELLATION & TERMINATION</h2>
 
             <p>
 
               <strong>8.1</strong>
-              Ongoing website support is not automatically included
-              after project completion unless it is included
-              in the agreed project scope or purchased separately.
+
+              Either party may request cancellation
+              of a project by providing written notice.
 
             </p>
 
             <p>
 
               <strong>8.2</strong>
-              Pay-as-you-go website support is normally charged
-              at <strong>£45 per hour</strong>.
+
+              Where a Client cancels a project
+              outside an applicable statutory
+              cancellation period,
+              we may charge for work completed,
+              reasonable costs incurred
+              and other recoverable losses
+              arising from the cancellation.
+
+            </p>
+
+            <p>
+
+              Payments already received
+              will be taken into account.
+
+              We will not recover the same costs twice.
 
             </p>
 
             <p>
 
               <strong>8.3</strong>
+
+              Where appropriate,
+              additional completed work
+              may be calculated using
+              the agreed hourly rate,
+              normally <strong>£45 per hour</strong>.
+
+            </p>
+
+            <p>
+
+              Any cancellation charge must be
+              consistent with applicable law
+              and the agreed contract.
+
+            </p>
+
+            <p>
+
+              <strong>8.4</strong>
+
+              Where No Beige Websites cancels
+              a project without fault by the Client,
+              we will refund payments relating
+              to services not provided.
+
+              Any further rights or remedies
+              available to the Client remain unaffected.
+
+            </p>
+
+            <p>
+
+              <strong>8.5</strong>
+
+              We may suspend or terminate services
+              for serious contractual breaches,
+              unlawful activity, abusive conduct
+              or non-payment.
+
+            </p>
+
+            <p>
+
+              Where appropriate,
+              reasonable notice and an opportunity
+              to resolve the issue will be provided
+              before termination.
+
+            </p>
+
+            <p>
+
+              <strong>8.6</strong>
+
+              Consumer cancellation rights
+              are explained separately in Part C.
+
+            </p>
+
+          </article>
+
+          <!-- 9 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">09</span>
+
+            <h2>ONGOING SUPPORT & MONTHLY PLANS</h2>
+
+            <p>
+
+              <strong>9.1</strong>
+
+              Ongoing support is not automatically
+              included after project completion
+              unless it forms part of the agreed
+              website package or support agreement.
+
+            </p>
+
+            <p>
+
+              This does not affect our obligations
+              to remedy defective work
+              where required by law.
+
+            </p>
+
+            <p>
+
+              <strong>9.2</strong>
+
+              Pay-as-you-go support
+              is normally charged at
+              <strong>£45 per hour</strong>.
+
+            </p>
+
+            <p>
+
+              <strong>9.3</strong>
+
               Monthly support plans may be offered
               at the prices displayed on our Pricing page
               or as otherwise agreed in writing.
@@ -746,55 +1205,90 @@
 
             <p>
 
-              Any included monthly support time
-              must be used within that billing month
-              and does not roll over into future months
-              unless specifically agreed otherwise.
+              Included monthly support time
+              must normally be used within
+              the relevant billing month
+              and does not roll over unless
+              specifically agreed otherwise.
+
+            </p>
+
+            <p>
+
+              <strong>9.4</strong>
+
+              Support plan inclusions,
+              billing frequency, cancellation arrangements
+              and any minimum commitment
+              will be confirmed before purchase.
+
+            </p>
+
+            <p>
+
+              <strong>9.5</strong>
+
+              Website hosting and website maintenance
+              are separate services unless
+              expressly combined in an agreed package.
 
             </p>
 
           </article>
 
-
-
-
-          <!-- 9 -->
+          <!-- 10 -->
 
           <article class="legal-block">
 
-            <span class="legal-number">
-              09
-            </span>
+            <span class="legal-number">10</span>
 
-            <h2>
-              THIRD-PARTY COSTS & SERVICES
-            </h2>
+            <h2>THIRD-PARTY COSTS & SERVICES</h2>
 
             <p>
 
-              <strong>9.1</strong>
-              Unless specifically included in writing,
-              the Client is responsible for third-party costs
-              associated with the website.
+              <strong>10.1</strong>
+
+              Unless specifically included
+              in the agreed package,
+              Clients are responsible for
+              approved third-party costs.
 
             </p>
 
             <p>
 
-              These may include domains, hosting,
-              premium plugins or apps,
-              business email, booking systems,
-              ecommerce platforms, transaction fees,
-              paid assets and other subscriptions.
+              These may include:
 
             </p>
 
+            <ul>
+
+              <li>Domain names and renewals.</li>
+
+              <li>Website and email hosting.</li>
+
+              <li>Premium software and licensed assets.</li>
+
+              <li>Booking and payment systems.</li>
+
+              <li>Ecommerce subscriptions.</li>
+
+              <li>Transaction and payment processing fees.</li>
+
+              <li>Database and storage services.</li>
+
+              <li>Other agreed external services.</li>
+
+            </ul>
+
             <p>
 
-              <strong>9.2</strong>
+              <strong>10.2</strong>
+
               Wherever practical,
-              third-party services should be registered
-              in the Client's own name,
+              business website domains
+              and independently purchased services
+              should be registered in the Client's name,
               held in the Client's own account
               and paid directly by the Client.
 
@@ -802,368 +1296,2458 @@
 
             <p>
 
-              <strong>9.3</strong>
-              No Beige Websites is not responsible for
-              third-party price increases,
-              service changes, outages,
-              account restrictions or provider failures
-              outside our reasonable control.
-
-            </p>
-
-          </article>
-
-
-
-
-          <!-- ==================================================
-               PART C
-               ================================================== -->
-
-          <article class="legal-block legal-part-heading">
-
-            <span class="legal-number">
-              PART C
-            </span>
-
-            <h2>
-              GENERAL LEGAL TERMS
-            </h2>
-
-            <p>
-              These provisions apply generally to the Website and our services.
-            </p>
-
-          </article>
-
-
-
-
-          <!-- 10 -->
-
-          <article class="legal-block">
-
-            <span class="legal-number">
-              10
-            </span>
-
-            <h2>
-              LIMITATION OF LIABILITY
-            </h2>
-
-            <p>
-
-              <strong>10.1</strong>
-              No Beige Websites will make every reasonable effort
-              to deliver a secure and functional website,
-              but we do not warrant that the Website or services
-              will be entirely error-free.
-
-            </p>
-
-            <p>
-
-              <strong>10.2</strong>
-              We are not liable for financial losses,
-              lost revenue, data corruption or business downtime
-              caused by third-party hosting failures,
-              server outages, software or plugin updates,
-              or cyber attacks following launch of the website.
-
-            </p>
-
-            <p>
-
               <strong>10.3</strong>
-              Our total liability under or in connection with
-              any client project is limited to the total amount
-              paid by the Client to No Beige Websites
-              for that project,
-              subject to any liability that cannot lawfully
-              be limited or excluded.
+
+              Managed website packages may use
+              shared hosting, managed domains
+              or infrastructure operated by
+              No Beige Websites or its service providers.
+
+            </p>
+
+            <p>
+
+              These arrangements will be explained
+              before purchase.
+
+            </p>
+
+            <p>
+
+              <strong>10.4</strong>
+
+              We are not responsible for
+              third-party price increases,
+              outages, provider failures
+              or service changes outside
+              our reasonable control,
+              except where responsibility remains
+              with us under the contract or applicable law.
 
             </p>
 
           </article>
 
+          <!-- PART C -->
 
+          <article class="legal-block legal-part-heading"
+                   id="consumer-rights">
 
+            <span class="legal-number">PART C</span>
+
+            <h2>CONSUMER RIGHTS & CANCELLATION</h2>
+
+            <p>
+
+              These provisions apply where
+              a Client purchases services
+              as a consumer rather than
+              wholly or mainly for business purposes.
+
+            </p>
+
+          </article>
 
           <!-- 11 -->
 
           <article class="legal-block">
 
-            <span class="legal-number">
-              11
-            </span>
+            <span class="legal-number">11</span>
 
-            <h2>
-              NO GUARANTEE OF BUSINESS RESULTS
-            </h2>
+            <h2>YOUR RIGHT TO CANCEL</h2>
 
             <p>
 
-              No Beige Websites does not guarantee
-              specific search rankings,
-              website traffic,
-              enquiries,
-              conversions,
-              sales or revenue.
+              <strong>11.1</strong>
+
+              Where applicable under the
+              Consumer Contracts (Information,
+              Cancellation and Additional Charges)
+              Regulations 2013,
+              consumers purchasing services
+              online or at a distance
+              have a statutory cancellation period.
 
             </p>
 
             <p>
 
-              Website design and development
-              can support a business,
-              but commercial results depend
-              on many factors outside our control.
+              For service contracts,
+              this is normally 14 days
+              beginning on the day after
+              the contract is entered into.
+
+            </p>
+
+            <p>
+
+              <strong>11.2</strong>
+
+              You may exercise your applicable
+              cancellation right by sending
+              a clear statement of cancellation
+              to:
+
+            </p>
+
+            <p>
+
+              <a href="mailto:nobeigewebsites@gmail.com">
+
+                nobeigewebsites@gmail.com
+
+              </a>
+
+            </p>
+
+            <p>
+
+              You do not need to provide
+              a reason for exercising
+              a statutory cancellation right.
+
+            </p>
+
+            <p>
+
+              <strong>11.3</strong>
+
+              You may use the following
+              cancellation wording,
+              although you are not required to do so:
+
+            </p>
+
+            <div class="nb-legal-important">
+
+              <p>
+
+                To No Beige Websites,
+
+              </p>
+
+              <p>
+
+                I hereby give notice that
+                I cancel my contract for
+                the following service:
+
+              </p>
+
+              <p>Service or order reference:</p>
+
+              <p>Date ordered:</p>
+
+              <p>Customer name:</p>
+
+              <p>Customer address:</p>
+
+              <p>Date:</p>
+
+            </div>
+
+            <p>
+
+              <strong>11.4</strong>
+
+              Where a statutory refund is due
+              following cancellation,
+              it will be processed without undue delay
+              and within the applicable legal time limit,
+              normally 14 days after we are informed
+              of your cancellation.
+
+            </p>
+
+            <p>
+
+              Refunds will normally be made
+              using the original payment method
+              unless another method is agreed.
 
             </p>
 
           </article>
 
-
-
-
           <!-- 12 -->
 
           <article class="legal-block">
 
-            <span class="legal-number">
-              12
-            </span>
+            <span class="legal-number">12</span>
 
-            <h2>
-              GOVERNING LAW
-            </h2>
+            <h2>STARTING WORK DURING THE CANCELLATION PERIOD</h2>
 
             <p>
 
               <strong>12.1</strong>
-              These Terms and Conditions are governed by
-              and construed in accordance with the laws
+
+              If you want us to begin providing
+              services before your statutory
+              cancellation period has expired,
+              we will obtain your express request
+              to begin work early where required.
+
+            </p>
+
+            <p>
+
+              <strong>12.2</strong>
+
+              If you subsequently cancel
+              during that period,
+              you may be required to pay
+              a proportionate amount
+              for services properly supplied
+              before cancellation,
+              where the legal requirements
+              for such a charge have been met.
+
+            </p>
+
+            <p>
+
+              <strong>12.3</strong>
+
+              Where a service is fully performed
+              during the cancellation period,
+              the statutory cancellation right
+              may end if the required express request
+              and acknowledgement have been obtained
+              and the applicable legal conditions are met.
+
+            </p>
+
+            <p>
+
+              <strong>12.4</strong>
+
+              Where a contract includes digital content
+              supplied without a physical medium,
+              separate statutory rules may apply.
+
+              Any required consent and acknowledgement
+              concerning early supply and loss
+              of cancellation rights will be obtained
+              before supply begins.
+
+            </p>
+
+            <p>
+
+              <strong>12.5</strong>
+
+              Purchasing a personalised website
+              does not automatically remove
+              applicable statutory cancellation rights.
+
+            </p>
+
+          </article>
+
+          <!-- 13 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">13</span>
+
+            <h2>QUALITY OF SERVICES & CONSUMER REMEDIES</h2>
+
+            <p>
+
+              <strong>13.1</strong>
+
+              Consumer services will be provided
+              with reasonable care and skill
+              in accordance with applicable law,
+              including the Consumer Rights Act 2015.
+
+            </p>
+
+            <p>
+
+              <strong>13.2</strong>
+
+              Where services do not meet
+              applicable statutory requirements,
+              consumers may be entitled
+              to remedies including repeat performance
+              or an appropriate price reduction.
+
+            </p>
+
+            <p>
+
+              Other applicable statutory remedies,
+              including those relating to digital content,
+              remain unaffected.
+
+            </p>
+
+            <p>
+
+              <strong>13.3</strong>
+
+              Consumers should contact us
+              if they believe a service
+              has not been provided as agreed.
+
+            </p>
+
+            <p>
+
+              We will review the issue
+              and work towards an appropriate resolution.
+
+            </p>
+
+          </article>
+
+          <!-- PART D -->
+
+          <article class="legal-block legal-part-heading"
+                   id="occasion-websites">
+
+            <span class="legal-number">PART D</span>
+
+            <h2>WEDDING, OCCASION & PERSONAL WEBSITES</h2>
+
+            <p>
+
+              These additional provisions apply
+              to personalised website packages,
+              wedding websites, celebrations,
+              memorial websites and similar services.
+
+            </p>
+
+          </article>
+
+          <!-- 14 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">14</span>
+
+            <h2>PERSONALISED WEBSITE PACKAGES</h2>
+
+            <p>
+
+              <strong>14.1</strong>
+
+              Personalised website packages
+              may be offered using a collection
+              of existing design foundations
+              that are customised for each Client.
+
+            </p>
+
+            <p>
+
+              <strong>14.2</strong>
+
+              Personalisation may include
+              colours, typography, photographs,
+              names, event information,
+              written content and other
+              agreed design elements.
+
+            </p>
+
+            <p>
+
+              <strong>14.3</strong>
+
+              Available features depend
+              on the package purchased.
+
+              These may include:
+
+            </p>
+
+            <ul>
+
+              <li>Event countdowns and schedules.</li>
+
+              <li>Venue and travel information.</li>
+
+              <li>Photograph galleries.</li>
+
+              <li>Online RSVP functionality.</li>
+
+              <li>Guest management features.</li>
+
+              <li>Digital invitations.</li>
+
+              <li>QR codes.</li>
+
+              <li>Restricted-access pages.</li>
+
+              <li>Guest photograph uploads.</li>
+
+              <li>Memorial and tribute content.</li>
+
+            </ul>
+
+            <p>
+
+              A feature is only included
+              where it is expressly identified
+              in the purchased package
+              or written agreement.
+
+            </p>
+
+            <p>
+
+              <strong>14.4</strong>
+
+              Demonstration websites illustrate
+              possible design directions
+              and functionality.
+
+              The finished website will reflect
+              the Client's agreed requirements.
+
+            </p>
+
+            <p>
+
+              <strong>14.5</strong>
+
+              Fully bespoke designs,
+              substantial structural alterations
+              and additional functionality
+              may require a separate quotation.
+
+            </p>
+
+          </article>
+
+          <!-- 15 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">15</span>
+
+            <h2>EVENT DATES, DEADLINES & CHANGES</h2>
+
+            <p>
+
+              <strong>15.1</strong>
+
+              Clients must provide accurate
+              event dates, venue information,
+              schedules and other relevant details.
+
+            </p>
+
+            <p>
+
+              <strong>15.2</strong>
+
+              Where a specific launch date
+              is essential,
+              this must be discussed and agreed
+              before the project is accepted.
+
+            </p>
+
+            <p>
+
+              <strong>15.3</strong>
+
+              We will use reasonable care and skill
+              to meet agreed deadlines.
+
+              Delays caused by missing information,
+              late approvals or changes to requirements
+              may affect the completion date.
+
+            </p>
+
+            <p>
+
+              <strong>15.4</strong>
+
+              If an event is postponed,
+              rescheduled or cancelled,
+              Clients should contact us
+              as soon as reasonably possible.
+
+            </p>
+
+            <p>
+
+              We will discuss available options,
+              including updating event details,
+              changing the publication date
+              or extending the hosting period.
+
+            </p>
+
+            <p>
+
+              Additional work or hosting
+              may involve further charges,
+              which will be agreed before
+              the additional services are provided.
+
+            </p>
+
+            <p>
+
+              <strong>15.5</strong>
+
+              Cancellation or postponement
+              of an event does not automatically
+              cancel the website agreement.
+
+              Any cancellation or refund request
+              will be considered under
+              the applicable contract terms
+              and statutory rights.
+
+            </p>
+
+          </article>
+
+          <!-- 16 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">16</span>
+
+            <h2>EVENT INFORMATION & GUEST COMMUNICATIONS</h2>
+
+            <p>
+
+              <strong>16.1</strong>
+
+              Clients are responsible for approving
+              the accuracy of event information
+              published on their website.
+
+            </p>
+
+            <p>
+
+              This includes dates, times,
+              venue addresses, travel arrangements,
+              dress codes, accommodation details
+              and instructions provided to guests.
+
+            </p>
+
+            <p>
+
+              <strong>16.2</strong>
+
+              Where RSVP or guest communication
+              features are included,
+              Clients should review responses
+              and communicate important changes
+              directly to guests where necessary.
+
+            </p>
+
+            <p>
+
+              <strong>16.3</strong>
+
+              RSVP systems assist with
+              collecting and organising responses.
+
+              They do not guarantee
+              that invited guests will respond,
+              attend or provide accurate information.
+
+            </p>
+
+            <p>
+
+              <strong>16.4</strong>
+
+              No Beige Websites is not responsible
+              for organising the event itself,
+              managing suppliers or confirming
+              bookings with venues,
+              unless expressly agreed separately.
+
+            </p>
+
+          </article>
+
+          <!-- 17 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">17</span>
+
+            <h2>MEMORIAL & REMEMBRANCE WEBSITES</h2>
+
+            <p>
+
+              <strong>17.1</strong>
+
+              Memorial websites are intended
+              to provide a respectful space
+              for remembrance, photographs,
+              stories and tributes.
+
+            </p>
+
+            <p>
+
+              <strong>17.2</strong>
+
+              Clients must have appropriate authority
+              and permissions to supply
+              and publish the relevant materials.
+
+            </p>
+
+            <p>
+
+              Particular care should be taken
+              where content includes information
+              or photographs relating to living people.
+
+            </p>
+
+            <p>
+
+              <strong>17.3</strong>
+
+              Where a memorial website includes
+              guest contributions or public tributes,
+              the applicable moderation arrangements
+              will be agreed before launch.
+
+            </p>
+
+            <p>
+
+              <strong>17.4</strong>
+
+              We may restrict or remove content
+              where reasonably necessary
+              to address unlawful material,
+              harassment, privacy concerns
+              or credible rights disputes.
+
+            </p>
+
+            <p>
+
+              <strong>17.5</strong>
+
+              Memorial websites are not automatically
+              permanent hosting arrangements.
+
+              The agreed hosting period,
+              renewal options and available
+              content export arrangements
+              will be confirmed before purchase.
+
+            </p>
+
+          </article>
+
+          <!-- PART E -->
+
+          <article class="legal-block legal-part-heading"
+                   id="hosting">
+
+            <span class="legal-number">PART E</span>
+
+            <h2>HOSTING, RENEWALS & GUEST DATA</h2>
+
+            <p>
+
+              These provisions apply where
+              No Beige Websites provides
+              or manages hosting, storage,
+              guest functionality or other
+              ongoing website infrastructure.
+
+            </p>
+
+          </article>
+
+          <!-- 18 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">18</span>
+
+            <h2>HOSTING PERIODS & RENEWALS</h2>
+
+            <p>
+
+              <strong>18.1</strong>
+
+              Managed website packages
+              may include hosting
+              for a specified period.
+
+            </p>
+
+            <p>
+
+              The hosting duration,
+              commencement date,
+              included functionality
+              and any applicable storage limits
+              will be confirmed before purchase.
+
+            </p>
+
+            <p>
+
+              <strong>18.2</strong>
+
+              Where a package includes
+              12 months of hosting,
+              the hosting period will normally
+              begin on the website's agreed
+              publication date,
+              unless otherwise specified.
+
+            </p>
+
+            <p>
+
+              <strong>18.3</strong>
+
+              Where renewal is available,
+              Clients will be informed
+              of the applicable renewal price
+              and available options
+              before the hosting period expires.
+
+            </p>
+
+            <p>
+
+              <strong>18.4</strong>
+
+              Hosting will not automatically renew
+              unless the Client has expressly agreed
+              to a recurring subscription arrangement
+              and its applicable renewal terms.
+
+            </p>
+
+            <p>
+
+              <strong>18.5</strong>
+
+              Where hosting is not renewed,
+              the website may be unpublished
+              following expiry of the agreed period.
+
+            </p>
+
+            <p>
+
+              Reasonable advance notice
+              will be provided together with
+              information about any available
+              export or renewal options.
+
+            </p>
+
+            <p>
+
+              <strong>18.6</strong>
+
+              Expired websites and associated data
+              may subsequently be deleted
+              in accordance with the applicable
+              retention arrangements,
+              privacy information and legal obligations.
+
+            </p>
+
+            <p>
+
+              <strong>18.7</strong>
+
+              Custom domain names
+              are not automatically included
+              unless expressly stated
+              in the purchased package.
+
+            </p>
+
+            <p>
+
+              Domain renewal fees,
+              ownership and transfer arrangements
+              will be explained before purchase.
+
+            </p>
+
+          </article>
+
+          <!-- 19 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">19</span>
+
+            <h2>STORAGE, BACKUPS & CONTENT EXPORT</h2>
+
+            <p>
+
+              <strong>19.1</strong>
+
+              Website packages may include
+              limits on storage, photograph uploads,
+              guest responses, file sizes
+              or other resource usage.
+
+            </p>
+
+            <p>
+
+              Any material limits applicable
+              to the purchased package
+              will be communicated before purchase.
+
+            </p>
+
+            <p>
+
+              <strong>19.2</strong>
+
+              Clients should retain original copies
+              of important photographs,
+              documents and personal materials.
+
+            </p>
+
+            <p>
+
+              <strong>19.3</strong>
+
+              Managed hosting and backup arrangements
+              will depend on the agreed package
+              and the underlying service providers.
+
+            </p>
+
+            <p>
+
+              We will take reasonable care
+              in managing agreed hosting services,
+              but no hosting service can guarantee
+              uninterrupted availability
+              or complete protection against data loss.
+
+            </p>
+
+            <p>
+
+              <strong>19.4</strong>
+
+              Available content export options,
+              formats, timing and any applicable charges
+              will be explained as part of
+              the relevant package or agreement.
+
+            </p>
+
+            <p>
+
+              Exporting Client-owned content
+              does not automatically include
+              transferring ownership of
+              shared templates, databases,
+              software or underlying infrastructure.
+
+            </p>
+
+            <p>
+
+              <strong>19.5</strong>
+
+              Nothing in these provisions
+              limits applicable statutory
+              data protection rights.
+
+            </p>
+
+          </article>
+
+          <!-- 20 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">20</span>
+
+            <h2>RSVP INFORMATION & PERSONAL DATA</h2>
+
+            <p>
+
+              <strong>20.1</strong>
+
+              Certain website packages
+              may collect information
+              from invited guests.
+
+            </p>
+
+            <p>
+
+              Depending on the agreed functionality,
+              this may include names,
+              contact information,
+              attendance responses,
+              meal preferences and messages.
+
+            </p>
+
+            <p>
+
+              <strong>20.2</strong>
+
+              Personal information will be handled
+              in accordance with applicable
+              UK data protection legislation
+              and the relevant privacy information.
+
+            </p>
+
+            <p>
+
+              <strong>20.3</strong>
+
+              Where No Beige Websites processes
+              personal data on behalf of a Client
+              acting as a data controller,
+              appropriate data processing terms
+              will be agreed where required.
+
+            </p>
+
+            <p>
+
+              The respective responsibilities
+              of No Beige Websites and the Client
+              will depend on the service
+              and the purposes for which
+              information is processed.
+
+            </p>
+
+            <p>
+
+              <strong>20.4</strong>
+
+              Clients must not use guest information
+              for unrelated marketing,
+              unauthorised disclosure
+              or other incompatible purposes.
+
+            </p>
+
+            <p>
+
+              <strong>20.5</strong>
+
+              Dietary information may reveal
+              health conditions or religious beliefs.
+
+              Such information must only be collected
+              where necessary and where an appropriate
+              lawful basis and any required
+              special category data condition apply.
+
+            </p>
+
+            <p>
+
+              <strong>20.6</strong>
+
+              Guests should receive appropriate
+              privacy information explaining
+              how their information will be used,
+              who can access it and how long
+              it will be retained.
+
+            </p>
+
+            <p>
+
+              <strong>20.7</strong>
+
+              Guest information will not be used
+              by No Beige Websites for unrelated
+              marketing purposes without
+              an appropriate lawful basis.
+
+            </p>
+
+            <p>
+
+              Further information is available
+              in our <a href="privacy.html">Privacy Policy</a>
+              and any service-specific privacy notices.
+
+            </p>
+
+          </article>
+
+          <!-- 21 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">21</span>
+
+            <h2>PRIVATE WEBSITES & ACCESS CONTROLS</h2>
+
+            <p>
+
+              <strong>21.1</strong>
+
+              Some packages may offer
+              restricted-access pages,
+              password protection
+              or authenticated guest areas.
+
+            </p>
+
+            <p>
+
+              The type of protection provided
+              will depend on the agreed functionality.
+
+            </p>
+
+            <p>
+
+              <strong>21.2</strong>
+
+              An unlisted website address
+              or a website excluded from
+              search engine indexing
+              is not necessarily private
+              or access-controlled.
+
+            </p>
+
+            <p>
+
+              <strong>21.3</strong>
+
+              Clients must take reasonable care
+              when sharing passwords,
+              invitation links or access credentials.
+
+            </p>
+
+            <p>
+
+              <strong>21.4</strong>
+
+              Clients should inform us promptly
+              if they suspect unauthorised access
+              to a managed website
+              or guest management account.
+
+            </p>
+
+            <p>
+
+              <strong>21.5</strong>
+
+              No Beige Websites will implement
+              appropriate security measures
+              for the agreed service.
+
+              No online service can guarantee
+              absolute security.
+
+            </p>
+
+          </article>
+
+          <!-- 22 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">22</span>
+
+            <h2>GUEST PHOTOGRAPHS & CONTRIBUTIONS</h2>
+
+            <p>
+
+              <strong>22.1</strong>
+
+              Where photograph uploads,
+              guest messages or tribute submissions
+              are included, contributors must
+              only submit content they are
+              entitled to share.
+
+            </p>
+
+            <p>
+
+              <strong>22.2</strong>
+
+              Contributors must not upload
+              unlawful, abusive, defamatory,
+              harassing, malicious or infringing content.
+
+            </p>
+
+            <p>
+
+              <strong>22.3</strong>
+
+              Contributors retain ownership
+              of their original materials.
+
+              By submitting content,
+              they grant the permissions
+              reasonably necessary to store,
+              display and deliver that content
+              through the relevant website service.
+
+            </p>
+
+            <p>
+
+              These permissions do not grant
+              No Beige Websites an unrestricted
+              right to use private photographs
+              for advertising or unrelated purposes.
+
+            </p>
+
+            <p>
+
+              <strong>22.4</strong>
+
+              Appropriate permissions must be
+              obtained where photographs
+              or contributions involve other people,
+              particularly children or vulnerable individuals.
+
+            </p>
+
+            <p>
+
+              <strong>22.5</strong>
+
+              Content moderation arrangements
+              will depend on the agreed package.
+
+              We may restrict or remove content
+              where reasonably necessary
+              to protect users, address unlawful material
+              or comply with legal obligations.
+
+            </p>
+
+          </article>
+
+          <!-- PART F -->
+
+          <article class="legal-block legal-part-heading"
+                   id="website-audits">
+
+            <span class="legal-number">PART F</span>
+
+            <h2>WEBSITE AUDITS & IMPROVEMENTS</h2>
+
+            <p>
+
+              These provisions apply to free
+              and paid website assessments,
+              website health checks,
+              technical reviews and improvement services.
+
+            </p>
+
+          </article>
+
+          <!-- 23 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">23</span>
+
+            <h2>FREE WEBSITE AUDITS</h2>
+
+            <p>
+
+              <strong>23.1</strong>
+
+              Where available,
+              our free website audit tools
+              provide preliminary assessments
+              of publicly accessible websites.
+
+            </p>
+
+            <p>
+
+              Assessments may include
+              website performance,
+              mobile usability,
+              search engine foundations,
+              accessibility indicators,
+              publicly visible security information
+              and other available checks.
+
+            </p>
+
+            <p>
+
+              <strong>23.2</strong>
+
+              Free audit results may be generated
+              using automated tools,
+              third-party services
+              and publicly accessible information.
+
+            </p>
+
+            <p>
+
+              <strong>23.3</strong>
+
+              Results represent an assessment
+              at the time of testing.
+
+              They may vary depending on
+              website changes, network conditions,
+              device settings, server responses
+              and the availability of external services.
+
+            </p>
+
+            <p>
+
+              <strong>23.4</strong>
+
+              A free audit is not an exhaustive
+              technical investigation
+              or a complete professional assessment.
+
+            </p>
+
+            <p>
+
+              <strong>23.5</strong>
+
+              Free audit results may identify
+              potential issues and provide
+              general improvement recommendations.
+
+              Detailed implementation plans,
+              custom code, professional design advice
+              and remediation work are not
+              automatically included.
+
+            </p>
+
+            <p>
+
+              <strong>23.6</strong>
+
+              Using a free audit does not create
+              an obligation to purchase
+              services from No Beige Websites.
+
+            </p>
+
+            <p>
+
+              <strong>23.7</strong>
+
+              We may introduce reasonable
+              usage limits to protect
+              service availability
+              and prevent misuse.
+
+            </p>
+
+          </article>
+
+          <!-- 24 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">24</span>
+
+            <h2>PROFESSIONAL WEBSITE AUDITS</h2>
+
+            <p>
+
+              <strong>24.1</strong>
+
+              Paid website audits may include
+              manual review, more detailed findings,
+              prioritised recommendations
+              and other agreed deliverables.
+
+            </p>
+
+            <p>
+
+              The scope and price of the audit
+              will be confirmed before purchase.
+
+            </p>
+
+            <p>
+
+              <strong>24.2</strong>
+
+              An audit does not automatically
+              include implementing
+              the recommended improvements.
+
+            </p>
+
+            <p>
+
+              Website repairs, redesigns,
+              technical modifications
+              and ongoing support
+              may be quoted separately.
+
+            </p>
+
+            <p>
+
+              <strong>24.3</strong>
+
+              Where an audit fee is offered
+              as a credit towards subsequent
+              website development work,
+              the applicable credit amount,
+              eligibility and conditions
+              will be confirmed in writing.
+
+            </p>
+
+            <p>
+
+              <strong>24.4</strong>
+
+              Clients are not required
+              to commission implementation work
+              from No Beige Websites
+              following a professional audit.
+
+            </p>
+
+            <p>
+
+              <strong>24.5</strong>
+
+              Professional audits will be conducted
+              with reasonable care and skill
+              within the agreed assessment scope.
+
+            </p>
+
+          </article>
+
+          <!-- 25 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">25</span>
+
+            <h2>AUDIT LIMITATIONS & AUTHORISATION</h2>
+
+            <p>
+
+              <strong>25.1</strong>
+
+              Website audits do not constitute
+              legal advice, regulatory certification,
+              formal accessibility certification,
+              penetration testing or a guarantee
+              of cybersecurity compliance.
+
+            </p>
+
+            <p>
+
+              <strong>25.2</strong>
+
+              Automated accessibility checks
+              cannot identify every accessibility issue.
+
+              A favourable audit score
+              does not establish full compliance
+              with accessibility standards or legislation.
+
+            </p>
+
+            <p>
+
+              <strong>25.3</strong>
+
+              Public security checks
+              are limited to the information
+              and functionality included
+              in the relevant assessment.
+
+            </p>
+
+            <p>
+
+              They do not guarantee
+              that a website is free from
+              vulnerabilities or security risks.
+
+            </p>
+
+            <p>
+
+              <strong>25.4</strong>
+
+              Users must only request assessments
+              of websites they own,
+              manage or have appropriate permission
+              to submit for assessment.
+
+            </p>
+
+            <p>
+
+              <strong>25.5</strong>
+
+              Access to private systems,
+              authenticated areas,
+              administrative accounts
+              or non-public information
+              requires separate authorisation.
+
+            </p>
+
+            <p>
+
+              <strong>25.6</strong>
+
+              Recommendations should be
+              considered in the context
+              of the website's requirements,
+              technical environment
+              and available resources.
+
+            </p>
+
+          </article>
+
+          <!-- 26 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">26</span>
+
+            <h2>WEBSITE RUNNING-COST REVIEWS</h2>
+
+            <p>
+
+              <strong>26.1</strong>
+
+              Running-cost reviews may assess
+              existing domain, hosting,
+              email, software and subscription costs.
+
+            </p>
+
+            <p>
+
+              <strong>26.2</strong>
+
+              Recommendations are based
+              on the information available
+              at the time of the review.
+
+            </p>
+
+            <p>
+
+              <strong>26.3</strong>
+
+              Estimated savings are indicative
+              and may depend on contract terms,
+              renewal dates, migration requirements,
+              provider prices and service availability.
+
+            </p>
+
+            <p>
+
+              <strong>26.4</strong>
+
+              No Beige Websites will not cancel,
+              transfer or materially change
+              a Client's third-party services
+              without appropriate authorisation.
+
+            </p>
+
+            <p>
+
+              <strong>26.5</strong>
+
+              Any migration, configuration
+              or implementation work
+              will be agreed separately
+              unless included in the purchased service.
+
+            </p>
+
+          </article>
+
+          <!-- PART G -->
+
+          <article class="legal-block legal-part-heading"
+                   id="make-good-loud">
+
+            <span class="legal-number">PART G</span>
+
+            <h2>MAKE GOOD LOUD</h2>
+
+            <p>
+
+              Additional provisions relating
+              to the No Beige Giveback initiative.
+
+            </p>
+
+          </article>
+
+          <!-- 27 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">27</span>
+
+            <h2>NOMINATIONS & ELIGIBILITY</h2>
+
+            <p>
+
+              <strong>27.1</strong>
+
+              Make Good Loud is a discretionary
+              giveback initiative operated
+              by No Beige Websites.
+
+            </p>
+
+            <p>
+
+              <strong>27.2</strong>
+
+              Small independent charities
+              and not-for-profit organisations
+              may be nominated for consideration.
+
+              Organisations may nominate themselves.
+
+            </p>
+
+            <p>
+
+              <strong>27.3</strong>
+
+              There is no nomination fee.
+
+              A nomination does not guarantee
+              selection or entitlement
+              to a free website.
+
+            </p>
+
+            <p>
+
+              <strong>27.4</strong>
+
+              Selection depends on available capacity,
+              organisational need,
+              potential benefit
+              and the feasibility of the proposed project.
+
+            </p>
+
+            <p>
+
+              <strong>27.5</strong>
+
+              Nominations should contain
+              accurate organisational information
+              and must not include unnecessary
+              confidential or sensitive personal data.
+
+            </p>
+
+            <p>
+
+              <strong>27.6</strong>
+
+              We may pause or close nominations
+              where capacity is unavailable.
+
+              Existing accepted project agreements
+              will remain subject to their agreed terms.
+
+            </p>
+
+          </article>
+
+          <!-- 28 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">28</span>
+
+            <h2>SELECTED GIVEBACK PROJECTS</h2>
+
+            <p>
+
+              <strong>28.1</strong>
+
+              Selected organisations receive
+              the agreed website design
+              and development services
+              without design or build charges.
+
+            </p>
+
+            <p>
+
+              <strong>28.2</strong>
+
+              Project scope, functionality,
+              timescales, ownership,
+              hosting and handover arrangements
+              will be agreed before work begins.
+
+            </p>
+
+            <p>
+
+              <strong>28.3</strong>
+
+              Third-party costs,
+              including domains, hosting
+              and external paid services,
+              may remain payable by the organisation
+              where agreed in advance.
+
+            </p>
+
+            <p>
+
+              <strong>28.4</strong>
+
+              Ongoing maintenance,
+              additional features
+              and future website changes
+              are not automatically included.
+
+            </p>
+
+            <p>
+
+              <strong>28.5</strong>
+
+              Selected organisations are not required
+              to purchase a maintenance package
+              or other paid No Beige service
+              as a condition of receiving
+              the agreed free website.
+
+            </p>
+
+            <p>
+
+              <strong>28.6</strong>
+
+              Giveback projects will only be
+              published as Make Good Loud case studies
+              with the organisation's permission.
+
+            </p>
+
+            <p>
+
+              Further information is available
+              on the
+
+              <a href="make-good-loud.html">
+
+                Make Good Loud page.
+
+              </a>
+
+            </p>
+
+          </article>
+
+          <!-- PART H -->
+
+          <article class="legal-block legal-part-heading"
+                   id="general-legal">
+
+            <span class="legal-number">PART H</span>
+
+            <h2>GENERAL LEGAL TERMS</h2>
+
+            <p>
+
+              These provisions apply generally
+              to our Website and services.
+
+            </p>
+
+          </article>
+
+          <!-- 29 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">29</span>
+
+            <h2>LIMITATION OF LIABILITY</h2>
+
+            <p>
+
+              <strong>29.1</strong>
+
+              No Beige Websites will exercise
+              reasonable care and skill
+              when providing agreed services.
+
+            </p>
+
+            <p>
+
+              We cannot guarantee that websites,
+              software or third-party services
+              will always operate without interruption
+              or error.
+
+            </p>
+
+            <p>
+
+              <strong>29.2</strong>
+
+              We are not responsible for losses
+              caused solely by circumstances
+              outside our reasonable control,
+              except where responsibility remains
+              with us under applicable law
+              or the agreed contract.
+
+            </p>
+
+            <p>
+
+              <strong>29.3</strong>
+
+              For business Clients only,
+              and to the extent permitted by law,
+              we exclude liability for indirect
+              or consequential losses
+              and loss of profit or revenue.
+
+            </p>
+
+            <p>
+
+              <strong>29.4</strong>
+
+              For paid business projects only,
+              our total contractual liability
+              is limited to the total fees
+              paid or payable to No Beige Websites
+              for the relevant project,
+              to the extent that such a limitation
+              is lawful and reasonable.
+
+            </p>
+
+            <p>
+
+              This limitation does not apply
+              to free Make Good Loud projects.
+
+            </p>
+
+            <p>
+
+              <strong>29.5</strong>
+
+              For consumer Clients,
+              our liability will be determined
+              in accordance with applicable law.
+
+              Nothing in these Terms excludes
+              liability for foreseeable loss
+              caused by our breach of contract
+              or failure to exercise
+              reasonable care and skill,
+              where such liability cannot lawfully
+              be excluded.
+
+            </p>
+
+            <p>
+
+              <strong>29.6</strong>
+
+              Nothing in these Terms excludes
+              or limits liability for:
+
+            </p>
+
+            <ul>
+
+              <li>
+
+                Death or personal injury
+                caused by negligence.
+
+              </li>
+
+              <li>
+
+                Fraud or fraudulent misrepresentation.
+
+              </li>
+
+              <li>
+
+                Liability arising under data protection law
+                that cannot lawfully be excluded.
+
+              </li>
+
+              <li>
+
+                Breach of statutory consumer rights
+                that cannot lawfully be excluded.
+
+              </li>
+
+              <li>
+
+                Any other liability that cannot
+                lawfully be limited or excluded.
+
+              </li>
+
+            </ul>
+
+          </article>
+
+          <!-- 30 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">30</span>
+
+            <h2>NO GUARANTEE OF SPECIFIC RESULTS</h2>
+
+            <p>
+
+              <strong>30.1</strong>
+
+              No Beige Websites does not guarantee
+              specific search engine rankings,
+              website traffic, enquiries,
+              conversions, sales or revenue.
+
+            </p>
+
+            <p>
+
+              <strong>30.2</strong>
+
+              Website design, development,
+              search engine improvements
+              and technical optimisation
+              can support a website's performance,
+              but results depend on factors
+              beyond our control.
+
+            </p>
+
+            <p>
+
+              <strong>30.3</strong>
+
+              Wedding and occasion websites
+              are intended to support
+              communication and organisation.
+
+              We do not guarantee guest attendance,
+              response rates or the outcome
+              of the event itself.
+
+            </p>
+
+            <p>
+
+              <strong>30.4</strong>
+
+              Charity and community websites
+              do not guarantee donations,
+              funding, volunteer recruitment
+              or other organisational outcomes.
+
+            </p>
+
+          </article>
+
+          <!-- 31 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">31</span>
+
+            <h2>PRIVACY & DATA PROTECTION</h2>
+
+            <p>
+
+              <strong>31.1</strong>
+
+              Personal information is handled
+              in accordance with applicable
+              data protection legislation,
+              including the UK GDPR
+              and Data Protection Act 2018,
+              as amended.
+
+            </p>
+
+            <p>
+
+              <strong>31.2</strong>
+
+              Information about how we collect,
+              use, store and share personal information
+              is provided in our
+
+              <a href="privacy.html">
+
+                Privacy Policy.
+
+              </a>
+
+            </p>
+
+            <p>
+
+              <strong>31.3</strong>
+
+              Information about cookies
+              and similar technologies
+              used on our public website
+              is provided in our
+
+              <a href="cookies.html">
+
+                Cookie Policy.
+
+              </a>
+
+            </p>
+
+            <p>
+
+              <strong>31.4</strong>
+
+              Individual website services
+              may require additional privacy notices,
+              data processing agreements
+              or service-specific information.
+
+            </p>
+
+            <p>
+
+              Acceptance of these Terms
+              does not automatically constitute
+              consent to unrelated marketing,
+              optional analytics or other processing
+              that requires separate consent.
+
+            </p>
+
+          </article>
+
+          <!-- 32 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">32</span>
+
+            <h2>EVENTS OUTSIDE REASONABLE CONTROL</h2>
+
+            <p>
+
+              <strong>32.1</strong>
+
+              Where circumstances outside
+              our reasonable control
+              prevent or materially delay
+              delivery of an agreed service,
+              we will notify the Client
+              as soon as reasonably practicable.
+
+            </p>
+
+            <p>
+
+              <strong>32.2</strong>
+
+              We will take reasonable steps
+              to reduce disruption
+              and discuss revised arrangements
+              where appropriate.
+
+            </p>
+
+            <p>
+
+              <strong>32.3</strong>
+
+              Where the service cannot
+              reasonably be provided,
+              cancellation and refund arrangements
+              will be considered in accordance
+              with the contract and applicable law.
+
+            </p>
+
+            <p>
+
+              This provision does not remove
+              statutory consumer rights.
+
+            </p>
+
+          </article>
+
+          <!-- 33 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">33</span>
+
+            <h2>COMPLAINTS & DISPUTE RESOLUTION</h2>
+
+            <p>
+
+              <strong>33.1</strong>
+
+              If you are unhappy with
+              any aspect of our services,
+              please contact us in writing
+              explaining the issue.
+
+            </p>
+
+            <p>
+
+              <a href="mailto:nobeigewebsites@gmail.com">
+
+                nobeigewebsites@gmail.com
+
+              </a>
+
+            </p>
+
+            <p>
+
+              <strong>33.2</strong>
+
+              We will consider the complaint
+              and aim to provide an appropriate
+              response and resolution
+              within a reasonable period.
+
+            </p>
+
+            <p>
+
+              <strong>33.3</strong>
+
+              Where a consumer complaint
+              cannot be resolved directly,
+              we will provide any information
+              about alternative dispute resolution
+              required by applicable law.
+
+            </p>
+
+            <p>
+
+              <strong>33.4</strong>
+
+              Nothing in these Terms prevents
+              a Client from seeking independent advice
+              or exercising their legal rights.
+
+            </p>
+
+          </article>
+
+          <!-- 34 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">34</span>
+
+            <h2>CHANGES TO THESE TERMS</h2>
+
+            <p>
+
+              <strong>34.1</strong>
+
+              We may update these Terms
+              to reflect changes to our services,
+              business arrangements
+              or applicable legal requirements.
+
+            </p>
+
+            <p>
+
+              <strong>34.2</strong>
+
+              Updated Terms will display
+              the date of their latest revision.
+
+            </p>
+
+            <p>
+
+              <strong>34.3</strong>
+
+              Changes to these public Terms
+              will not automatically alter
+              the agreed price, scope
+              or material contractual rights
+              of an existing Client.
+
+            </p>
+
+            <p>
+
+              Material changes to an existing
+              service agreement will be handled
+              in accordance with that agreement
+              and applicable law.
+
+            </p>
+
+          </article>
+
+          <!-- 35 -->
+
+          <article class="legal-block">
+
+            <span class="legal-number">35</span>
+
+            <h2>GOVERNING LAW</h2>
+
+            <p>
+
+              <strong>35.1</strong>
+
+              These Terms and Conditions
+              are governed by the laws
               of England and Wales.
 
             </p>
 
             <p>
 
-              Any disputes relating to these Terms
-              will be subject to the jurisdiction
-              of the courts of England and Wales.
+              <strong>35.2</strong>
+
+              For business Clients,
+              disputes will normally be subject
+              to the jurisdiction of the courts
+              of England and Wales.
+
+            </p>
+
+            <p>
+
+              <strong>35.3</strong>
+
+              Consumers retain the benefit
+              of any mandatory legal protections
+              and jurisdiction rights applicable
+              in their place of residence.
+
+            </p>
+
+            <p>
+
+              <strong>35.4</strong>
+
+              If any provision of these Terms
+              is found to be unlawful
+              or unenforceable,
+              the remaining provisions
+              will continue to apply
+              where legally possible.
 
             </p>
 
           </article>
 
+          <!-- CONTACT DETAILS -->
 
+          <article class="legal-block legal-block-final"
+                   id="our-details">
 
+            <span class="legal-number">CONTACT</span>
 
-          <!-- OUR DETAILS -->
-
-          <article class="legal-block legal-block-final">
-
-            <span class="legal-number">
-              CONTACT
-            </span>
-
-            <h2>
-              OUR DETAILS
-            </h2>
+            <h2>OUR DETAILS</h2>
 
             <p>
 
-              You can contact No Beige Websites
-              by email at:
+              <strong>Trading name:</strong>
+
+              No Beige Websites
 
             </p>
 
             <p>
 
-              <strong>
+              <strong>Website:</strong>
+
+              nobeigewebsites.co.uk
+
+            </p>
+
+            <p>
+
+              <strong>Email:</strong>
+
+              <a href="mailto:nobeigewebsites@gmail.com">
+
                 nobeigewebsites@gmail.com
-              </strong>
+
+              </a>
 
             </p>
 
             <p>
 
-              You can also contact us using
-              the website contact page.
+              Our full applicable trader identification
+              and geographical business address
+              will also be provided in the relevant
+              pre-contract information.
 
             </p>
 
+            <p>
 
-            <a
-              href="contact.html"
-              class="btn btn-pink"
-            >
+              You can contact us using
+              the website contact page
+              for questions about these Terms,
+              quotations, cancellations,
+              complaints or service enquiries.
+
+            </p>
+
+            <a href="contact.html"
+               class="btn btn-pink">
+
               CONTACT NO BEIGE WEBSITES
+
             </a>
 
           </article>
 
-
         </div>
-
 
       </div>
 
-
     </section>
-
 
   </main>
 
-
-
-
-  <!-- ======================================================
-       FOOTER
-       ====================================================== -->
+  <!-- FOOTER -->
 
   <footer class="site-footer site-footer-expanded">
 
-
     <div class="footer-brand">
 
-      <strong>
-        NO BEIGE WEBSITES
-      </strong>
+      <strong>NO BEIGE WEBSITES</strong>
 
       <span>
-        BESPOKE WEBSITES WITH PERSONALITY
+
+        FOR BUSINESS. FOR LIFE. WITH PERSONALITY.
+
       </span>
 
       <span>
-        © 2026 No Beige Websites
+
+        © <span id="footer-year">2026</span>
+        No Beige Websites
+
       </span>
 
     </div>
 
+    <nav class="footer-nav"
+         aria-label="Footer navigation">
 
-    <nav
-      class="footer-nav"
-      aria-label="Footer navigation"
-    >
+      <a href="services.html#business">
 
-      <a href="services.html">
-        WHAT I DO
+        BUSINESS WEBSITES
+
       </a>
 
-      <a href="work.html">
-        THE WORK
+      <a href="services.html#weddings">
+
+        WEDDING WEBSITES
+
       </a>
 
-      <a href="pricing.html">
-        PRICING
+      <a href="services.html#occasions">
+
+        SPECIAL OCCASIONS
+
       </a>
 
-      <a href="about.html">
-        ABOUT
+      <a href="services.html#personal">
+
+        PERSONAL WEBSITES
+
       </a>
 
-      <a href="make-good-loud.html">
-        MAKE GOOD LOUD
+      <a href="services.html#community">
+
+        CHARITIES & COMMUNITIES
+
       </a>
 
-      <a href="contact.html">
-        CONTACT
+      <a href="services.html#memorial">
+
+        MEMORIAL WEBSITES
+
       </a>
+
+      <a href="services.html#website-audit">
+
+        WEBSITE AUDITS
+
+      </a>
+
+      <a href="services.html">WHAT I DO</a>
+
+      <a href="work.html">THE WORK</a>
+
+      <a href="pricing.html">PRICING</a>
+
+      <a href="about.html">ABOUT</a>
+
+      <a href="make-good-loud.html">MAKE GOOD LOUD</a>
+
+      <a href="contact.html">CONTACT</a>
 
     </nav>
 
+    <nav class="footer-legal"
+         aria-label="Legal navigation">
 
-    <nav
-      class="footer-legal"
-      aria-label="Legal navigation"
-    >
+      <a href="terms.html"
+         aria-current="page">
 
-      <a href="terms.html">
         TERMS & CONDITIONS
+
       </a>
 
-      <a href="privacy.html">
-        PRIVACY
-      </a>
+      <a href="privacy.html">PRIVACY</a>
 
-      <a href="cookies.html">
-        COOKIES
-      </a>
+      <a href="cookies.html">COOKIES</a>
 
-      <a href="disclaimer.html">
-        DISCLAIMER
-      </a>
+      <a href="disclaimer.html">DISCLAIMER</a>
 
     </nav>
-
 
   </footer>
 
+  <!-- COOKIE CONSENT -->
 
-
-
-  <!-- ======================================================
-       COOKIE CONSENT
-       ====================================================== -->
-
-  <div
-    class="cookie-banner"
-    id="cookie-banner"
-    role="dialog"
-    aria-label="Cookie preferences"
-    aria-live="polite"
-    hidden
-  >
+  <div class="cookie-banner"
+       id="cookie-banner"
+       role="dialog"
+       aria-label="Cookie preferences"
+       aria-live="polite"
+       hidden>
 
     <div class="cookie-banner-copy">
 
       <strong>
+
         COOKIES. THE USEFUL KIND, NOT THE CHOCOLATE KIND. 🍪
+
       </strong>
 
       <p>
-        I use analytics to see how people use No Beige Websites —
-        things like which pages get visited and how people found the site.
-        It helps me work out what's working and what's being completely ignored.
+
+        I use analytics to see how people use
+        No Beige Websites — things like which pages
+        get visited and how people found the site.
+
+        It helps me work out what's working
+        and what's being completely ignored.
+
       </p>
 
       <a href="cookies.html">
+
         READ THE COOKIE POLICY
+
       </a>
 
     </div>
 
-
     <div class="cookie-banner-actions">
 
-      <button
-        type="button"
-        id="cookie-accept"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-accept"
+              class="cookie-btn">
+
         ACCEPT ANALYTICS
+
       </button>
 
-      <button
-        type="button"
-        id="cookie-reject"
-        class="cookie-btn"
-      >
+      <button type="button"
+              id="cookie-reject"
+              class="cookie-btn">
+
         NO THANKS
+
       </button>
 
     </div>
 
   </div>
 
-
-
-
-  <!-- ======================================================
-       MOBILE MENU
-       ====================================================== -->
+  <!-- MOBILE MENU -->
 
   <script>
 
@@ -1173,30 +3757,76 @@
     const mobileMenu =
       document.querySelector('.mobile-menu');
 
-
     if (menuButton && mobileMenu) {
 
-      menuButton.addEventListener('click', () => {
+      function setMenuState(isOpen) {
 
-        const isOpen =
-          mobileMenu.classList.toggle('is-open');
+        mobileMenu.classList.toggle('is-open', isOpen);
 
-        menuButton.classList.toggle(
-          'is-open',
-          isOpen
-        );
+        menuButton.classList.toggle('is-open', isOpen);
 
         menuButton.setAttribute(
           'aria-expanded',
-          isOpen ? 'true' : 'false'
+          String(isOpen)
         );
+
+        menuButton.setAttribute(
+          'aria-label',
+          isOpen
+            ? 'Close navigation menu'
+            : 'Open navigation menu'
+        );
+
+      }
+
+      menuButton.addEventListener('click', () => {
+
+        setMenuState(
+          !mobileMenu.classList.contains('is-open')
+        );
+
+      });
+
+      mobileMenu.querySelectorAll('a').forEach(link => {
+
+        link.addEventListener('click', () => {
+
+          setMenuState(false);
+
+        });
+
+      });
+
+      document.addEventListener('keydown', event => {
+
+        if (
+          event.key === 'Escape' &&
+          mobileMenu.classList.contains('is-open')
+        ) {
+
+          setMenuState(false);
+
+          menuButton.focus();
+
+        }
 
       });
 
     }
 
-  </script>
+    // AUTOMATIC FOOTER YEAR
 
+    const footerYear =
+      document.getElementById('footer-year');
+
+    if (footerYear) {
+
+      footerYear.textContent =
+        new Date().getFullYear();
+
+    }
+
+  </script>
 
 </body>
 
