@@ -1,0 +1,77 @@
+.design-inspiration-section {
+  grid-column: 1 / -1;
+  padding: 25px;
+  background: #e9e2fa;
+  color: #242124;
+  border: 2px solid #242124;
+  box-sizing: border-box;
+}
+
+.design-inspiration-kicker {
+  display: block;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.design-inspiration-section h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(24px, 4vw, 32px);
+  margin: 0 0 15px;
+}
+
+.design-inspiration-section p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.design-inspiration-section label {
+  display: block;
+  font-size: 12px;
+  font-weight: 800;
+  margin: 20px 0 9px;
+}
+
+.design-inspiration-section input,
+.design-inspiration-section select,
+.design-inspiration-section textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 13px;
+  background: #fffdf8;
+  color: #242124;
+  border: 1.5px solid #242124;
+  font: inherit;
+  font-size: 14px;
+}
+
+.design-inspiration-section textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.design-inspiration-section small {
+  display: block;
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.design-inspiration-note {
+  margin-top: 20px;
+  padding: 15px;
+  background: #fff8ed;
+  border: 1px solid #242124;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+@media (max-width: 550px) {
+  .design-inspiration-section {
+    padding: 18px;
+  }
+}
