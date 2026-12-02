@@ -1,0 +1,363 @@
+.occasion-page {
+  --ink: #242124;
+  --accent: #f5d0df;
+  --secondary: #fff8ed;
+  --highlight: #ffe5a8;
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
+}
+
+.occasion-page.personal-page {
+  --accent: #e3dcf7;
+  --secondary: #fff8ed;
+  --highlight: #dcefe5;
+}
+
+.occasion-page.memorial-page {
+  --accent: #dce7e1;
+  --secondary: #faf7ef;
+  --highlight: #e9e0d6;
+}
+
+.occasion-page.community-page {
+  --accent: #ffe5a8;
+  --secondary: #fff8ed;
+  --highlight: #dcefe5;
+}
+
+.occasion-page * {
+  box-sizing: border-box;
+}
+
+.occasion-wrap {
+  width: min(1180px, 100%);
+  margin: auto;
+}
+
+.occasion-section {
+  padding: clamp(60px,8vw,100px) 24px;
+}
+
+.occasion-accent {
+  background: var(--accent);
+}
+
+.occasion-light {
+  background: var(--secondary);
+}
+
+.occasion-highlight {
+  background: var(--highlight);
+}
+
+.occasion-dark {
+  background: #242124;
+  color: white;
+}
+
+.occasion-kicker {
+  font-size: .72rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  font-weight: 900;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.occasion-page h1,
+.occasion-page h2,
+.occasion-page h3 {
+  font-family: "Playfair Display", Georgia, serif;
+  line-height: 1.15;
+}
+
+.occasion-page h1 {
+  font-size: clamp(3rem,7vw,5.7rem);
+  font-weight: 900;
+  margin: 20px 0;
+}
+
+.occasion-page h2 {
+  font-size: clamp(2rem,5vw,3.6rem);
+  margin: 20px 0;
+}
+
+.occasion-page h3 {
+  font-size: 1.6rem;
+  margin: 15px 0;
+}
+
+.occasion-page p {
+  line-height: 1.8;
+}
+
+.occasion-hand {
+  font-family: "Caveat", cursive;
+  font-size: clamp(1.8rem,4vw,2.6rem);
+  font-weight: 700;
+  line-height: 1.2 !important;
+}
+
+.occasion-hero {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.occasion-hero p {
+  max-width: 650px;
+}
+
+.occasion-art {
+  background: var(--secondary);
+  border: 2px solid var(--ink);
+  border-radius: 20px;
+  box-shadow: 9px 9px 0 var(--ink);
+  min-height: 400px;
+  padding: 40px 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transform: rotate(-3deg);
+}
+
+.occasion-art-symbol {
+  font-size: 4rem;
+  margin-bottom: 25px;
+}
+
+.occasion-art h2 {
+  font-size: clamp(2.5rem,5vw,4rem);
+}
+
+.occasion-art small {
+  font-size: .75rem;
+  letter-spacing: .15em;
+  font-weight: 700;
+}
+
+.occasion-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.occasion-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background: #242124;
+  color: white !important;
+  border: 2px solid #242124;
+  border-radius: 999px;
+  padding: 15px 25px;
+  min-height: 48px;
+  font-size: .8rem;
+  font-weight: 900;
+  text-decoration: none;
+  text-align: center;
+}
+
+.occasion-button:hover {
+  background: #75415a;
+  border-color: #75415a;
+}
+
+.occasion-button-light {
+  background: white;
+  color: #242124 !important;
+}
+
+.occasion-button-light:hover {
+  background: #ffe5a8;
+  color: #242124 !important;
+}
+
+.occasion-heading {
+  max-width: 800px;
+  margin: 0 auto 45px;
+  text-align: center;
+}
+
+.occasion-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 25px;
+}
+
+.occasion-card {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border: 2px solid #242124;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 4px 4px 0 #242124;
+}
+
+.occasion-card:nth-child(3n+2) {
+  background: var(--accent);
+}
+
+.occasion-card:nth-child(3n+3) {
+  background: var(--highlight);
+}
+
+.occasion-card p {
+  font-size: .95rem;
+}
+
+.occasion-card-icon {
+  font-size: 2.5rem;
+}
+
+.occasion-card .occasion-button {
+  margin-top: auto;
+}
+
+.occasion-feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.occasion-feature-list li {
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.occasion-feature-list li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #246445;
+  font-weight: 900;
+}
+
+.occasion-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.occasion-information {
+  background: white;
+  border: 2px solid #242124;
+  border-radius: 16px;
+  padding: 35px;
+  box-shadow: 5px 5px 0 #242124;
+}
+
+.occasion-faq {
+  max-width: 850px;
+  margin: auto;
+}
+
+.occasion-faq details {
+  background: white;
+  border: 2px solid #242124;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.occasion-faq summary {
+  padding: 20px 25px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.occasion-faq details[open] summary {
+  background: var(--accent);
+}
+
+.occasion-faq details p {
+  padding: 20px 25px;
+  margin: 0;
+}
+
+.occasion-final {
+  text-align: center;
+}
+
+.occasion-final p {
+  max-width: 750px;
+  margin: 20px auto;
+}
+
+.occasion-final .occasion-buttons {
+  justify-content: center;
+}
+
+.occasion-page section[id] {
+  scroll-margin-top: 110px;
+}
+
+.occasion-page a:focus-visible,
+.occasion-page summary:focus-visible {
+  outline: 3px solid #a9255b;
+  outline-offset: 5px;
+}
+
+.memorial-page .occasion-card,
+.memorial-page .occasion-art,
+.memorial-page .occasion-information {
+  box-shadow: 3px 3px 0 #a5b6aa;
+  border-color: #6b8173;
+}
+
+.memorial-page .occasion-art {
+  transform: none;
+}
+
+.memorial-page h1 {
+  font-weight: 600;
+}
+
+@media(max-width: 900px) {
+  .occasion-hero,
+  .occasion-split {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .occasion-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .occasion-art {
+    width: 100%;
+    max-width: 550px;
+    margin: auto;
+  }
+}
+
+@media(max-width: 600px) {
+  .occasion-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .occasion-section {
+    padding-inline: 20px;
+  }
+
+  .occasion-art {
+    min-height: 300px;
+    transform: none;
+  }
+
+  .occasion-buttons {
+    flex-direction: column;
+  }
+
+  .occasion-buttons .occasion-button {
+    width: 100%;
+  }
+}
