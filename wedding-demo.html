@@ -1,342 +1,401 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Wedding Website Demo | No Beige Websites</title>
-<link rel="stylesheet" href="wedding-demo.css">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
-<script src="wedding-demo.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Explore the No Beige wedding website design collections.">
+  <title>Wedding Website Collection | No Beige Websites</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="wedding-demo.css?v=2">
+  <script src="wedding-demo.js?v=2" defer></script>
 </head>
 
 <body data-theme="botanical">
 
-<div class="demo-toolbar">
-  <a href="wedding-websites.html">← Wedding collection</a>
-  <span>Interactive demonstration</span>
-  <label for="theme-picker">Design:</label>
-  <select id="theme-picker">
-    <option value="botanical">Botanical</option>
-    <option value="luxe">Luxe</option>
-    <option value="bohemian">Bohemian</option>
-    <option value="modern">Modern</option>
-    <option value="romantic">Romantic</option>
-    <option value="destination">Destination</option>
-  </select>
-</div>
+  <aside class="demo-toolbar">
+    <a href="wedding-websites.html" class="demo-back">
+      ← Wedding collection
+    </a>
 
-<header class="wedding-header">
-  <a href="#home" id="monogram">A & O</a>
-  <button id="menu-toggle" aria-expanded="false"
-    aria-controls="wedding-nav">Menu</button>
-  <nav id="wedding-nav">
-    <a href="#home">Home</a>
-    <a href="#story">Our story</a>
-    <a href="#details">The wedding</a>
-    <a href="#schedule">Order of the day</a>
-    <a href="#travel">Travel</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#rsvp">RSVP</a>
-  </nav>
-</header>
+    <div class="demo-selector">
+      <label for="theme-select">Explore a design</label>
 
-<main>
+      <select id="theme-select">
+        <option value="botanical">Botanical</option>
+        <option value="luxe">Luxe</option>
+        <option value="bohemian">Bohemian</option>
+        <option value="modern">Modern</option>
+        <option value="romantic">Romantic</option>
+        <option value="destination">Destination</option>
+      </select>
+    </div>
 
-<section class="demo-hero" id="home">
-  <div class="hero-decoration" aria-hidden="true">❧</div>
-  <p class="eyebrow">Together with our families</p>
-  <h1 id="couple-names">Amelia & Oliver</h1>
-  <p class="hero-subtitle" id="hero-subtitle">
-    We're getting married
-  </p>
-  <div class="ornament">✦</div>
-  <p id="wedding-date">12 June 2027</p>
-  <p id="wedding-location">The English countryside</p>
-  <a class="demo-button" href="#rsvp">Kindly RSVP</a>
-</section>
+    <a id="choose-design" href="contact.html?category=Wedding%20website&design=Botanical">
+      Choose this design →
+    </a>
+  </aside>
 
-<section class="countdown-section">
-  <p class="eyebrow">Counting down to forever</p>
-  <div class="countdown" aria-label="Wedding countdown">
-    <div><strong id="days">00</strong><span>Days</span></div>
-    <div><strong id="hours">00</strong><span>Hours</span></div>
-    <div><strong id="minutes">00</strong><span>Minutes</span></div>
-    <div><strong id="seconds">00</strong><span>Seconds</span></div>
+  <div class="demo-notice">
+    Demonstration website · Fictional wedding details · Forms do not send or save information
   </div>
-  <p id="countdown-message"></p>
-</section>
 
-<section class="demo-section" id="story">
-  <div class="section-inner story-layout">
-    <div class="decorative-photo story-photo">
-      <span>♡</span>
-      <small>Your favourite photograph here</small>
-    </div>
-    <div>
-      <p class="eyebrow">How it all began</p>
-      <h2>Our love story</h2>
-      <p id="story-copy"></p>
-      <p>
-        From our first adventure together to the moment
-        we decided on forever, every little memory has
-        brought us here.
-      </p>
-      <p>
-        We cannot wait to celebrate this next chapter
-        with the people who mean the most to us.
-      </p>
-      <div class="ornament">❧</div>
-    </div>
-  </div>
-</section>
+  <header class="wedding-header">
+    <a href="#home" class="monogram" id="monogram">A &amp; O</a>
 
-<section class="demo-section alternate" id="details">
-  <div class="section-inner">
-    <div class="section-heading">
-      <p class="eyebrow">Save the date</p>
-      <h2>The wedding</h2>
-      <p>We would love you to join us.</p>
-    </div>
+    <button type="button"
+            class="menu-toggle"
+            id="menu-toggle"
+            aria-expanded="false"
+            aria-controls="wedding-nav">
+      Menu ☰
+    </button>
 
-    <div class="details-grid">
-      <article class="detail-card">
-        <span class="detail-icon">♡</span>
-        <h3>The ceremony</h3>
-        <p id="ceremony-venue">The Garden House</p>
-        <p>Guests arrive at 1:30pm</p>
-        <p>Ceremony begins at 2:00pm</p>
-      </article>
+    <nav id="wedding-nav" aria-label="Wedding navigation">
+      <a href="#story">Our story</a>
+      <a href="#details">The wedding</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#travel">Travel</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#faq">FAQ</a>
+      <a href="#rsvp" class="nav-rsvp">RSVP</a>
+    </nav>
+  </header>
 
-      <article class="detail-card">
-        <span class="detail-icon">✦</span>
-        <h3>The reception</h3>
-        <p id="reception-venue">The Garden Pavilion</p>
-        <p>Drinks, dinner and dancing</p>
-        <p>From 3:00pm until late</p>
-      </article>
-    </div>
+  <main>
 
-    <p class="demo-note">
-      All venues and wedding details in this demonstration
-      are illustrative.
-    </p>
-  </div>
-</section>
+    <section class="wedding-hero" id="home">
 
-<section class="demo-section" id="schedule">
-  <div class="section-inner">
-    <div class="section-heading">
-      <p class="eyebrow">From I do to the last dance</p>
-      <h2>Order of the day</h2>
-    </div>
+      <div class="hero-photo" id="hero-photo" aria-hidden="true"></div>
 
-    <div class="timeline">
-      <article><time>1:30pm</time><h3>Guest arrival</h3><p>Find your seat and settle in.</p></article>
-      <article><time>2:00pm</time><h3>The ceremony</h3><p>The moment we've been waiting for.</p></article>
-      <article><time>3:00pm</time><h3>Drinks and photographs</h3><p>Raise a glass with us.</p></article>
-      <article><time>4:30pm</time><h3>Wedding breakfast</h3><p>Food, laughter and speeches.</p></article>
-      <article><time>7:00pm</time><h3>Evening celebrations</h3><p>Let the dancing begin.</p></article>
-      <article><time>11:30pm</time><h3>Last dance</h3><p>One final memory together.</p></article>
-    </div>
-  </div>
-</section>
-
-<section class="demo-section alternate" id="travel">
-  <div class="section-inner">
-    <div class="section-heading">
-      <p class="eyebrow">Everything you need to know</p>
-      <h2>Travel & accommodation</h2>
-    </div>
-
-    <div class="details-grid">
-      <article class="detail-card">
-        <h3>Getting there</h3>
-        <p>
-          Your real wedding website can include venue
-          addresses, map links and personalised directions.
-        </p>
-      </article>
-      <article class="detail-card">
-        <h3>Where to stay</h3>
-        <p>
-          Recommend nearby hotels, cottages and accommodation
-          options for your guests.
-        </p>
-      </article>
-      <article class="detail-card">
-        <h3>Parking</h3>
-        <p>
-          Add parking arrangements, accessibility information
-          and local taxi recommendations.
-        </p>
-      </article>
-      <article class="detail-card">
-        <h3>Dress code</h3>
-        <p>
-          Wear something you feel wonderful in.
-          Wedding-specific guidance can be added here.
-        </p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="demo-section" id="gallery">
-  <div class="section-inner">
-    <div class="section-heading">
-      <p class="eyebrow">Little moments, big memories</p>
-      <h2>Our gallery</h2>
-      <p>Your own photographs replace these illustrations.</p>
-    </div>
-
-    <div class="gallery-grid">
-      <div class="decorative-photo"><span>♡</span><small>Our first date</small></div>
-      <div class="decorative-photo"><span>❧</span><small>Our adventures</small></div>
-      <div class="decorative-photo"><span>✦</span><small>The proposal</small></div>
-      <div class="decorative-photo"><span>☼</span><small>Our favourite memories</small></div>
-      <div class="decorative-photo"><span>♡</span><small>Together</small></div>
-      <div class="decorative-photo"><span>❧</span><small>Forever starts here</small></div>
-    </div>
-  </div>
-</section>
-
-<section class="demo-section alternate" id="faq">
-  <div class="section-inner narrow">
-    <div class="section-heading">
-      <p class="eyebrow">A few little details</p>
-      <h2>Wedding FAQs</h2>
-    </div>
-
-    <details>
-      <summary>Can I bring a plus one?</summary>
-      <p>Please refer to the names included on your invitation.</p>
-    </details>
-    <details>
-      <summary>What about dietary requirements?</summary>
-      <p>Your RSVP can include dietary information for the couple.</p>
-    </details>
-    <details>
-      <summary>Do you have a gift registry?</summary>
-      <p>Your presence is the greatest gift. Registry links can be added here.</p>
-    </details>
-    <details>
-      <summary>Can I take photographs?</summary>
-      <p>Couples can add their own photography preferences here.</p>
-    </details>
-  </div>
-</section>
-
-<section class="demo-section rsvp-section" id="rsvp">
-  <div class="section-inner narrow">
-    <div class="section-heading">
-      <p class="eyebrow">Will you celebrate with us?</p>
-      <h2>Kindly RSVP</h2>
-      <p id="rsvp-deadline">Please reply by 12 May 2027.</p>
-    </div>
-
-    <form id="rsvp-form">
-
-      <div class="form-notice">
-        Demonstration only. Please use fictional information.
-        Nothing is submitted or stored on a server.
+      <div class="hero-decoration" aria-hidden="true">
+        <span>✦</span>
+        <span>❦</span>
+        <span>✦</span>
       </div>
 
-      <label for="guest-name">Guest name</label>
-      <input id="guest-name" name="guestName"
-        value="Demo Guest" maxlength="100" required>
+      <div class="hero-content">
+        <p class="eyebrow" id="hero-eyebrow">
+          Together with their families
+        </p>
 
-      <fieldset>
-        <legend>Will you be attending?</legend>
-        <label class="radio-option">
-          <input type="radio" name="attendance"
-            value="yes" required>
-          Joyfully accepts
-        </label>
-        <label class="radio-option">
-          <input type="radio" name="attendance"
-            value="no" required>
-          Regretfully declines
-        </label>
-      </fieldset>
+        <h1>
+          <span id="first-name">Amelia</span>
+          <span class="ampersand">&amp;</span>
+          <span id="second-name">Oliver</span>
+        </h1>
 
-      <div id="attendance-details" hidden>
-        <label for="meal">Meal preference</label>
-        <select id="meal" name="meal">
-          <option value="">Please select</option>
-          <option>Standard menu</option>
-          <option>Vegetarian</option>
-          <option>Vegan</option>
-        </select>
+        <div class="ornament" aria-hidden="true">— ❦ —</div>
 
-        <label for="dietary">Example dietary requirements</label>
-        <textarea id="dietary" name="dietary"
-          maxlength="300" rows="3"></textarea>
+        <p class="hero-date" id="hero-date">12 June 2027</p>
+
+        <p class="hero-location" id="hero-location">
+          The Willow Estate · Gloucestershire
+        </p>
+
+        <a href="#rsvp" class="wedding-button">Kindly RSVP</a>
+
+        <p class="hero-small">We can't wait to celebrate with you.</p>
       </div>
 
-      <label for="message">A little message for the couple</label>
-      <textarea id="message" name="message"
-        maxlength="500" rows="4"></textarea>
+    </section>
 
-      <button class="demo-button" type="submit">
-        Preview my RSVP
-      </button>
+    <section class="countdown-section">
+      <p class="eyebrow">Until we say I do</p>
 
-      <div id="rsvp-result" role="status" hidden></div>
+      <div class="countdown" aria-label="Wedding countdown">
+        <div><strong id="days">00</strong><span>Days</span></div>
+        <div><strong id="hours">00</strong><span>Hours</span></div>
+        <div><strong id="minutes">00</strong><span>Minutes</span></div>
+        <div><strong id="seconds">00</strong><span>Seconds</span></div>
+      </div>
 
-    </form>
-  </div>
-</section>
+      <p id="countdown-message"></p>
+    </section>
 
-<section class="demo-section guestbook-section">
-  <div class="section-inner narrow">
-    <div class="section-heading">
-      <p class="eyebrow">Words to treasure</p>
-      <h2>Digital guestbook</h2>
-      <p>An example of the Luxe package guestbook.</p>
-    </div>
+    <section class="story-section section-space" id="story">
 
-    <blockquote class="guest-message">
-      Wishing you both a lifetime of laughter,
-      adventures and happiness.
-      <cite>— Your friends and family</cite>
-    </blockquote>
+      <div class="story-image photo-frame" id="story-photo">
+        <span class="photo-placeholder">Our favourite moments</span>
+      </div>
 
-    <form id="guestbook-form">
-      <label for="guestbook-name">Example guest name</label>
-      <input id="guestbook-name" value="Demo Guest"
-        maxlength="100" required>
+      <div class="story-copy">
+        <p class="eyebrow">How it all began</p>
 
-      <label for="guestbook-message">Your example message</label>
-      <textarea id="guestbook-message" rows="3"
-        maxlength="500" required></textarea>
+        <h2 id="story-heading">Every love has a story.</h2>
 
-      <button type="submit" class="demo-button">
-        Preview guestbook message
-      </button>
-    </form>
+        <div class="ornament" aria-hidden="true">❦</div>
 
-    <div id="guestbook-preview" aria-live="polite"></div>
-    <p class="demo-note">Preview messages disappear when the page is refreshed.</p>
-  </div>
-</section>
+        <p id="story-text-one"></p>
+        <p id="story-text-two"></p>
 
-<section class="demo-section closing-section">
-  <div class="section-inner narrow">
-    <div class="ornament">♡</div>
-    <h2 id="closing-names">Amelia & Oliver</h2>
-    <p>We cannot wait to celebrate with you.</p>
-    <p id="closing-date">12 June 2027</p>
-  </div>
-</section>
+        <p class="signature" id="story-signature">Amelia &amp; Oliver</p>
+      </div>
 
-</main>
+    </section>
 
-<footer class="demo-footer">
-  <p>Fictional wedding website demonstration.</p>
-  <p>Personalised wedding websites from £39.</p>
-  <a href="wedding-websites.html">Created by No Beige Websites</a>
-</footer>
+    <section class="details-section section-space" id="details">
+
+      <div class="section-heading">
+        <p class="eyebrow">Save the date</p>
+        <h2>The wedding day</h2>
+        <p id="details-intro">
+          Join us for a day filled with love, laughter and unforgettable memories.
+        </p>
+      </div>
+
+      <div class="details-grid">
+
+        <article class="detail-card">
+          <span class="detail-symbol" aria-hidden="true">◇</span>
+          <p class="eyebrow">The ceremony</p>
+          <h3 id="ceremony-venue"></h3>
+          <p id="ceremony-time"></p>
+          <p id="ceremony-address"></p>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-symbol" aria-hidden="true">♡</span>
+          <p class="eyebrow">The celebration</p>
+          <h3 id="reception-venue"></h3>
+          <p id="reception-time"></p>
+          <p id="reception-description"></p>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-symbol" aria-hidden="true">✧</span>
+          <p class="eyebrow">What to wear</p>
+          <h3 id="dress-code"></h3>
+          <p id="dress-description"></p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-photo" id="quote-photo" aria-hidden="true"></div>
+      <div class="quote-copy">
+        <p class="eyebrow">A little reminder</p>
+        <blockquote id="wedding-quote">
+          The best things in life are the people we share it with.
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="schedule-section section-space" id="schedule">
+
+      <div class="section-heading">
+        <p class="eyebrow">From hello to the last dance</p>
+        <h2>The order of the day</h2>
+      </div>
+
+      <div class="timeline" id="timeline"></div>
+
+    </section>
+
+    <section class="travel-section section-space" id="travel">
+
+      <div class="section-heading">
+        <p class="eyebrow">Make yourself at home</p>
+        <h2>Getting there &amp; staying over</h2>
+      </div>
+
+      <div class="travel-grid">
+
+        <article>
+          <h3>Getting there</h3>
+          <p id="travel-directions"></p>
+        </article>
+
+        <article>
+          <h3>Accommodation</h3>
+          <p id="accommodation"></p>
+        </article>
+
+        <article>
+          <h3>Gifts</h3>
+          <p id="gift-message"></p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <section class="gallery-section section-space" id="gallery">
+
+      <div class="section-heading">
+        <p class="eyebrow">Little moments, big memories</p>
+        <h2>Our gallery</h2>
+      </div>
+
+      <div class="gallery-grid">
+
+        <div class="gallery-photo photo-frame" id="gallery-photo-1">
+          <span class="photo-placeholder">The little moments</span>
+        </div>
+
+        <div class="gallery-photo photo-frame" id="gallery-photo-2">
+          <span class="photo-placeholder">Our adventures</span>
+        </div>
+
+        <div class="gallery-photo photo-frame" id="gallery-photo-3">
+          <span class="photo-placeholder">Together</span>
+        </div>
+
+        <div class="gallery-photo photo-frame" id="gallery-photo-4">
+          <span class="photo-placeholder">Making memories</span>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="faq-section section-space" id="faq">
+
+      <div class="section-heading">
+        <p class="eyebrow">A few useful things</p>
+        <h2>Your questions, answered</h2>
+      </div>
+
+      <div class="faq-list" id="faq-list"></div>
+
+    </section>
+
+    <section class="rsvp-section section-space" id="rsvp">
+
+      <div class="section-heading">
+        <p class="eyebrow">Will you join us?</p>
+        <h2>Kindly RSVP</h2>
+        <p id="rsvp-deadline"></p>
+      </div>
+
+      <div class="form-card">
+
+        <p class="form-demo-note">
+          Interactive demonstration only. Please use fictional details.
+          Nothing entered here is sent or stored.
+          RSVP functionality is planned for Signature and Luxe packages.
+        </p>
+
+        <form id="rsvp-form">
+
+          <label for="guest-name">Your name</label>
+          <input id="guest-name" type="text"
+                 value="Demo Guest" maxlength="100" required>
+
+          <fieldset>
+            <legend>Will you be attending?</legend>
+
+            <label class="radio-label">
+              <input type="radio" name="attendance-demo"
+                     value="yes" checked>
+              Joyfully accepts
+            </label>
+
+            <label class="radio-label">
+              <input type="radio" name="attendance-demo"
+                     value="no">
+              Regretfully declines
+            </label>
+          </fieldset>
+
+          <div id="attendance-details">
+
+            <label for="meal-choice">Meal preference</label>
+
+            <select id="meal-choice">
+              <option value="Standard menu">Standard menu</option>
+              <option value="Vegetarian">Vegetarian</option>
+              <option value="Vegan">Vegan</option>
+            </select>
+
+            <label for="dietary">
+              Dietary requirements
+            </label>
+
+            <textarea id="dietary" rows="3"
+                      maxlength="500"
+                      placeholder="Fictional example only"></textarea>
+
+          </div>
+
+          <label for="rsvp-message">A message for the couple</label>
+
+          <textarea id="rsvp-message" rows="3"
+                    maxlength="500"></textarea>
+
+          <button type="submit" class="wedding-button" disabled>
+            Preview RSVP response
+          </button>
+
+          <div class="form-result" id="rsvp-result"
+               role="status" hidden></div>
+
+        </form>
+
+      </div>
+
+    </section>
+
+    <section class="guestbook-section section-space" id="guestbook">
+
+      <div class="section-heading">
+        <p class="eyebrow">Words to treasure</p>
+        <h2>Our guestbook</h2>
+        <p>Leave a little love for the happy couple.</p>
+      </div>
+
+      <div class="form-card">
+
+        <p class="form-demo-note">
+          Luxe package feature preview.
+          Messages appear temporarily on this page only.
+        </p>
+
+        <form id="guestbook-form">
+
+          <label for="guestbook-name">Your name</label>
+
+          <input id="guestbook-name" type="text"
+                 value="Demo Guest" maxlength="100" required>
+
+          <label for="guestbook-message">Your message</label>
+
+          <textarea id="guestbook-message"
+                    rows="4" maxlength="500" required></textarea>
+
+          <button type="submit" class="wedding-button" disabled>
+            Preview guestbook message
+          </button>
+
+        </form>
+
+        <div id="guestbook-preview" aria-live="polite"></div>
+
+      </div>
+
+    </section>
+
+    <section class="closing-section">
+      <p class="eyebrow">With all our love</p>
+      <h2 id="closing-names">Amelia &amp; Oliver</h2>
+      <p>See you on our special day.</p>
+      <span class="ornament" aria-hidden="true">♡</span>
+    </section>
+
+  </main>
+
+  <footer class="wedding-footer">
+    <p>Wedding website demonstration by No Beige Websites</p>
+    <a href="wedding-websites.html">Explore all collections</a>
+    <span> · </span>
+    <a href="wedding-websites.html#wedding-packages">View packages</a>
+  </footer>
 
 </body>
 </html>
