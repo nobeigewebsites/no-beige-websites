@@ -1,0 +1,55 @@
+.wedding-collection-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  margin-top: 18px;
+}
+
+.wedding-collection-buttons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 48px;
+  padding: 13px 16px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .7px;
+  text-align: center;
+  text-decoration: none;
+  border: 2px solid #242124;
+  transition: background .2s ease, color .2s ease;
+}
+
+.wedding-collection-demo {
+  background: #242124;
+  color: #fff8ed !important;
+}
+
+.wedding-collection-demo:hover {
+  background: #a9255b;
+  border-color: #a9255b;
+}
+
+.wedding-collection-enquiry {
+  background: transparent;
+  color: #242124 !important;
+}
+
+.wedding-collection-enquiry:hover {
+  background: #f5d0df;
+}
+
+.wedding-collection-buttons a:focus-visible {
+  outline: 3px solid #a9255b;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wedding-collection-buttons a {
+    transition: none;
+  }
+}
