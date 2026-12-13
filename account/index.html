@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Customer Account | No Beige Websites</title>
+
+<style>
+:root {
+    color-scheme: dark;
+    --background: #101014;
+    --surface: #1c1c24;
+    --border: #343440;
+    --pink: #ff4d91;
+    --teal: #43e6d1;
+    --text: #f6f5fa;
+    --muted: #aaa9b8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 25px;
+    display: grid;
+    place-items: center;
+    background:
+        radial-gradient(
+            ellipse at top right,
+            #ff4d911c,
+            transparent 50%
+        ),
+        radial-gradient(
+            ellipse at bottom left,
+            #43e6d115,
+            transparent 50%
+        ),
+        var(--background);
+    color: var(--text);
+    font: 15px/1.6 Arial, Helvetica, sans-serif;
+}
+
+.account {
+    width: min(100%, 460px);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: clamp(24px, 6vw, 42px);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 35px;
+}
+
+.logo {
+    width: 50px;
+    height: 50px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #ff4d91, #ae91ff);
+    color: #161018;
+    font-size: 23px;
+    font-weight: 900;
+}
+
+.brand strong {
+    display: block;
+    letter-spacing: 2px;
+}
+
+.brand small {
+    color: var(--muted);
+    letter-spacing: 4px;
+}
+
+.eyebrow {
+    color: var(--pink);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 32px;
+    line-height: 1.2;
+    margin: 10px 0;
+}
+
+p {
+    color: var(--muted);
+}
+
+.notice {
+    background: #ffc66b15;
+    color: #ffc66b;
+    border: 1px solid #ffc66b35;
+    border-radius: 9px;
+    padding: 14px;
+    font-size: 12px;
+    margin: 25px 0;
+}
+
+label {
+    display: block;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: bold;
+    margin: 18px 0 7px;
+}
+
+input,
+button {
+    width: 100%;
+    padding: 13px;
+    border-radius: 8px;
+    font: inherit;
+}
+
+input {
+    background: var(--background);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+input:disabled {
+    opacity: .7;
+}
+
+button {
+    margin-top: 24px;
+    background: var(--pink);
+    color: #171018;
+    border: 0;
+    font-weight: bold;
+}
+
+button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+a {
+    color: var(--teal);
+    text-decoration: none;
+}
+
+.preview-link {
+    display: block;
+    text-align: center;
+    padding: 13px;
+    margin-top: 15px;
+    background: #292934;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.footer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    text-align: center;
+}
+
+a:focus-visible {
+    outline: 2px solid var(--teal);
+    outline-offset: 4px;
+}
+</style>
+</head>
+
+<body>
+
+<main class="account">
+
+    <div class="brand">
+        <div class="logo">NB.</div>
+        <div>
+            <strong>NO BEIGE</strong>
+            <small>WEBSITES</small>
+        </div>
+    </div>
+
+    <div class="eyebrow">YOUR CUSTOMER PORTAL</div>
+
+    <h1>Welcome back.</h1>
+
+    <p>Your website, your content and your little corner of the internet.</p>
+
+    <div class="notice">
+        <strong>Development preview</strong><br>
+        Secure customer authentication is not connected yet.
+        Login fields are intentionally disabled.
+    </div>
+
+    <section aria-label="Customer login preview">
+
+        <label for="email">Email address</label>
+        <input id="email" type="email"
+            placeholder="Your email address" disabled>
+
+        <label for="password">Password</label>
+        <input id="password" type="password"
+            placeholder="Your password" disabled>
+
+        <button type="button" disabled>
+            Sign in — not yet available
+        </button>
+
+    </section>
+
+    <a class="preview-link" href="../dashboard/">
+        Explore demonstration dashboard →
+    </a>
+
+    <div class="footer">
+        <p>Need help with your website?</p>
+
+        <a href="../contact.html">Contact No Beige</a>
+
+        <p>
+            <a href="../index.html">← Return to main website</a>
+        </p>
+    </div>
+
+</main>
+
+</body>
+</html>
