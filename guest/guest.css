@@ -1,0 +1,293 @@
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    --background: #f5efe6;
+    --paper: #ffffff;
+    --ink: #293b2c;
+    --accent: #75866a;
+    --photo: url("../images/weddings/botanical/hero.webp");
+
+    margin: 0;
+    background: var(--background);
+    color: var(--ink);
+    font: 16px/1.7 Georgia, serif;
+}
+
+body[data-theme="luxe"] {
+    --background: #e9e1d3;
+    --ink: #382b1d;
+    --accent: #8d7045;
+    --photo: url("../images/weddings/luxe/hero.webp");
+}
+
+body[data-theme="bohemian"] {
+    --background: #f6e8d9;
+    --ink: #704531;
+    --accent: #a76d50;
+    --photo: url("../images/weddings/bohemian/hero.webp");
+}
+
+body[data-theme="modern"] {
+    --background: #eeeeee;
+    --ink: #202020;
+    --accent: #454545;
+    --photo: url("../images/weddings/modern/hero.webp");
+    font-family: Arial, sans-serif;
+}
+
+body[data-theme="romantic"] {
+    --background: #faedf1;
+    --ink: #743f51;
+    --accent: #a86d7a;
+    --photo: url("../images/weddings/romantic/hero.webp");
+}
+
+body[data-theme="destination"] {
+    --background: #eaf5f4;
+    --ink: #245661;
+    --accent: #397d89;
+    --photo: url("../images/weddings/destination/hero.webp");
+}
+
+.hero {
+    min-height: 350px;
+    padding: 65px 20px;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(#0006, #0009),
+        var(--photo),
+        var(--accent);
+    background-position: center;
+    background-size: cover;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 8vw, 78px);
+    font-weight: normal;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.eyebrow {
+    font: bold 11px/1.5 Arial, sans-serif;
+    letter-spacing: 3px;
+}
+
+main {
+    max-width: 800px;
+    padding: 25px 20px 50px;
+    margin: auto;
+}
+
+.notice {
+    padding: 15px 20px;
+    background: #fff8e8;
+    border: 1px solid #c8a86c;
+    border-radius: 8px;
+    color: #634b24;
+    font: 13px/1.6 Arial, sans-serif;
+    margin-bottom: 25px;
+}
+
+.notice p {
+    margin: 5px 0 0;
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tabs button {
+    flex: 1;
+    background: var(--paper);
+    color: var(--ink);
+    border: 1px solid var(--accent);
+}
+
+.tabs button[aria-pressed="true"] {
+    background: var(--ink);
+    color: white;
+}
+
+.panel {
+    padding: clamp(20px, 5vw, 45px);
+    background: var(--paper);
+    border: 1px solid var(--accent);
+    box-shadow: 0 10px 35px #00000009;
+}
+
+.panel h2 {
+    font-size: 35px;
+    font-weight: normal;
+    line-height: 1.2;
+    margin: 10px 0;
+}
+
+label,
+legend {
+    display: block;
+    margin: 18px 0 7px;
+    font: bold 13px/1.5 Arial, sans-serif;
+}
+
+input,
+textarea,
+select,
+button {
+    font: 15px/1.5 Arial, sans-serif;
+}
+
+input:not([type="radio"]),
+textarea,
+select {
+    width: 100%;
+    background: #fff;
+    color: #242424;
+    border: 1px solid #bcbcbc;
+    border-radius: 5px;
+    padding: 12px;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    margin: 20px 0;
+    padding: 12px 18px;
+}
+
+legend {
+    padding: 0 8px;
+}
+
+.choice {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: normal;
+    margin: 12px 0;
+}
+
+button {
+    padding: 12px 17px;
+    border: 1px solid var(--accent);
+    border-radius: 5px;
+    background: white;
+    color: var(--ink);
+    cursor: pointer;
+}
+
+button.primary {
+    display: block;
+    width: 100%;
+    background: var(--ink);
+    color: white;
+    margin-top: 24px;
+}
+
+button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+}
+
+.attendee {
+    margin-top: 20px;
+    padding: 18px;
+    background: var(--background);
+    border-radius: 6px;
+}
+
+.attendee h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.result {
+    font: 13px/1.6 Arial, sans-serif;
+}
+
+.message-preview {
+    margin-top: 25px;
+    background: var(--background);
+    padding: 25px;
+    overflow-wrap: anywhere;
+}
+
+.message-preview p {
+    white-space: pre-wrap;
+}
+
+.message-preview small {
+    display: block;
+    margin-top: 15px;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.photo-grid img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+#clear-photos {
+    margin-top: 15px;
+}
+
+.theme-control {
+    margin: 25px auto 0;
+    max-width: 280px;
+}
+
+footer {
+    text-align: center;
+    background: var(--ink);
+    color: white;
+    padding: 25px;
+    font: 12px/1.5 Arial, sans-serif;
+}
+
+footer a {
+    color: white;
+}
+
+@media (max-width: 500px) {
+    .tabs {
+        gap: 5px;
+    }
+
+    .tabs button {
+        padding: 10px 5px;
+        font-size: 12px;
+    }
+
+    .photo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
