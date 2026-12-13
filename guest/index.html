@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Wedding Guest Area | No Beige</title>
+<link rel="stylesheet" href="guest.css">
+<script src="guest.js" defer></script>
+</head>
+
+<body data-theme="botanical">
+
+<header class="hero">
+    <p class="eyebrow">THE WEDDING OF</p>
+    <h1 id="couple">Emma & James</h1>
+    <p>21 August 2027</p>
+    <p>Our celebration wouldn't be the same without you.</p>
+</header>
+
+<main>
+
+    <div class="notice">
+        <strong>Development preview</strong>
+        <p>Please use fictional information only. No responses,
+        messages or photographs are submitted or stored.</p>
+    </div>
+
+    <nav class="tabs" aria-label="Guest services">
+        <button data-tab="rsvp" aria-pressed="true">RSVP</button>
+        <button data-tab="guestbook" aria-pressed="false">Guestbook</button>
+        <button data-tab="photos" aria-pressed="false">Share photos</button>
+    </nav>
+
+    <section class="panel" id="rsvp">
+        <p class="eyebrow">JOIN OUR CELEBRATION</p>
+        <h2>Kindly RSVP</h2>
+        <p>Let us know whether you can celebrate with us.</p>
+
+        <form id="rsvp-form" autocomplete="off">
+
+            <label for="guest-name">Your name</label>
+            <input id="guest-name" name="guest_name"
+                maxlength="100" required>
+
+            <label for="guest-email">Email address</label>
+            <input id="guest-email" name="email"
+                type="email" maxlength="254" required>
+
+            <fieldset>
+                <legend>Will you be attending?</legend>
+
+                <label class="choice">
+                    <input type="radio" name="attendance"
+                        value="accepted" required>
+                    Joyfully accepts
+                </label>
+
+                <label class="choice">
+                    <input type="radio" name="attendance"
+                        value="declined">
+                    Regretfully declines
+                </label>
+            </fieldset>
+
+            <div id="attendance-details" hidden>
+
+                <label for="party-size">Number attending</label>
+                <select id="party-size" name="party_size">
+                    <option value="1">1 person</option>
+                    <option value="2">2 people</option>
+                    <option value="3">3 people</option>
+                    <option value="4">4 people</option>
+                    <option value="5">5 people</option>
+                    <option value="6">6 people</option>
+                </select>
+
+                <div id="attendees"></div>
+
+                <label for="accessibility">Accessibility requirements</label>
+                <textarea id="accessibility"
+                    name="accessibility" maxlength="500"></textarea>
+
+            </div>
+
+            <label for="rsvp-message">Message for the couple</label>
+            <textarea id="rsvp-message"
+                name="message" maxlength="1000"></textarea>
+
+            <button class="primary" type="submit">
+                Preview RSVP response
+            </button>
+
+            <p class="result" role="status"></p>
+
+        </form>
+    </section>
+
+    <section class="panel" id="guestbook" hidden>
+        <p class="eyebrow">WORDS TO TREASURE</p>
+        <h2>Our digital guestbook</h2>
+        <p>Leave a little love, a memory or some words of wisdom.</p>
+
+        <form id="guestbook-form" autocomplete="off">
+
+            <label for="author">Your name</label>
+            <input id="author" name="author"
+                maxlength="100" required>
+
+            <label for="guest-message">Your message</label>
+            <textarea id="guest-message"
+                name="message" maxlength="1500" required></textarea>
+
+            <button class="primary" type="submit">
+                Preview guestbook message
+            </button>
+
+            <p class="result" role="status"></p>
+
+        </form>
+
+        <article id="message-preview" class="message-preview" hidden>
+            <h3>Message preview</h3>
+            <p id="preview-message"></p>
+            <strong id="preview-author"></strong>
+            <small>Preview only — not submitted</small>
+        </article>
+    </section>
+
+    <section class="panel" id="photos" hidden>
+        <p class="eyebrow">MEMORIES THROUGH YOUR EYES</p>
+        <h2>Share your photographs</h2>
+
+        <p>Choose photographs to preview locally.
+        The secure upload service is not connected yet.</p>
+
+        <form id="photo-form">
+
+            <label for="photo-files">Choose photographs</label>
+            <input id="photo-files" type="file"
+                accept="image/jpeg,image/png,image/webp" multiple>
+
+            <small>Preview limit: 6 images, 10 MB per image.
+            JPEG, PNG or WebP.</small>
+
+            <div id="photo-preview" class="photo-grid"></div>
+
+            <button class="primary" type="submit" disabled>
+                Upload unavailable in preview
+            </button>
+
+            <button id="clear-photos" type="button">
+                Clear selected photographs
+            </button>
+
+            <p class="result" role="status"></p>
+
+        </form>
+    </section>
+
+    <section class="theme-control">
+        <label for="theme">Preview another collection</label>
+        <select id="theme">
+            <option value="botanical">Botanical</option>
+            <option value="luxe">Luxe</option>
+            <option value="bohemian">Bohemian</option>
+            <option value="modern">Modern</option>
+            <option value="romantic">Romantic</option>
+            <option value="destination">Destination</option>
+        </select>
+    </section>
+
+</main>
+
+<footer>
+    Created by <a href="../index.html">No Beige Websites</a>
+</footer>
+
+</body>
+</html>
