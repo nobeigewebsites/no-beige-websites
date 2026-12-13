@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="robots" content="noindex,nofollow">
+    <meta name="referrer" content="no-referrer">
+
+    <title>No Beige | Management Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css?v=1">
+    <script src="dashboard.js?v=1" defer></script>
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar" id="sidebar">
+
+        <a class="brand" href="../index.html">
+            <span class="brand-icon">NB.</span>
+            <span>
+                <strong>NO BEIGE</strong>
+                <small>WEBSITES</small>
+            </span>
+        </a>
+
+        <div class="workspace">
+            <span class="eyebrow">WORKSPACE</span>
+            <strong id="workspace-name">
+                Management Centre
+            </strong>
+            <span class="preview-badge">
+                Development Preview
+            </span>
+        </div>
+
+        <nav id="navigation"
+             aria-label="Dashboard navigation">
+
+            <div class="nav-label">WORKSPACE</div>
+
+            <button class="nav-item active"
+                    data-page="overview">
+                <span class="nav-icon">◈</span>
+                Overview
+            </button>
+
+            <button class="nav-item"
+                    data-page="customers"
+                    data-admin>
+                <span class="nav-icon">♙</span>
+                Customers
+            </button>
+
+            <button class="nav-item"
+                    data-page="websites">
+                <span class="nav-icon">▣</span>
+                Websites
+            </button>
+
+            <button class="nav-item"
+                    data-page="editor">
+                <span class="nav-icon">✎</span>
+                Content Editor
+            </button>
+
+            <div class="nav-label">DESIGN & SERVICES</div>
+
+            <button class="nav-item"
+                    data-page="packages"
+                    data-admin>
+                <span class="nav-icon">◇</span>
+                Packages
+            </button>
+
+            <button class="nav-item"
+                    data-page="designs">
+                <span class="nav-icon">✦</span>
+                Design Library
+            </button>
+
+            <button class="nav-item"
+                    data-page="invitations">
+                <span class="nav-icon">✉</span>
+                Invitations
+            </button>
+
+            <div class="nav-label">EVENT MANAGEMENT</div>
+
+            <button class="nav-item"
+                    data-page="guests">
+                <span class="nav-icon">♧</span>
+                Guests & RSVPs
+            </button>
+
+            <button class="nav-item"
+                    data-page="gallery">
+                <span class="nav-icon">▧</span>
+                Photo Gallery
+            </button>
+
+            <button class="nav-item"
+                    data-page="guestbook">
+                <span class="nav-icon">♡</span>
+                Guestbook
+            </button>
+
+            <div class="nav-label">MANAGEMENT</div>
+
+            <button class="nav-item"
+                    data-page="hosting">
+                <span class="nav-icon">◷</span>
+                Hosting & Renewals
+            </button>
+
+            <button class="nav-item"
+                    data-page="activity"
+                    data-admin>
+                <span class="nav-icon">≡</span>
+                Activity History
+            </button>
+
+            <button class="nav-item"
+                    data-page="settings">
+                <span class="nav-icon">⚙</span>
+                Settings
+            </button>
+
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="../index.html">
+                ← Back to No Beige
+            </a>
+            <small>Built differently. Obviously.</small>
+        </div>
+
+    </aside>
+
+    <button class="mobile-overlay"
+            id="mobile-overlay"
+            aria-label="Close navigation"
+            hidden>
+    </button>
+
+    <div class="main-layout">
+
+        <header class="topbar">
+
+            <div class="topbar-left">
+
+                <button class="icon-button mobile-toggle"
+                        id="menu-toggle"
+                        aria-label="Open navigation"
+                        aria-expanded="false">
+                    ☰
+                </button>
+
+                <div>
+                    <span class="eyebrow">NO BEIGE PORTAL</span>
+                    <strong id="breadcrumb">Overview</strong>
+                </div>
+
+            </div>
+
+            <div class="topbar-actions">
+
+                <label class="mode-control">
+                    <span>Preview as</span>
+
+                    <select id="preview-mode">
+                        <option value="admin">
+                            Administrator
+                        </option>
+                        <option value="customer">
+                            Customer
+                        </option>
+                    </select>
+                </label>
+
+                <div class="avatar" id="avatar">NB</div>
+
+            </div>
+
+        </header>
+
+        <main class="main-content">
+
+            <div class="development-notice">
+                <span>◉</span>
+                <div>
+                    <strong>Development preview</strong>
+                    <p>
+                        Fictional demonstration data only.
+                        Live accounts, payments and secure
+                        customer access are not connected.
+                    </p>
+                </div>
+            </div>
+
+            <div id="page-content"></div>
+
+        </main>
+
+        <footer class="main-footer">
+            <span>No Beige Websites</span>
+            <span>Dashboard v1.0 — Preview</span>
+        </footer>
+
+    </div>
+
+</div>
+
+<dialog id="modal" class="modal">
+
+    <div class="modal-header">
+        <h2 id="modal-title">Details</h2>
+
+        <button id="modal-close"
+                class="icon-button"
+                aria-label="Close dialog">
+            ×
+        </button>
+    </div>
+
+    <div id="modal-content"></div>
+
+</dialog>
+
+<div id="toast"
+     class="toast"
+     role="status"
+     aria-live="polite"
+     hidden>
+</div>
+
+<noscript>
+    This dashboard requires JavaScript.
+</noscript>
+
+</body>
+</html>
