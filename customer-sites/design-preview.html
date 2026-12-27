@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <meta name="robots" content="noindex, nofollow">
+
+  <title>Design Studio | No Beige Websites</title>
+
+  <link rel="stylesheet" href="renderer.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+      color: #222;
+    }
+
+    .studio {
+      display: grid;
+      grid-template-columns: 320px minmax(0, 1fr);
+      min-height: 100vh;
+    }
+
+    .controls {
+      background: white;
+      padding: 25px;
+      border-right: 1px solid #ddd;
+    }
+
+    .controls h1 {
+      margin: 0 0 10px;
+      font-size: 1.7rem;
+    }
+
+    .controls h2 {
+      font-size: 1rem;
+      margin: 30px 0 12px;
+    }
+
+    .controls label {
+      display: block;
+      margin: 16px 0 6px;
+      font-size: .85rem;
+      font-weight: bold;
+    }
+
+    .controls input,
+    .controls select,
+    .controls textarea,
+    .controls button {
+      font: inherit;
+    }
+
+    .controls input:not([type="color"]),
+    .controls select,
+    .controls textarea {
+      width: 100%;
+      padding: 11px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .controls input[type="color"] {
+      width: 48px;
+      height: 43px;
+      padding: 2px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      background: white;
+      cursor: pointer;
+    }
+
+    .colour-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .colour-row input[type="text"] {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .control-button {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+      background: #222;
+      color: white;
+      border: 0;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .control-button.secondary {
+      background: #eee;
+      color: #222;
+    }
+
+    .palette {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 7px;
+      margin-top: 15px;
+    }
+
+    .swatch {
+      aspect-ratio: 1;
+      border: 1px solid #aaa;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .help {
+      font-size: .8rem;
+      color: #666;
+      line-height: 1.5;
+    }
+
+    .preview-header {
+      background: #222;
+      color: white;
+      padding: 15px 25px;
+      font-size: .85rem;
+    }
+
+    #contrast-status {
+      font-size: .85rem;
+      padding: 12px;
+      background: #eee;
+      border-radius: 5px;
+      margin-top: 15px;
+    }
+
+    #message {
+      min-height: 20px;
+      font-size: .8rem;
+    }
+
+    #settings-output {
+      min-height: 140px;
+      font-family: monospace;
+      font-size: .75rem;
+      resize: vertical;
+    }
+
+    @media (max-width: 900px) {
+      .studio {
+        grid-template-columns: 1fr;
+      }
+
+      .controls {
+        border: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="studio">
+
+  <aside class="controls">
+
+    <h1>Design Studio</h1>
+
+    <p class="help">
+      Create a colour palette and preview your occasion website.
+      Your uploaded images remain on your device in this preview.
+    </p>
+
+    <label for="theme">Design collection</label>
+
+    <select id="theme">
+      <option value="botanical">Botanical</option>
+      <option value="luxe">Luxe</option>
+      <option value="bohemian">Bohemian</option>
+      <option value="modern">Modern</option>
+      <option value="romantic">Romantic</option>
+      <option value="destination">Destination</option>
+    </select>
+
+    <label for="event-type">Website type</label>
+
+    <select id="event-type">
+      <option value="wedding">Wedding</option>
+      <option value="occasion">Other occasion</option>
+      <option value="personal">Personal</option>
+      <option value="memorial">Memorial</option>
+      <option value="community">Community</option>
+      <option value="business">Business</option>
+    </select>
+
+    <label for="event-name">Names or event title</label>
+
+    <input id="event-name" type="text"
+           value="Emma &amp; James" maxlength="200">
+
+    <label for="event-date">Event date</label>
+
+    <input id="event-date" type="date"
+           value="2027-08-21">
+
+    <h2>Custom colours</h2>
+
+    <div id="colour-controls"></div>
+
+    <label for="palette-role">Apply extracted colour to</label>
+
+    <select id="palette-role">
+      <option value="primary_colour">Primary colour</option>
+      <option value="secondary_colour">Secondary colour</option>
+      <option value="background_colour">Background</option>
+      <option value="text_colour">Text</option>
+    </select>
+
+    <label for="colour-image">Upload colour inspiration</label>
+
+    <input id="colour-image"
+           type="file"
+           accept="image/jpeg,image/png,image/webp">
+
+    <p class="help">
+      Upload a photograph, invitation or colour swatch.
+      Select a suggested colour to apply it to your design.
+    </p>
+
+    <div id="palette" class="palette"></div>
+
+    <div id="contrast-status" role="status"></div>
+
+    <h2>Typography</h2>
+
+    <label for="heading-font">Heading font</label>
+
+    <select id="heading-font">
+      <option value="classic">Classic</option>
+      <option value="modern">Modern</option>
+      <option value="editorial">Editorial</option>
+      <option value="elegant">Elegant</option>
+    </select>
+
+    <label for="body-font">Body font</label>
+
+    <select id="body-font">
+      <option value="modern">Modern</option>
+      <option value="classic">Classic</option>
+      <option value="editorial">Editorial</option>
+      <option value="elegant">Elegant</option>
+    </select>
+
+    <h2>Your photographs</h2>
+
+    <label for="hero-upload">Main website photograph</label>
+
+    <input id="hero-upload"
+           type="file"
+           accept="image/jpeg,image/png,image/webp">
+
+    <button id="remove-photo"
+            class="control-button secondary"
+            type="button">
+      Remove photograph
+    </button>
+
+    <h2>Design settings</h2>
+
+    <textarea id="settings-output"
+              readonly
+              aria-label="Design settings JSON"></textarea>
+
+    <button id="copy-settings"
+            class="control-button"
+            type="button">
+      Copy design settings
+    </button>
+
+    <button id="reset-design"
+            class="control-button secondary"
+            type="button">
+      Reset design
+    </button>
+
+    <p
